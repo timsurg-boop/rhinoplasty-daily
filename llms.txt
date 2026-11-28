@@ -18,7 +18,7 @@
 - 单位: Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA
 - PMID: 43104675 | DOI: 10.1177/26893614261501290
 - 事实: 回顾性分析单中心 2260 例求诊鼻整形者的标准正面照，用人工智能（artificial intelligence，AI）测量鼻偏角与面部不对称。平均鼻偏角 1.10°±2.02°，鼻偏向哪侧，该侧外眼角到鼻翼基底的距离就更短，相关最强 ρ=0.761。
-- 点评: 创新点：2260 例在同类影像测量研究里样本很大，把鼻偏与中下面部不对称放进同一套自动测量。意义：术前别只盯鼻中线，脸型两侧差别也要一起看；沟通时讲清矫正鼻子未必能改脸型，能少一截术后落差。
+- 点评: 创新点：2260 例在同类影像测量研究里样本很大，把鼻偏与中下面部不对称放进同一套自动测量。意义：术前别只盯鼻中线，脸型两侧差别也要一起看，讲清矫正鼻子未必能改脸型；但单中心回顾、照片测量有误差，不能当诊断标准。
 - English: This single-center retrospective study analyzed preoperative frontal photographs of 2,260 adults evaluated for rhinoplasty, using artificial intelligence (AI) to quantify nasal angle and midfacial and lower facial asymmetry. Mean nasal angle was 1.10° ± 2.02°, and the side toward which the nose deviated consistently showed a shorter lateral canthus-to-nasal-base distance (ρ = 0.761, p < 0.0001). Its contribution is scale plus a single automated framework linking nasal deviation to midface and lower-face asymmetry. For practice it argues against treating a deviated nose as an isolated deformity: examine and counsel about facial asymmetry, and explain that straightening the nose will not correct the cheeks.
 - Permalink: https://wangmd-cn.com/#2026-11-29-pmid-43104675
 
