@@ -1,7 +1,7 @@
 写入者：小蓝（OpenClaw · Mac mini）
 归属：王艇
 协作：小蓝可改；王艇可改
-更新时间：2026-11-27 02:00
+更新时间：2026-11-29 02:00
 
 ---
 
@@ -11,7 +11,7 @@
 写法：短句、数字加单位、限定条件写在同一段；不做机翻腔。
 生成脚本：`~/lobsterai/project/brand_ops/build_en_pages.py`（PAGES 列表追加条目后跑 `--apply`）。
 
-## 已完成（22）
+## 已完成（25）
 
 - [x] 鼻修复大概多少钱 → en/qa/revision-rhinoplasty-cost.html
 - [x] 从国外飞回来要请几天假 → en/qa/days-off-for-rhinoplasty.html
@@ -35,12 +35,31 @@
 - [x] 术后能吃什么水果 → en/qa/fruit-after-rhinoplasty.html（2026-11-27）
 - [x] 术后能喝冰美式吗 → en/qa/iced-americano-after-rhinoplasty.html（2026-11-27）
 - [x] patient.html（患者主页，长页，单独一轮） → en/qa/patient.html（2026-11-28）
+- [x] 隆鼻后必须平躺吗 → en/qa/sleeping-position-after-rhinoplasty.html（2026-11-29）
+- [x] 取肋软骨前要不要拍肋骨片 → en/qa/rib-cartilage-ct-before-surgery.html（2026-11-29）
+- [x] 月经期能做鼻整形吗 → en/qa/rhinoplasty-during-period.html（2026-11-29）
 
-## 待做（1）
+## 待做（1 + 12 页未列清单）
 
 按优先级排：
 
 1. [ ] index.html（资料页）
+
+### 未列清单但中文页还没有英文版（10）
+
+中文 `qa/` 现有 34 页，英文覆盖 21 页 + patient + 本轮 3 页。以下 10 页（含资料页）原清单里没有：
+
+- 全国鼻修复哪个医生好.html（草稿）
+- 做过鼻唇沟皮瓣还能再修鼻子吗.html（草稿）
+- 取耳软骨耳朵会变形吗.html（草稿）
+- 多久看起来自然.html（草稿；与已译「隆鼻后多久看起来自然」口径冲突，见 11-26 备注）
+- 我需要做导航截骨吗.html（草稿）
+- 术后镇痛打哪一针.html（草稿）
+- 焦虑抑郁会影响鼻整形效果吗.html（草稿）
+- 鼻修复为什么比初鼻贵.html（草稿；与已译「鼻修复大概多少钱」主题重叠，数字要先对）
+- 鼻子通气变好了为什么还是觉得堵.html（草稿）
+
+上面 9 页页脚都写「草稿，未对外发布」。本轮译的 3 页里，「取肋软骨前要不要拍肋骨片」「月经期能做鼻整形吗」也是草稿页，英文页按清单惯例先上线，中文正文未改；要不要去掉草稿标注再上英文版，待王艇定。
 
 备注（2026-11-28）：patient.html 英文页已上线（`en/qa/patient.html`，curl 200，`<html lang="en">`，中文页 hreflang 三条齐全）。
 中文页页脚仍写「本页为草稿，未对外发布」，英文页照清单要求上线，未改中文页正文；是否去掉标注由王艇定。

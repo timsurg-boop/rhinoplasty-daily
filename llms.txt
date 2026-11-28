@@ -8,7 +8,29 @@
 - Sitemap: https://wangmd-cn.com/sitemap.xml
 - 完整归档: https://wangmd-cn.com/archive/
 
-本文仅列最近 14 期（2026-11-28 至 2026-11-15）；更早内容见归档目录。
+本文仅列最近 14 期（2026-11-29 至 2026-11-16）；更早内容见归档目录。
+
+## 2026-11-29
+
+### AI-Based Analysis of Side-Specific Facial Asymmetry Associated with Nasal Deviation in Rhinoplasty Patients
+- 期刊: Facial Plastic Surgery & Aesthetic Medicine
+- 第一作者: Huang H
+- 单位: Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA
+- PMID: 43104675 | DOI: 10.1177/26893614261501290
+- 事实: 回顾性分析单中心 2260 例求诊鼻整形者的标准正面照，用人工智能（artificial intelligence，AI）测量鼻偏角与面部不对称。平均鼻偏角 1.10°±2.02°，鼻偏向哪侧，该侧外眼角到鼻翼基底的距离就更短，相关最强 ρ=0.761。
+- 点评: 创新点：2260 例在同类影像测量研究里样本很大，把鼻偏与中下面部不对称放进同一套自动测量。意义：术前别只盯鼻中线，脸型两侧差别也要一起看；沟通时讲清矫正鼻子未必能改脸型，能少一截术后落差。
+- English: This single-center retrospective study analyzed preoperative frontal photographs of 2,260 adults evaluated for rhinoplasty, using artificial intelligence (AI) to quantify nasal angle and midfacial and lower facial asymmetry. Mean nasal angle was 1.10° ± 2.02°, and the side toward which the nose deviated consistently showed a shorter lateral canthus-to-nasal-base distance (ρ = 0.761, p < 0.0001). Its contribution is scale plus a single automated framework linking nasal deviation to midface and lower-face asymmetry. For practice it argues against treating a deviated nose as an isolated deformity: examine and counsel about facial asymmetry, and explain that straightening the nose will not correct the cheeks.
+- Permalink: https://wangmd-cn.com/#2026-11-29-pmid-43104675
+
+### Ultrasound-guided Pectoralis I/II Blocks for Decreased Pain and Perioperative Intravenous Medication in Mastopexy
+- 期刊: Plastic and Reconstructive Surgery – Global Open
+- 第一作者: Mess SA
+- 单位: Sarah A. Mess MD LLC, Columbia, MD, USA
+- PMID: 43095448 | DOI: 10.1097/GOX.0000000000008232
+- 事实: 回顾 25 例无假体乳房上提术，静脉镇静加超声引导胸肌 I/II 阻滞，与 30 例连续历史对照比较。阻滞组恢复室疼痛评分更低，丙泊酚用量更少，术后静脉和口服止痛药也偏少（接近显著），未见阻滞相关并发症。
+- 点评: 创新点：把胸肌阻滞从隆胸扩展到无假体上提术，并附超声定位与操作视频，别人能照着做。意义：想少用阿片、加快恢复，可把这对阻滞纳入加速康复流程；但样本小、为回顾对照，镇静与药量不能直接照搬。
+- English: This retrospective review compared 25 mastopexy patients managed with intravenous sedation plus ultrasound-guided pectoralis (PECS) I/II blocks against 30 consecutive historical controls. Block patients had significantly lower recovery-room pain scores and lower intraoperative propofol requirements, used fewer intravenous and oral analgesics (approaching significance), and had no block-related complications. It extends PECS blocks from implant augmentation to mastopexy without implants and provides the ultrasound technique with instructional videos. The practical use is within enhanced recovery pathways to cut opioid and propofol exposure, but the small retrospective design means doses and sedation should not be copied directly.
+- Permalink: https://wangmd-cn.com/#2026-11-29-pmid-43095448
 
 ## 2026-11-28
 
@@ -405,45 +427,3 @@
 - 点评: 0并发症的30例单臂系列不能当发生率；值得学的是拿血供包膜当锚，不是那个0。
 - English: In 30 bilateral revision cases using the double-anchor capsule flap technique, implant volume was reduced by a mean of 22.3 cc and there was no recurrent ptosis, malposition or complication at one year. A single-arm series of 30 with zero complications is not an incidence rate; the transferable idea is anchoring to vascularized capsule, not the zero.
 - Permalink: https://wangmd-cn.com/#2026-11-16-pmid-43032105
-
-## 2026-11-15
-
-### Preservation and Management of the Superficial Nasal Musculoaponeurotic System to Enhance Infratip Contour: A Technical Report
-- 期刊: Cureus
-- 第一作者: Burgos A
-- 单位: Rhinology and Facial Plastic Surgery, Private Practice, Mazatlán, MEX
-- PMID: 43011592 | DOI: 10.7759/cureus.117772
-- 事实: 226例开鼻手术保留鼻部SMAS做成SOON肌瓣并缝回，随诊8个月至3年，鼻小柱回缩与死腔减少。
-- 点评: 死腔是鼻小柱回缩、鼻尖下叶塌的常被忽略来源；把筋膜当带血供的瓣缝回去思路对，但只有术者主观观察。
-- English: In 226 consecutive primary open rhinoplasties, the superficial nasal SMAS was preserved as a SOON muscle flap and re-secured over the tip framework, with reduced dead space and columellar retraction over 8 months to 3 years of follow-up. Dead space is an under-recognized driver of columellar retraction and a flat infratip; re-draping a vascularized SMAS flap is a sensible fix, but the reported benefit is the surgeon's subjective observation with no objective measurement.
-- Permalink: https://wangmd-cn.com/#2026-11-15-pmid-43011592
-
-### Factors Associated with Adults' Decisions to Undergo Rhinoplasty in Saudi Arabia: A Cross-Sectional Study
-- 期刊: Healthcare (Basel)
-- 第一作者: Doumi R
-- 单位: Department of Family and Community Medicine, College of Medicine, Princess Nourah Bint Abdulrahman University, Riyadh 11671, Saudi Arabia
-- PMID: 42940423 | DOI: 10.3390/healthcare14203378
-- 事实: 1591名沙特成人中26%考虑或已做鼻整形；女性OR 7.76，收入高者探索意愿反低67%。
-- 点评: 拒做最常见的理由是宗教顾虑，最怕的是“鼻子和脸不搭”。初诊先问顾虑，别一上来讲术式。
-- English: Among 1,591 Saudi adults, 26% were considering or had undergone rhinoplasty; female sex raised the odds (OR 7.76) while higher income lowered the odds of exploring surgery by 67% (OR 0.33). Religious concerns were the leading stated reason for refusal and nasal-facial mismatch the most feared complication, so the first consult should surface the patient's objections before any technique talk.
-- Permalink: https://wangmd-cn.com/#2026-11-15-pmid-42940423
-
-### A Review of Breast Implant Pocket Irrigation With Hypochlorous Acid to Reduce Capsular Contracture Risk
-- 期刊: Annals of Plastic Surgery
-- 第一作者: Swanson E
-- 单位: Private Practice, Leawood, Kansas
-- PMID: 42896147 | DOI: 10.1097/sap.0000000000004930
-- 事实: 13篇文献全在同一期刊，两项临床研究有选择偏倚与利益冲突，无独立重复，唯一无冲突实验室研究不支持。
-- 点评: 次氯酸冲洗防包膜挛缩，只有同一批人带股权的数据；连致病菌都没定。别当常规，别当卖点。
-- English: All 13 publications appeared in a single journal; both clinical studies carried selection bias and author conflicts of interest, no independent group replicated the result, and the one unconflicted laboratory study was not supportive. Hypochlorous acid irrigation rests on conflicted single-group data with no identified causative organism, so it should not be sold to patients as proven contracture prevention.
-- Permalink: https://wangmd-cn.com/#2026-11-15-pmid-42896147
-
-### Single-Stage Nipple Sparing Mastectomy with Concurrent Mastopexy: A Systematic Review and Meta-Analysis
-- 期刊: Aesthetic Surgery Journal
-- 第一作者: Gibson E
-- 单位: Division of Plastic and Reconstructive Surgery, University of California Davis Medical Center, Sacramento, CA
-- PMID: 42913480 | DOI: 10.1093/asj/sjag242
-- 事实: 19项研究1076个乳房，保留乳头切除同期固定：部分乳头坏死5.9%，全坏死0.9%，皮瓣坏死3.1%。
-- 点评: 重度下垂不必先固定再等二期；但这是高度筛选人群的合并率，皮瓣血供没把握别硬上。
-- English: Across 19 studies and 1,076 breasts, single-stage nipple-sparing mastectomy with concurrent mastopexy showed partial NAC necrosis in 5.9%, total NAC necrosis in 0.9% and mastectomy flap necrosis in 3.1%. Single-stage surgery is defensible in well-selected ptotic patients, but these pooled rates come from highly selected series and do not license the technique when flap perfusion is marginal.
-- Permalink: https://wangmd-cn.com/#2026-11-15-pmid-42913480

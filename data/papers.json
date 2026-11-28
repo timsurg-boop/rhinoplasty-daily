@@ -1,68 +1,68 @@
 {
- "date": "2026-11-28",
- "updated": "2026-11-28T07:45:00+08:00",
+ "date": "2026-11-29",
+ "updated": "2026-11-29T07:40:00+08:00",
  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
- "window": "2026-11-21..11-28；鼻整形 2 条（11-26 鼻中隔/耳/肋软骨移植系统综述 13 项 3609 例、11-24 面颈部增强与虚拟现实叙述性综述）；第 3 条轮换：昨日为隆胸，按序轮到 PRP，但 PRP 仅 2 条均为嗅觉障碍与距骨软骨损伤，按口径不取；小阴唇 0 条，拉皮仅颧面神经定位 1 条昨日已列，故取颅骨修复 PEEK 伤口并发症 580 例（11-23，预印本）。",
+ "window": "2026-11-22..11-29；鼻整形 2 条（11-27 AI 面部不对称 2260 例、11-25 手机三维配对形态 19 例）；第 3 条轮换：昨日颅骨修复，按序应轮小阴唇（本期 0 条），拉皮仅 1 条为 11-27 已列旧稿，PRP 2 条均超口径（嗅觉障碍、距骨软骨），顺延取隆胸超声引导胸肌 I/II 阻滞 25 例对 30 例（11-25）。",
  "items": [
   {
-   "id": "2026-11-28-pmid-43095770",
-   "pmid": "43095770",
-   "doi": "10.1017/S0022215126106100",
-   "journal": "The Journal of Laryngology and Otology",
-   "title": "Do septal, conchal and costal cartilage grafts differ in functional, aesthetic and complication outcomes after septorhinoplasty? A systematic review (systematic review)",
+   "id": "2026-11-29-pmid-43104675",
+   "pmid": "43104675",
+   "doi": "10.1177/26893614261501290",
+   "journal": "Facial Plastic Surgery & Aesthetic Medicine",
+   "title": "AI-Based Analysis of Side-Specific Facial Asymmetry Associated with Nasal Deviation in Rhinoplasty Patients",
    "tags": [
     "鼻整形",
-    "鼻中隔软骨",
-    "耳软骨",
-    "肋软骨"
+    "鼻偏斜",
+    "面部不对称",
+    "人工智能"
    ],
-   "fact_zh": "系统综述纳入 2015 至 2025 年 13 项对照研究、共 3609 例成人鼻中隔鼻整形。肋软骨支撑更稳、远期吸收少于耳软骨，但供区并发症更多；耳软骨与鼻中隔软骨的中期鼻尖稳定性和外观相当。",
-   "take_zh": "创新点：把三种软骨放进同一套功能、外观与并发症框架比较，3609 例在同类综述里样本不小。意义：大重建用肋软骨，轻矫正用耳软骨少取供区，鼻中隔够用就优先鼻中隔；但纳入研究异质性大，不能当统一标准。",
-   "scene_zh": "患者问取哪块软骨最好，我说没有最好：缺得多用肋软骨，缺得少用耳软骨，鼻子里的够用就先用鼻中隔。",
-   "fact_en": "This systematic review pooled 13 comparative studies published between 2015 and 2025, covering 3,609 adults who underwent septorhinoplasty. Costal cartilage gave more stable structural support and less long-term resorption than conchal cartilage, at the cost of more donor-site morbidity, while conchal and septal grafts showed comparable mid-term tip stability and aesthetic results.",
-   "take_en": "Its value is a single functional, aesthetic and complication framework for all three graft types across a relatively large evidence base. In practice it supports costal cartilage for major reconstruction, conchal cartilage for lower-demand correction, and septum first when adequate, but the included studies are heterogeneous and should not be read as a fixed protocol.",
-   "first_author": "Handoko RE",
-   "first_affil": "Otorhinolaryngology-Head and Neck Surgery, Universitas Brawijaya, Indonesia"
+   "fact_zh": "回顾性分析单中心 2260 例求诊鼻整形者的标准正面照，用人工智能（artificial intelligence，AI）测量鼻偏角与面部不对称。平均鼻偏角 1.10°±2.02°，鼻偏向哪侧，该侧外眼角到鼻翼基底的距离就更短，相关最强 ρ=0.761。",
+   "take_zh": "创新点：2260 例在同类影像测量研究里样本很大，把鼻偏与中下面部不对称放进同一套自动测量。意义：术前别只盯鼻中线，脸型两侧差别也要一起看；沟通时讲清矫正鼻子未必能改脸型，能少一截术后落差。",
+   "scene_zh": "患者问把鼻子摆正，脸是不是就不歪了，我说鼻子能正，两颊本来的差别还在，这得分开看。",
+   "fact_en": "This single-center retrospective study analyzed preoperative frontal photographs of 2,260 adults evaluated for rhinoplasty, using artificial intelligence (AI) to quantify nasal angle and midfacial and lower facial asymmetry. Mean nasal angle was 1.10° ± 2.02°, and the side toward which the nose deviated consistently showed a shorter lateral canthus-to-nasal-base distance (ρ = 0.761, p < 0.0001).",
+   "take_en": "Its contribution is scale plus a single automated framework linking nasal deviation to midface and lower-face asymmetry. For practice it argues against treating a deviated nose as an isolated deformity: examine and counsel about facial asymmetry, and explain that straightening the nose will not correct the cheeks.",
+   "first_author": "Huang H",
+   "first_affil": "Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA"
   },
   {
-   "id": "2026-11-28-pmid-43078468",
-   "pmid": "43078468",
-   "doi": "10.1055/a-2998-9360",
+   "id": "2026-11-29-pmid-43085748",
+   "pmid": "43085748",
+   "doi": "10.1055/a-3012-8897",
    "journal": "Facial Plastic Surgery",
-   "title": "Augmented and Virtual Reality in Facial Plastic and Reconstructive Surgery: A Narrative Review",
+   "title": "From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty",
    "tags": [
     "鼻整形",
-    "增强现实",
-    "虚拟现实",
-    "手术导航"
+    "三维成像",
+    "手机摄影测量",
+    "机器学习"
    ],
-   "fact_zh": "叙述性综述梳理增强现实（augmented reality，AR）与虚拟现实（virtual reality，VR）在面部整形重建的进展：AR 导航配准误差已小于 2 毫米，主要用于颅颌面骨、游离皮瓣和鼻整形，软组织仍偏早。",
-   "take_zh": "创新点：按骨性与软组织分开评估成熟度，并点出比较研究缺口。意义：目前可指望 AR 做骨性导航和皮瓣定位，鼻尖软组织判断仍靠手感；成本高、缺对照，短期内进不了常规门诊。",
-   "scene_zh": "患者问戴个眼镜是不是就能把鼻子做得更准，我说骨头上的位置它能帮忙，鼻尖软组织的火候还得靠手感和经验。",
-   "fact_en": "This narrative review maps augmented reality (AR) and virtual reality (VR) across facial plastic and reconstructive surgery. AR navigation platforms now report sub-2-mm registration accuracy and are used mainly for rigid bony anatomy, craniomaxillofacial trauma, free flap harvest and rhinoplasty, whereas soft-tissue applications remain early.",
-   "take_en": "The review separates maturity by tissue type rather than treating extended reality as one technology. It suggests AR can currently support bony navigation and flap planning, but not intraoperative judgment of nasal tip soft tissue; comparative data, soft-tissue registration and cost remain barriers.",
-   "first_author": "Reddy P",
-   "first_affil": "Department of Otolaryngology-Head and Neck Surgery, Emory University School of Medicine, Atlanta, GA, USA"
+   "fact_zh": "前瞻纳入 19 例开放鼻整形患者，用手机应用拍外部鼻部与术中软骨支架，生成配对三维点云。以 XGBoost 模型判断下外侧软骨头侧转向，准确率 0.895（95% 置信区间 0.669–0.987），曲线下面积 0.911。",
+   "take_zh": "创新点：首次把手机摄影测量的外鼻形态与术中软骨形态配成可分析的三维记录。意义：目前只是可行性验证，19 例、单一判断指标，还不能替代门诊触诊；但为以后积累病例、做个体化术前设计铺了路。",
+   "scene_zh": "患者问手机拍几张照能不能看出我鼻尖软骨什么样，我说研究里刚能做到，门诊还得靠摸和看。",
+   "fact_en": "In a prospective cohort of 19 patients undergoing open rhinoplasty, smartphone photogrammetry (Polycam) generated paired 3D point clouds of the external nose and the underlying cartilaginous framework. An XGBoost model predicted cephalic orientation of the lower lateral cartilage with an accuracy of 0.895 (95% CI, 0.669–0.987) and an ROC AUC of 0.911 (95% CI, 0.744–1.000).",
+   "take_en": "The novelty is pairing surface photogrammetry with intraoperative cartilage geometry into analysable records. It is proof of concept only — 19 patients and one prediction task — so it cannot replace examination, but it creates the data infrastructure for objective outcome tracking and future patient-specific planning.",
+   "first_author": "Farrokhian N",
+   "first_affil": "The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas City, KS, USA"
   },
   {
-   "id": "2026-11-28-preprint-peek-580",
-   "pmid": "",
-   "doi": "10.21203/rs.3.rs-11374814/v1",
-   "journal": "Research Square (preprint)",
-   "title": "Management Strategies and Clinical Outcomes of Wound Complications after Polyetheretherketone Cranioplasty: A Real-World Single-Center Cohort Study",
+   "id": "2026-11-29-pmid-43095448",
+   "pmid": "43095448",
+   "doi": "10.1097/GOX.0000000000008232",
+   "journal": "Plastic and Reconstructive Surgery – Global Open",
+   "title": "Ultrasound-guided Pectoralis I/II Blocks for Decreased Pain and Perioperative Intravenous Medication in Mastopexy",
    "tags": [
-    "颅骨修复",
-    "PEEK",
-    "伤口并发症",
-    "植入物"
+    "隆胸",
+    "乳房上提",
+    "胸肌阻滞",
+    "加速康复"
    ],
-   "fact_zh": "回顾 580 例聚醚醚酮（polyetheretherketone，PEEK）颅骨修补，138 例（23.8%）出现伤口并发症。保守成功率 46.9%，清创 71.4%，皮瓣覆盖 83.3%，取出植入物 0%；中位愈合 57、40、30 天。",
-   "take_zh": "创新点：用 580 例真实世界数据把四种处理方式的结局并列，样本大于多数同类报告。意义：伤口裂开别只靠换药硬等，尽早清创或皮瓣覆盖更能保住植入物；但属单中心预印本，结论待正式发表复核。",
-   "scene_zh": "患者问修补处伤口老不愈合，是不是只能把材料取出来，我说先别急，早点清创或用皮瓣盖住，多数还能保住。",
-   "fact_en": "In a single-center retrospective cohort of 580 adults undergoing delayed polyetheretherketone (PEEK) cranioplasty, wound complications occurred in 138 patients (23.8%). Success rates were 46.9% with conservative care, 71.4% with debridement and 83.3% with flap coverage, versus 0% with implant removal alone; median healing times were 57, 40 and 30 days respectively.",
-   "take_en": "The main contribution is a large real-world comparison of four management strategies, with flap coverage preserving the implant most often. The practical message is to escalate early to debridement or flap coverage rather than prolonged conservative dressing; however, this is a single-center preprint and needs peer-reviewed confirmation.",
-   "first_author": "Zeng L",
-   "first_affil": ""
+   "fact_zh": "回顾 25 例无假体乳房上提术，静脉镇静加超声引导胸肌 I/II 阻滞，与 30 例连续历史对照比较。阻滞组恢复室疼痛评分更低，丙泊酚用量更少，术后静脉和口服止痛药也偏少（接近显著），未见阻滞相关并发症。",
+   "take_zh": "创新点：把胸肌阻滞从隆胸扩展到无假体上提术，并附超声定位与操作视频，别人能照着做。意义：想少用阿片、加快恢复，可把这对阻滞纳入加速康复流程；但样本小、为回顾对照，镇静与药量不能直接照搬。",
+   "scene_zh": "患者问上提完会不会很疼，我说可以在胸壁打一针麻药，醒来没那么疼，止疼药也能少吃。",
+   "fact_en": "This retrospective review compared 25 mastopexy patients managed with intravenous sedation plus ultrasound-guided pectoralis (PECS) I/II blocks against 30 consecutive historical controls. Block patients had significantly lower recovery-room pain scores and lower intraoperative propofol requirements, used fewer intravenous and oral analgesics (approaching significance), and had no block-related complications.",
+   "take_en": "It extends PECS blocks from implant augmentation to mastopexy without implants and provides the ultrasound technique with instructional videos. The practical use is within enhanced recovery pathways to cut opioid and propofol exposure, but the small retrospective design means doses and sedation should not be copied directly.",
+   "first_author": "Mess SA",
+   "first_affil": "Sarah A. Mess MD LLC, Columbia, MD, USA"
   }
  ]
 }

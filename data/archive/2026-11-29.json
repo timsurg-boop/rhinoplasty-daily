@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-29",
+  "updated": "2026-11-29T07:40:00+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-22..11-29；鼻整形 2 条（11-27 AI 面部不对称 2260 例、11-25 手机三维配对形态 19 例）；第 3 条轮换：昨日颅骨修复，按序应轮小阴唇（本期 0 条），拉皮仅 1 条为 11-27 已列旧稿，PRP 2 条均超口径（嗅觉障碍、距骨软骨），顺延取隆胸超声引导胸肌 I/II 阻滞 25 例对 30 例（11-25）。",
+  "items": [
+    {
+      "id": "2026-11-29-pmid-43104675",
+      "pmid": "43104675",
+      "doi": "10.1177/26893614261501290",
+      "journal": "Facial Plastic Surgery & Aesthetic Medicine",
+      "title": "AI-Based Analysis of Side-Specific Facial Asymmetry Associated with Nasal Deviation in Rhinoplasty Patients",
+      "tags": [
+        "鼻整形",
+        "鼻偏斜",
+        "面部不对称",
+        "人工智能"
+      ],
+      "fact_zh": "回顾性分析单中心 2260 例求诊鼻整形者的标准正面照，用人工智能（artificial intelligence，AI）测量鼻偏角与面部不对称。平均鼻偏角 1.10°±2.02°，鼻偏向哪侧，该侧外眼角到鼻翼基底的距离就更短，相关最强 ρ=0.761。",
+      "take_zh": "创新点：2260 例在同类影像测量研究里样本很大，把鼻偏与中下面部不对称放进同一套自动测量。意义：术前别只盯鼻中线，脸型两侧差别也要一起看；沟通时讲清矫正鼻子未必能改脸型，能少一截术后落差。",
+      "scene_zh": "患者问把鼻子摆正，脸是不是就不歪了，我说鼻子能正，两颊本来的差别还在，这得分开看。",
+      "fact_en": "This single-center retrospective study analyzed preoperative frontal photographs of 2,260 adults evaluated for rhinoplasty, using artificial intelligence (AI) to quantify nasal angle and midfacial and lower facial asymmetry. Mean nasal angle was 1.10° ± 2.02°, and the side toward which the nose deviated consistently showed a shorter lateral canthus-to-nasal-base distance (ρ = 0.761, p < 0.0001).",
+      "take_en": "Its contribution is scale plus a single automated framework linking nasal deviation to midface and lower-face asymmetry. For practice it argues against treating a deviated nose as an isolated deformity: examine and counsel about facial asymmetry, and explain that straightening the nose will not correct the cheeks.",
+      "first_author": "Huang H",
+      "first_affil": "Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA"
+    },
+    {
+      "id": "2026-11-29-pmid-43085748",
+      "pmid": "43085748",
+      "doi": "10.1055/a-3012-8897",
+      "journal": "Facial Plastic Surgery",
+      "title": "From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty",
+      "tags": [
+        "鼻整形",
+        "三维成像",
+        "手机摄影测量",
+        "机器学习"
+      ],
+      "fact_zh": "前瞻纳入 19 例开放鼻整形患者，用手机应用拍外部鼻部与术中软骨支架，生成配对三维点云。以 XGBoost 模型判断下外侧软骨头侧转向，准确率 0.895（95% 置信区间 0.669–0.987），曲线下面积 0.911。",
+      "take_zh": "创新点：首次把手机摄影测量的外鼻形态与术中软骨形态配成可分析的三维记录。意义：目前只是可行性验证，19 例、单一判断指标，还不能替代门诊触诊；但为以后积累病例、做个体化术前设计铺了路。",
+      "scene_zh": "患者问手机拍几张照能不能看出我鼻尖软骨什么样，我说研究里刚能做到，门诊还得靠摸和看。",
+      "fact_en": "In a prospective cohort of 19 patients undergoing open rhinoplasty, smartphone photogrammetry (Polycam) generated paired 3D point clouds of the external nose and the underlying cartilaginous framework. An XGBoost model predicted cephalic orientation of the lower lateral cartilage with an accuracy of 0.895 (95% CI, 0.669–0.987) and an ROC AUC of 0.911 (95% CI, 0.744–1.000).",
+      "take_en": "The novelty is pairing surface photogrammetry with intraoperative cartilage geometry into analysable records. It is proof of concept only — 19 patients and one prediction task — so it cannot replace examination, but it creates the data infrastructure for objective outcome tracking and future patient-specific planning.",
+      "first_author": "Farrokhian N",
+      "first_affil": "The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas City, KS, USA"
+    },
+    {
+      "id": "2026-11-29-pmid-43095448",
+      "pmid": "43095448",
+      "doi": "10.1097/GOX.0000000000008232",
+      "journal": "Plastic and Reconstructive Surgery – Global Open",
+      "title": "Ultrasound-guided Pectoralis I/II Blocks for Decreased Pain and Perioperative Intravenous Medication in Mastopexy",
+      "tags": [
+        "隆胸",
+        "乳房上提",
+        "胸肌阻滞",
+        "加速康复"
+      ],
+      "fact_zh": "回顾 25 例无假体乳房上提术，静脉镇静加超声引导胸肌 I/II 阻滞，与 30 例连续历史对照比较。阻滞组恢复室疼痛评分更低，丙泊酚用量更少，术后静脉和口服止痛药也偏少（接近显著），未见阻滞相关并发症。",
+      "take_zh": "创新点：把胸肌阻滞从隆胸扩展到无假体上提术，并附超声定位与操作视频，别人能照着做。意义：想少用阿片、加快恢复，可把这对阻滞纳入加速康复流程；但样本小、为回顾对照，镇静与药量不能直接照搬。",
+      "scene_zh": "患者问上提完会不会很疼，我说可以在胸壁打一针麻药，醒来没那么疼，止疼药也能少吃。",
+      "fact_en": "This retrospective review compared 25 mastopexy patients managed with intravenous sedation plus ultrasound-guided pectoralis (PECS) I/II blocks against 30 consecutive historical controls. Block patients had significantly lower recovery-room pain scores and lower intraoperative propofol requirements, used fewer intravenous and oral analgesics (approaching significance), and had no block-related complications.",
+      "take_en": "It extends PECS blocks from implant augmentation to mastopexy without implants and provides the ultrasound technique with instructional videos. The practical use is within enhanced recovery pathways to cut opioid and propofol exposure, but the small retrospective design means doses and sedation should not be copied directly.",
+      "first_author": "Mess SA",
+      "first_affil": "Sarah A. Mess MD LLC, Columbia, MD, USA"
+    }
+  ]
+}
