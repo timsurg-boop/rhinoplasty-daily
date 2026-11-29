@@ -8,7 +8,39 @@
 - Sitemap: https://wangmd-cn.com/sitemap.xml
 - 完整归档: https://wangmd-cn.com/archive/
 
-本文仅列最近 14 期（2026-11-29 至 2026-11-16）；更早内容见归档目录。
+本文仅列最近 14 期（2026-11-30 至 2026-11-17）；更早内容见归档目录。
+
+## 2026-11-30
+
+### Immediate post-injection ultrasound assessment of filler concordance with nasal tissue planes
+- 期刊: Journal of Plastic, Reconstructive & Aesthetic Surgery
+- 第一作者: Bayrouti A
+- 单位: Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada
+- PMID: 43103255 | DOI: 10.1016/j.bjps.2026.11.027
+- 事实: 回顾 64 名成人非手术鼻整形的术前与术后即时床旁超声图，比对透明质酸填充剂实际所在层次与计划层次。鼻根只有 43.5%（27/62）落在骨膜上，51.6% 为骨膜上与肌肉或表浅筋膜混层；鼻背 84.2% 在深层；鼻尖 57 处全部位于软骨膜上。
+- 点评: 创新点：把床旁超声用在注射后核对层次，64 例按鼻亚单位给出实际落点。意义：鼻根最容易打错层，术后扫一遍能当场发现；但这是描述性研究、无对照、无并发症随访，不能证明超声能减少血管并发症。
+- English: Pre- and immediate post-injection point-of-care ultrasound images from 64 adults treated with the 3-Point Rhino technique for nonsurgical rhinoplasty were reviewed against the intended tissue plane at each nasal subunit. At the radix only 27/62 deposits (43.5%) were purely supraperiosteal, 51.6% were mixed supraperiosteal and intramuscular/SMAS, and 4.8% were intramuscular/SMAS only; the dorsum was confined to the intended deep plane in 84.2%, and all 57 tip deposits were supraperichondrial. Its value is showing that routine post-injection ultrasound can verify where filler actually landed, subunit by subunit, without being used to guide the injection. The radix is where placement diverges most from plan, so a quick scan there is worth the minute; but this is descriptive, uncontrolled and does not track vascular complications, so it cannot show that imaging lowers risk.
+- Permalink: https://wangmd-cn.com/#2026-11-30-pmid-43103255
+
+### Gain Scores and Residual Postoperative Burden as Correlates of Patient Satisfaction After Primary Septorhinoplasty
+- 期刊: Medicina (Kaunas)
+- 第一作者: Alkaya M
+- 单位: Department of Otorhinolaryngology, Ankara Çubuk State Hospital, Cumhuriyet Mah., Ankara Blv. No:54, 06760 Çubuk, Ankara, Turkey
+- PMID: 43091520 | DOI: 10.3390/medicina62112123
+- 事实: 回顾 112 名初次开放式鼻中隔鼻整形成人，随访至少 12 个月，用 NOSE、SCHNOS 与 ROE 三份量表评分。鼻塞中位分从 50 降到 5，外观困扰从 28 降到 0；外观改善每多 5 分，满意度高 0.74 分，通气改善与满意度无关（p=0.649），术后残留分越低满意度越高。
+- 点评: 创新点：把「改善多少」和「还剩多少问题」放进同一个模型比，112 例、随访一年以上。意义：术前别只承诺能改多少，要把术后残留讲清楚；残留鼻塞和外观不满比手术增量更影响满意度，但为回顾设计、量表有天花板效应。
+- English: This retrospective study with cross-sectional long-term assessment included 112 adults at least 12 months after primary open septorhinoplasty, scored with NOSE, SCHNOS and ROE. Median NOSE fell from 50 to 5 and SCHNOS-C from 28 to 0, and median postoperative ROE was 23/24; each 5-point greater cosmetic improvement was associated with a 0.74-point higher ROE (95% CI 0.29-1.18), whereas NOSE improvement was not (p=0.649), and lower residual NOSE and SCHNOS-C scores were independently associated with higher satisfaction. Its contribution is comparing gain scores against residual burden in one adjusted model in 112 patients followed beyond a year. For consent conversations it argues for stating what will likely remain, not only the expected gain, since residual nasal and cosmetic complaints track satisfaction more closely than the size of the improvement. The design is retrospective and the instruments show ceiling effects, so the numbers describe associations, not causation.
+- Permalink: https://wangmd-cn.com/#2026-11-30-pmid-43091520
+
+### Temporal Trends and Clinical Factors Associated with Implant Selection in Pediatric Cranioplasty: A 16-Year Multicenter Cohort Study
+- 期刊: World Neurosurgery
+- 第一作者: Wu FX
+- 单位: Department of Neurosurgery, Children's Hospital of Fudan University, National Children's Medical Center, Shanghai, China
+- PMID: 43103527 | DOI: 10.1016/j.wneu.2026.125538
+- 事实: 两家儿童医院 16 年共 97 例 18 岁以下颅骨修补，66 例用聚醚醚酮（polyetheretherketone，PEEK），31 例用钛网。缺损面积每大 10 平方厘米，选 PEEK 的校正比值比 1.35；手术年份每晚一年，比值比 1.72，选材随年代明显转向。缺损跨几个颅区与选材的独立关联不显著（P=0.058）。
+- 点评: 创新点：16 年、两中心、97 例，把儿童颅骨修补的选材趋势与影响因素摊开讲，样本在同类里算大。意义：大缺损、近年病例更常用 PEEK，可据此向家长解释为何常推 PEEK；但这只是选择模式，推不出哪种材料更好，别把趋势当疗效。
+- English: Ninety-seven patients under 18 underwent cranioplasty at two pediatric hospitals between 2008 and 2024, 66 with PEEK implants and 31 with titanium mesh. PEEK use increased over time; larger defect area (adjusted OR 1.35 per 10 cm2, 95% CI 1.07-1.70) and more recent year of surgery (adjusted OR 1.72 per year, 95% CI 1.34-2.21) were independently associated with PEEK selection, while anatomical extent was not significant after adjustment (P=0.058). Its contribution is a 16-year, two-centre description of how implant choice in paediatric cranioplasty has shifted and what drives it. It gives a factual basis for explaining to families why PEEK is offered more often for large defects and in recent years. It maps selection patterns only and explicitly does not establish that either material is superior.
+- Permalink: https://wangmd-cn.com/#2026-11-30-pmid-43103527
 
 ## 2026-11-29
 
@@ -18,7 +50,7 @@
 - 单位: Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA
 - PMID: 43104675 | DOI: 10.1177/26893614261501290
 - 事实: 回顾性分析单中心 2260 例求诊鼻整形者的标准正面照，用人工智能（artificial intelligence，AI）测量鼻偏角与面部不对称。平均鼻偏角 1.10°±2.02°，鼻偏向哪侧，该侧外眼角到鼻翼基底的距离就更短，相关最强 ρ=0.761。
-- 点评: 创新点：2260 例在同类影像测量研究里样本很大，把鼻偏与中下面部不对称放进同一套自动测量。意义：术前别只盯鼻中线，脸型两侧差别也要一起看，讲清矫正鼻子未必能改脸型；但单中心回顾、照片测量有误差，不能当诊断标准。
+- 点评: 创新点：2260 例在同类影像测量研究里样本很大，把鼻偏与中下面部不对称放进同一套自动测量。意义：术前别只盯鼻中线，脸型两侧差别也要一起看；沟通时讲清矫正鼻子未必能改脸型，能少一截术后落差。
 - English: This single-center retrospective study analyzed preoperative frontal photographs of 2,260 adults evaluated for rhinoplasty, using artificial intelligence (AI) to quantify nasal angle and midfacial and lower facial asymmetry. Mean nasal angle was 1.10° ± 2.02°, and the side toward which the nose deviated consistently showed a shorter lateral canthus-to-nasal-base distance (ρ = 0.761, p < 0.0001). Its contribution is scale plus a single automated framework linking nasal deviation to midface and lower-face asymmetry. For practice it argues against treating a deviated nose as an isolated deformity: examine and counsel about facial asymmetry, and explain that straightening the nose will not correct the cheeks.
 - Permalink: https://wangmd-cn.com/#2026-11-29-pmid-43104675
 
@@ -375,55 +407,3 @@
 - 点评: 血肿2.5%、血清肿1.25%，比全麻组不差；但这是筛选过的ASA I-II、单术者。
 - English: Eighty ASA I-II patients underwent SMAS plication facelift with platysmaplasty under tumescent local anesthesia over ten years, with a 10% complication rate (hematoma 2.5%) and no conversions to general anesthesia. Those complication rates are respectable, but this is a single-surgeon series in selected ASA I-II patients, not a comparison against general anesthesia.
 - Permalink: https://wangmd-cn.com/#2026-11-17-pmid-42791356
-
-## 2026-11-16
-
-### Pilot Study: Preliminary Experience with Dual-strut Tip Support Using Repurposed Cephalic Trim Cartilage in East Asian Rhinoplasty
-- 期刊: Plastic and Reconstructive Surgery – Global Open
-- 第一作者: Morello AM
-- 单位: From the MSA Surgical Arts, Naha, Okinawa, Japan
-- PMID: 43032422 | DOI: 10.1097/gox.0000000000008245
-- 事实: 10例日本女性初鼻，鼻中隔延伸加头侧软骨重制双柱，随诊平均10.1个月，无感染、外露。
-- 点评: 10例、无对照，原文自称生物力学优势仍是推测；省的是第二块供区，不是手术时间。
-- English: Ten Japanese women undergoing primary rhinoplasty received a trapezoidal septal extension graft plus paired columellar struts made from repurposed cephalic-trim cartilage, with mean follow-up of 10.1 months and no infection, extrusion, septal instability or columellar widening. With 10 patients, no control group and the authors themselves calling the biomechanical advantage theoretical, this is a way to avoid a second donor site rather than a faster operation.
-- Permalink: https://wangmd-cn.com/#2026-11-16-pmid-43032422
-
-### Capsulectomy Following Breast Implant Removal: Evidence-Based Indications and a Framework for Clinical Decision-Making
-- 期刊: Aesthetic Plastic Surgery
-- 第一作者: MChir TB
-- 单位: Specialist Plastic Surgeon, Suite 2, 40 Clyde Road, Berwick, VIC, 3806, Australia
-- PMID: 42881298 | DOI: 10.1007/s00266-026-06365-2
-- 事实: 综述：无研究直接比较切除与保留包膜；9590例预注册队列未见BII症状差异，切除并发症更高。
-- 点评: 包膜切除只有四个指征：确诊ALCL、包膜恶变、有症状钙化影响钼靶、III–IV级挛缩。其余别当常规。
-- English: This review finds no study directly comparing explantation with and without capsulectomy; the only pre-registered controlled cohort (n=9590) showed no difference in BII symptom prevalence, and capsulectomy carries more complications. Capsulectomy is supported by four indications — confirmed BIA-ALCL, capsular malignancy, symptomatic calcification impairing mammography, and grade III-IV contracture — and should not be routine beyond them.
-- Permalink: https://wangmd-cn.com/#2026-11-16-pmid-42881298
-
-### Interval to Secondary Facelift: A Match-Cohort Analysis of Interval Time, Technique, and Complications
-- 期刊: Aesthetic Surgery Journal
-- 第一作者: Mandelbaum M
-- 单位: 
-- PMID: 42741888 | DOI: 10.1093/asj/sjag161
-- 事实: 97对97配对：二次拉皮比初次短44.3分钟、更多用SMAS折叠，并发症无差异；间隔平均10.7年。
-- 点评: 二次拉皮不必当高风险拒掉；初次越年轻间隔越长（r=-0.44）。单术者回顾性，别当承诺。
-- English: In 97 matched pairs, secondary facelifts took 44.3 minutes less than primaries and used SMAS plication more often, with complication rates no different; the mean interval was 10.7 years. A secondary facelift is not inherently high risk, and younger age at the primary operation predicted a longer interval (r=-0.44), but this is a single-surgeon retrospective cohort and not a promise.
-- Permalink: https://wangmd-cn.com/#2026-11-16-pmid-42741888
-
-### Predictors and Themes of Perioperative Patient-Initiated Communication in Septorhinoplasty
-- 期刊: The Laryngoscope
-- 第一作者: Tripuraneni P
-- 单位: Department of Otolaryngology-Head and Neck Surgery, MedStar Georgetown University Hospital, Washington, District of Columbia, USA
-- PMID: 42864859 | DOI: 10.1002/lary.70990
-- 事实: 306例鼻中隔鼻整形，64%在围手术期主动联系医疗组；术前问流程31%、问用药28%。
-- 点评: 六成人会来问，问的是流程和用药，不是并发症；回顾性单中心，但术前须知该按这两块重写。
-- English: Among 306 septorhinoplasties, 197 patients (64%) initiated contact with the care team in the 30 days before or after surgery, with procedural details (31%) and medication questions (28%) leading preoperatively. Most calls are about logistics and medication rather than complications, so the preoperative handout should be rebuilt around those two topics, though this is a single-center retrospective review.
-- Permalink: https://wangmd-cn.com/#2026-11-16-pmid-42864859
-
-### Stabilizing breast implants with the double anchor capsule flap technique: insights from a retrospective case series of 30 patients
-- 期刊: JPRAS Open
-- 第一作者: Franco Arias DA
-- 单位: Interquirofanos, Cl. 7 #39 107 Piso3 y 4, Medellín, Colombia
-- PMID: 43032105 | DOI: 10.1016/j.jpra.2026.10.018
-- 事实: 30例双侧翻修用双锚定包膜瓣固定假体，平均减容22.3cc，1年无复发下垂、无错位、无并发症。
-- 点评: 0并发症的30例单臂系列不能当发生率；值得学的是拿血供包膜当锚，不是那个0。
-- English: In 30 bilateral revision cases using the double-anchor capsule flap technique, implant volume was reduced by a mean of 22.3 cc and there was no recurrent ptosis, malposition or complication at one year. A single-arm series of 30 with zero complications is not an incidence rate; the transferable idea is anchoring to vascularized capsule, not the zero.
-- Permalink: https://wangmd-cn.com/#2026-11-16-pmid-43032105

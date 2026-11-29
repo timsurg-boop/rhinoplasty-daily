@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30T07:40:00+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-23..11-30；7 日内鼻整形新增均为叙述性综述或摘要缺失（43070493、43072744、43074493），按评点口径不够，补收未评点旧稿：11-17 非手术鼻整形填充层次床旁超声 64 例、10-30 鼻中隔鼻整形增量与残留负担 112 例。第 3 条轮换：昨日隆胸，按序应轮 PRP（本期 2 条均超口径：新冠嗅觉障碍、距骨软骨），顺延取颅骨修复儿童颅骨修补选材 16 年 97 例（11-27）；11-28 亦为颅骨修复，隔日不连。",
+  "items": [
+    {
+      "id": "2026-11-30-pmid-43103255",
+      "pmid": "43103255",
+      "doi": "10.1016/j.bjps.2026.11.027",
+      "journal": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+      "title": "Immediate post-injection ultrasound assessment of filler concordance with nasal tissue planes",
+      "tags": [
+        "鼻整形",
+        "非手术鼻整形",
+        "透明质酸",
+        "超声"
+      ],
+      "fact_zh": "回顾 64 名成人非手术鼻整形的术前与术后即时床旁超声图，比对透明质酸填充剂实际所在层次与计划层次。鼻根只有 43.5%（27/62）落在骨膜上，51.6% 为骨膜上与肌肉或表浅筋膜混层；鼻背 84.2% 在深层；鼻尖 57 处全部位于软骨膜上。",
+      "take_zh": "创新点：把床旁超声用在注射后核对层次，64 例按鼻亚单位给出实际落点。意义：鼻根最容易打错层，术后扫一遍能当场发现；但这是描述性研究、无对照、无并发症随访，不能证明超声能减少血管并发症。",
+      "scene_zh": "患者问打鼻子会不会打进血管，我说打完给你扫个超声，看药是不是在该在的那一层。",
+      "fact_en": "Pre- and immediate post-injection point-of-care ultrasound images from 64 adults treated with the 3-Point Rhino technique for nonsurgical rhinoplasty were reviewed against the intended tissue plane at each nasal subunit. At the radix only 27/62 deposits (43.5%) were purely supraperiosteal, 51.6% were mixed supraperiosteal and intramuscular/SMAS, and 4.8% were intramuscular/SMAS only; the dorsum was confined to the intended deep plane in 84.2%, and all 57 tip deposits were supraperichondrial.",
+      "take_en": "Its value is showing that routine post-injection ultrasound can verify where filler actually landed, subunit by subunit, without being used to guide the injection. The radix is where placement diverges most from plan, so a quick scan there is worth the minute; but this is descriptive, uncontrolled and does not track vascular complications, so it cannot show that imaging lowers risk.",
+      "first_author": "Bayrouti A",
+      "first_affil": "Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada"
+    },
+    {
+      "id": "2026-11-30-pmid-43091520",
+      "pmid": "43091520",
+      "doi": "10.3390/medicina62112123",
+      "journal": "Medicina (Kaunas)",
+      "title": "Gain Scores and Residual Postoperative Burden as Correlates of Patient Satisfaction After Primary Septorhinoplasty",
+      "tags": [
+        "鼻整形",
+        "鼻中隔鼻整形",
+        "患者报告结局",
+        "满意度"
+      ],
+      "fact_zh": "回顾 112 名初次开放式鼻中隔鼻整形成人，随访至少 12 个月，用 NOSE、SCHNOS 与 ROE 三份量表评分。鼻塞中位分从 50 降到 5，外观困扰从 28 降到 0；外观改善每多 5 分，满意度高 0.74 分，通气改善与满意度无关（p=0.649），术后残留分越低满意度越高。",
+      "take_zh": "创新点：把「改善多少」和「还剩多少问题」放进同一个模型比，112 例、随访一年以上。意义：术前别只承诺能改多少，要把术后残留讲清楚；残留鼻塞和外观不满比手术增量更影响满意度，但为回顾设计、量表有天花板效应。",
+      "scene_zh": "患者问做完能好多少，我说你先想想剩下那点不满意受不受得了，那个比多改几分更决定你以后满不满意。",
+      "fact_en": "This retrospective study with cross-sectional long-term assessment included 112 adults at least 12 months after primary open septorhinoplasty, scored with NOSE, SCHNOS and ROE. Median NOSE fell from 50 to 5 and SCHNOS-C from 28 to 0, and median postoperative ROE was 23/24; each 5-point greater cosmetic improvement was associated with a 0.74-point higher ROE (95% CI 0.29-1.18), whereas NOSE improvement was not (p=0.649), and lower residual NOSE and SCHNOS-C scores were independently associated with higher satisfaction.",
+      "take_en": "Its contribution is comparing gain scores against residual burden in one adjusted model in 112 patients followed beyond a year. For consent conversations it argues for stating what will likely remain, not only the expected gain, since residual nasal and cosmetic complaints track satisfaction more closely than the size of the improvement. The design is retrospective and the instruments show ceiling effects, so the numbers describe associations, not causation.",
+      "first_author": "Alkaya M",
+      "first_affil": ""
+    },
+    {
+      "id": "2026-11-30-pmid-43103527",
+      "pmid": "43103527",
+      "doi": "10.1016/j.wneu.2026.125538",
+      "journal": "World Neurosurgery",
+      "title": "Temporal Trends and Clinical Factors Associated with Implant Selection in Pediatric Cranioplasty: A 16-Year Multicenter Cohort Study",
+      "tags": [
+        "颅骨修复",
+        "儿童",
+        "聚醚醚酮",
+        "钛网"
+      ],
+      "fact_zh": "两家儿童医院 16 年共 97 例 18 岁以下颅骨修补，66 例用聚醚醚酮（polyetheretherketone，PEEK），31 例用钛网。缺损面积每大 10 平方厘米，选 PEEK 的校正比值比 1.35；手术年份每晚一年，比值比 1.72，选材随年代明显转向。缺损跨几个颅区与选材的独立关联不显著（P=0.058）。",
+      "take_zh": "创新点：16 年、两中心、97 例，把儿童颅骨修补的选材趋势与影响因素摊开讲，样本在同类里算大。意义：大缺损、近年病例更常用 PEEK，可据此向家长解释为何常推 PEEK；但这只是选择模式，推不出哪种材料更好，别把趋势当疗效。",
+      "scene_zh": "家长问孩子补颅骨用哪种材料好，我说缺损大、这几年我们更常选 PEEK，但哪种更好现在还没有定论。",
+      "fact_en": "Ninety-seven patients under 18 underwent cranioplasty at two pediatric hospitals between 2008 and 2024, 66 with PEEK implants and 31 with titanium mesh. PEEK use increased over time; larger defect area (adjusted OR 1.35 per 10 cm2, 95% CI 1.07-1.70) and more recent year of surgery (adjusted OR 1.72 per year, 95% CI 1.34-2.21) were independently associated with PEEK selection, while anatomical extent was not significant after adjustment (P=0.058).",
+      "take_en": "Its contribution is a 16-year, two-centre description of how implant choice in paediatric cranioplasty has shifted and what drives it. It gives a factual basis for explaining to families why PEEK is offered more often for large defects and in recent years. It maps selection patterns only and explicitly does not establish that either material is superior.",
+      "first_author": "Wu FX",
+      "first_affil": "Department of Neurosurgery, Children's Hospital of Fudan University, National Children's Medical Center, Shanghai, China"
+    }
+  ]
+}
