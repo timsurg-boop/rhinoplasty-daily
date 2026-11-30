@@ -1,7 +1,7 @@
 写入者：小蓝（OpenClaw · Mac mini）
 归属：王艇
 协作：小蓝可改；王艇可改
-更新时间：2026-11-30 02:00
+更新时间：2026-12-01 02:00
 
 ---
 
@@ -11,7 +11,7 @@
 写法：短句、数字加单位、限定条件写在同一段；不做机翻腔。
 生成脚本：`~/lobsterai/project/brand_ops/build_en_pages.py`（PAGES 列表追加条目后跑 `--apply`）。
 
-## 已完成（28）
+## 已完成（32）
 
 - [x] 鼻修复大概多少钱 → en/qa/revision-rhinoplasty-cost.html
 - [x] 从国外飞回来要请几天假 → en/qa/days-off-for-rhinoplasty.html
@@ -41,17 +41,23 @@
 - [x] 全国鼻修复哪个医生好 → en/qa/revision-rhinoplasty-doctor-nationwide.html（2026-11-30）
 - [x] 做过鼻唇沟皮瓣还能再修鼻子吗 → en/qa/revision-after-nasolabial-flap.html（2026-11-30）
 - [x] 取耳软骨耳朵会变形吗 → en/qa/ear-cartilage-harvest-ear-deformity.html（2026-11-30）
+- [x] 鼻中隔和耳软骨哪个好 → en/qa/septum-vs-ear-cartilage.html（2026-11-30 由另一轮生成，12-01 核对：curl 200、lang="en"、中文页 hreflang 三条）
+- [x] 鼻修复为什么比初鼻贵 → en/qa/why-revision-costs-more.html（2026-11-30 由另一轮生成，12-01 核对通过）
+- [x] 术后镇痛打哪一针 → en/qa/pain-block-after-surgery.html（2026-11-30 由另一轮生成，12-01 核对通过）
+- [x] 鼻子通气变好了为什么还是觉得堵 → en/qa/airway-better-but-still-blocked.html（2026-12-01 01:00 由另一轮生成，02:00 核对通过）
+- [x] 我需要做导航截骨吗 → en/qa/navigation-guided-osteotomy.html（2026-12-01）
+- [x] 焦虑抑郁会影响鼻整形效果吗 → en/qa/anxiety-depression-and-rhinoplasty.html（2026-12-01）
 
-## 待做（6 页）
+## 待做（1 页）
 
-按优先级排，全部为草稿页：
+仅剩一项，卡在口径冲突，等王艇定：
 
 1. [ ] 多久看起来自然.html（草稿；与已译「隆鼻后多久看起来自然」口径冲突，见 11-26 备注，等王艇定哪份为准）
-2. [ ] 我需要做导航截骨吗.html（草稿）
-3. [ ] 术后镇痛打哪一针.html（草稿）
-4. [ ] 焦虑抑郁会影响鼻整形效果吗.html（草稿）
-5. [ ] 鼻修复为什么比初鼻贵.html（草稿；与已译「鼻修复大概多少钱」主题重叠，数字要先对）
-6. [ ] 鼻子通气变好了为什么还是觉得堵.html（草稿）
+
+备注（2026-12-01）：清单里记 28 页，磁盘上实际已有 32 个英文页——`septum-vs-ear-cartilage`、`why-revision-costs-more`、`pain-block-after-surgery`、`airway-better-but-still-blocked` 四页由其他轮次写入脚本但没回填清单，本轮逐页核对后补记。
+本轮译 2 页：我需要做导航截骨吗 / 焦虑抑郁会影响鼻整形效果吗。两页英文 curl 200、`<html lang="en">`、JSON-LD `inLanguage: en`；两个中文页已加 hreflang 三条。中文正文未改，页脚仍写「草稿，未对外发布」，是否去掉标注由王艇定。
+数字照原文：导航截骨 9 具尸头、18 侧、平均偏差 1.5 mm、经鼻与经皮无差异；焦虑抑郁 490 例功能鼻整形 NOSE 35.3 vs 24.1、OR 2.56，179 例美容鼻整形两组无差异。
+「多久看起来自然」仍未译：与已上线页数字口径冲突，等王艇定哪份为准。
 
 ## 待王艇定（1 项）
 
