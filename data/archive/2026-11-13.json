@@ -1,63 +1,63 @@
 {
- "date": "2026-11-13",
- "updated": "2026-11-13T07:40:00+08:00",
- "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
- "window": "2026-11-06..2026-11-13（鼻整形扩至 2026-11-03；拉皮为预印本）",
- "items": [
-  {
-   "id": "2026-11-13-pmid-43007373",
-   "pmid": "43007373",
-   "doi": "10.1007/s00266-026-06413-x",
-   "journal": "Aesthetic Plastic Surgery",
-   "title": "Prospective Assessment of Nasal Airway Function After Primary Open Rhinoplasty",
-   "tags": [
-    "鼻整形",
-    "鼻通气",
-    "前瞻性"
-   ],
-   "fact_zh": "32例美容开鼻鼻整形3个月，PNIF 76.9→86.2，NOSE 23.4→14.3，鼻塞感略差。",
-   "take_zh": "功能没变差、反而改善；但客观气流与患者感受互不相关，别拿PNIF替病人说话。",
-   "scene_zh": "做完鼻子气更顺了，可你舒不舒服，跟仪器测的不一定一致。",
-   "fact_en": "In 32 aesthetic-only open rhinoplasties, PNIF rose from 76.9 to 86.2 L/min and NOSE fell from 23.4 to 14.3 at 3 months, though the nasal-fullness item worsened slightly.",
-   "take_en": "Airway function was preserved and even improved, but objective airflow and patient-reported scores did not correlate, so neither can stand in for the other.",
-   "first_author": "Koçdemir Erul N",
-   "first_affil": "Department of Otorhinolaryngology-Head and Neck Surgery, Beypazarı State Hospital, Ankara, Turkey"
-  },
-  {
-   "id": "2026-11-13-pmid-43001659",
-   "pmid": "43001659",
-   "doi": "10.1097/SCS.0000000000011731",
-   "journal": "Journal of Craniofacial Surgery",
-   "title": "A Single Rib Integrated Scaffold for Semiopen Revision Rhinoplasty After Nasolabial Flap",
-   "tags": [
-    "鼻整形",
-    "二次鼻整形",
-    "肋软骨"
-   ],
-   "fact_zh": "20例鼻唇沟皮瓣后翻修，四段肋软骨支架经双侧鼻翼缘送入，12个月ROE 48.5→88.2。",
-   "take_zh": "瘢痕挛缩做不了常规开放式时，这条路走得通；单术者20例，只算可行，不算优选。",
-   "scene_zh": "之前做过皮瓣、鼻子里面全是疤的，可以分四块从鼻翼缘送进去拼。",
-   "fact_en": "In 20 revision cases after nasolabial flap, a four-component rib scaffold delivered through bilateral alar rim incisions raised ROE from 48.5 to 88.2 at 12 months with no infection or extrusion.",
-   "take_en": "A workable route when scar contracture makes the standard open approach hazardous, but this single-surgeon series of 20 establishes feasibility, not superiority.",
-   "first_author": "Wu S",
-   "first_affil": "Department of Rhinoplasty and Nasal Reconstruction, Plastic Surgery Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, China"
-  },
-  {
-   "id": "2026-11-13-doi-10.21203-rs.3.rs-11330171",
-   "pmid": "",
-   "doi": "10.21203/rs.3.rs-11330171/v1",
-   "journal": "Research Square (preprint)",
-   "title": "Postoperative nausea and vomiting after facelift surgery despite routine dual antiemetic prophylaxis",
-   "tags": [
-    "拉皮",
-    "麻醉",
-    "PONV"
-   ],
-   "fact_zh": "220例拉皮，96%用了地塞米松+昂丹司琼，仍62.3%发生恶心呕吐，49%呕吐，住院多9小时。",
-   "take_zh": "拉皮加眼睑、手术时间长，PONV风险明显升高；Apfel评分在这里不灵，双药预防不够。",
-   "scene_zh": "拉皮加双眼皮一起做、时间又长的，术后吐的概率很高，止吐得提前加码。",
-   "fact_en": "In 220 facelifts with 96% receiving dexamethasone plus ondansetron, PONV still occurred in 62.3%, vomiting in 49%, and hospital stay was 9 hours longer.",
-   "take_en": "Concurrent blepharoplasty (OR 5.67) and longer operative time drove PONV while the Apfel score failed to predict it, so dual prophylaxis is not enough in combined long cases."
-  }
- ]
+  "date": "2026-11-13",
+  "updated": "2026-11-13T07:40:00+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-06..2026-11-13（鼻整形扩至 2026-11-03；拉皮为预印本）",
+  "items": [
+    {
+      "id": "2026-11-13-pmid-43007373",
+      "pmid": "43007373",
+      "doi": "10.1007/s00266-026-06413-x",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Prospective Assessment of Nasal Airway Function After Primary Open Rhinoplasty",
+      "tags": [
+        "鼻整形",
+        "鼻通气",
+        "前瞻性"
+      ],
+      "fact_zh": "32例美容开鼻鼻整形3个月，PNIF 76.9→86.2，NOSE 23.4→14.3，鼻塞感略差。",
+      "take_zh": "功能没变差、反而改善；但客观气流与患者感受互不相关，别拿PNIF替病人说话。",
+      "scene_zh": "做完鼻子气更顺了，可你舒不舒服，跟仪器测的不一定一致。",
+      "fact_en": "In 32 aesthetic-only open rhinoplasties, PNIF rose from 76.9 to 86.2 L/min and NOSE fell from 23.4 to 14.3 at 3 months, though the nasal-fullness item worsened slightly.",
+      "take_en": "Airway function was preserved and even improved, but objective airflow and patient-reported scores did not correlate, so neither can stand in for the other.",
+      "first_author": "Koçdemir Erul N",
+      "first_affil": "Department of Otorhinolaryngology-Head and Neck Surgery, Beypazarı State Hospital, Ankara, Turkey. nurbanukocdemir@gmail.com"
+    },
+    {
+      "id": "2026-11-13-pmid-43001659",
+      "pmid": "43001659",
+      "doi": "10.1097/SCS.0000000000011731",
+      "journal": "Journal of Craniofacial Surgery",
+      "title": "A Single Rib Integrated Scaffold for Semiopen Revision Rhinoplasty After Nasolabial Flap",
+      "tags": [
+        "鼻整形",
+        "二次鼻整形",
+        "肋软骨"
+      ],
+      "fact_zh": "20例鼻唇沟皮瓣后翻修，四段肋软骨支架经双侧鼻翼缘送入，12个月ROE 48.5→88.2。",
+      "take_zh": "瘢痕挛缩做不了常规开放式时，这条路走得通；单术者20例，只算可行，不算优选。",
+      "scene_zh": "之前做过皮瓣、鼻子里面全是疤的，可以分四块从鼻翼缘送进去拼。",
+      "fact_en": "In 20 revision cases after nasolabial flap, a four-component rib scaffold delivered through bilateral alar rim incisions raised ROE from 48.5 to 88.2 at 12 months with no infection or extrusion.",
+      "take_en": "A workable route when scar contracture makes the standard open approach hazardous, but this single-surgeon series of 20 establishes feasibility, not superiority.",
+      "first_author": "Wu S",
+      "first_affil": "Department of Rhinoplasty and Nasal Reconstruction, Plastic Surgery Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, China"
+    },
+    {
+      "id": "2026-11-13-doi-10.21203-rs.3.rs-11330171",
+      "pmid": "",
+      "doi": "10.21203/rs.3.rs-11330171/v1",
+      "journal": "Research Square (preprint)",
+      "title": "Postoperative nausea and vomiting after facelift surgery despite routine dual antiemetic prophylaxis",
+      "tags": [
+        "拉皮",
+        "麻醉",
+        "PONV"
+      ],
+      "fact_zh": "220例拉皮，96%用了地塞米松+昂丹司琼，仍62.3%发生恶心呕吐，49%呕吐，住院多9小时。",
+      "take_zh": "拉皮加眼睑、手术时间长，PONV风险明显升高；Apfel评分在这里不灵，双药预防不够。",
+      "scene_zh": "拉皮加双眼皮一起做、时间又长的，术后吐的概率很高，止吐得提前加码。",
+      "fact_en": "In 220 facelifts with 96% receiving dexamethasone plus ondansetron, PONV still occurred in 62.3%, vomiting in 49%, and hospital stay was 9 hours longer.",
+      "take_en": "Concurrent blepharoplasty (OR 5.67) and longer operative time drove PONV while the Apfel score failed to predict it, so dual prophylaxis is not enough in combined long cases."
+    }
+  ]
 }

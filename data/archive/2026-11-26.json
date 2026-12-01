@@ -1,27 +1,27 @@
 {
- "date": "2026-11-26",
- "updated": "2026-11-26T07:31:25+08:00",
- "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
- "window": "2026-11-19..11-26；鼻整形 2 条（11-20 新鲜冷冻尸体肋/耳软骨植片准备 10 具、11-23 单侧唇裂中期鼻整形家长问卷 20 例）；第 3 条按轮换取颅骨修复（11-20 去骨瓣减压后精神心理结局系统综述 24 项/877 例）；拉皮 1 条（颧面神经术中定位）昨日已用、今日不重；隆胸 2 条（乳房上提 84 例、未成年人手术综述）本轮不取；PRP 仅骨科、喉科、勃起功能、毛发及大鼠颅骨缺损条目，不取；小阴唇 0 条。",
- "items": [
-  {
-   "id": "2026-11-26-pmid-43070921",
-   "pmid": "43070921",
-   "doi": "10.1097/scs.0000000000013603",
-   "journal": "Journal of Craniofacial Surgery",
-   "title": "Perception Meets Precision: Parent-Reported Outcomes of Intermediate Rhinoplasty in Unilateral Cleft Lip",
-   "tags": [
-    "鼻整形",
-    "唇裂鼻",
-    "患者报告结局"
-   ],
-   "fact_zh": "印尼唇腭裂中心 2019–2025 年的中期鼻整形患儿，28 位家长中 20 位完成 Byrne 问卷，随访 1.5 个月至 6 年。90% 满意；鼻尖突度中位分 5 升到 8.5，对称性 5 到 7，通气 8 到 9。",
-   "take_zh": "创新点：用经验证的问卷把家长眼中的效果量成可比的分数，随访跨度近 6 年。意义：术前谈话可以把突度、对称性大概能改善多少讲成具体档次，不只说会好看一些；但无对照、年龄跨度大，只能当参考。",
-   "scene_zh": "家长问孩子唇裂的鼻子现在做还是等长大做，我说中期先做一回，多数家长事后觉得鼻尖立起来了，但一次做不完美，长大还要再看。",
-   "fact_en": "Parents of children with unilateral cleft lip and palate who had intermediate rhinoplasty at Indonesia's national cleft centre between 2019 and 2025 were surveyed with the validated Byrne Questionnaire; 20 of 28 eligible parents responded (71.4%), with follow-up from 1.5 months to almost 6 years. Ninety percent reported satisfaction, and median scores rose from 5 to 8.5 for tip projection, 5 to 7 for symmetry, 5 to 7 for appearance and 8 to 9 for breathing.",
-   "take_en": "The innovation is quantifying the parent's view with a validated instrument across a follow-up span of nearly six years, albeit in a small single-centre sample. It lets a consultation put expected gains in projection and symmetry into concrete grades instead of vague reassurance, but the absence of a control group and the wide age range keep it at the level of reference data.",
-   "first_author": "Bangun K",
-   "first_affil": "Division of Plastic Reconstructive and Aesthetic Surgery, Universitas Indonesia - Cipto Mangunkusumo Hospital, Jakarta, Indonesia"
-  }
- ]
+  "date": "2026-11-26",
+  "updated": "2026-11-26T07:31:25+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-19..11-26；鼻整形 2 条（11-20 新鲜冷冻尸体肋/耳软骨植片准备 10 具、11-23 单侧唇裂中期鼻整形家长问卷 20 例）；第 3 条按轮换取颅骨修复（11-20 去骨瓣减压后精神心理结局系统综述 24 项/877 例）；拉皮 1 条（颧面神经术中定位）昨日已用、今日不重；隆胸 2 条（乳房上提 84 例、未成年人手术综述）本轮不取；PRP 仅骨科、喉科、勃起功能、毛发及大鼠颅骨缺损条目，不取；小阴唇 0 条。",
+  "items": [
+    {
+      "id": "2026-11-26-pmid-43070921",
+      "pmid": "43070921",
+      "doi": "10.1097/scs.0000000000013603",
+      "journal": "Journal of Craniofacial Surgery",
+      "title": "Perception Meets Precision: Parent-Reported Outcomes of Intermediate Rhinoplasty in Unilateral Cleft Lip",
+      "tags": [
+        "鼻整形",
+        "唇裂鼻",
+        "患者报告结局"
+      ],
+      "fact_zh": "印尼唇腭裂中心 2019–2025 年的中期鼻整形患儿，28 位家长中 20 位完成 Byrne 问卷，随访 1.5 个月至 6 年。90% 满意；鼻尖突度中位分 5 升到 8.5，对称性 5 到 7，通气 8 到 9。",
+      "take_zh": "创新点：用经验证的问卷把家长眼中的效果量成可比的分数，随访跨度近 6 年。意义：术前谈话可以把突度、对称性大概能改善多少讲成具体档次，不只说会好看一些；但无对照、年龄跨度大，只能当参考。",
+      "scene_zh": "家长问孩子唇裂的鼻子现在做还是等长大做，我说中期先做一回，多数家长事后觉得鼻尖立起来了，但一次做不完美，长大还要再看。",
+      "fact_en": "Parents of children with unilateral cleft lip and palate who had intermediate rhinoplasty at Indonesia's national cleft centre between 2019 and 2025 were surveyed with the validated Byrne Questionnaire; 20 of 28 eligible parents responded (71.4%), with follow-up from 1.5 months to almost 6 years. Ninety percent reported satisfaction, and median scores rose from 5 to 8.5 for tip projection, 5 to 7 for symmetry, 5 to 7 for appearance and 8 to 9 for breathing.",
+      "take_en": "The innovation is quantifying the parent's view with a validated instrument across a follow-up span of nearly six years, albeit in a small single-centre sample. It lets a consultation put expected gains in projection and symmetry into concrete grades instead of vague reassurance, but the absence of a control group and the wide age range keep it at the level of reference data.",
+      "first_author": "Bangun K",
+      "first_affil": "Division of Plastic Reconstructive and Aesthetic Surgery, Faculty of Medicine, Universitas Indonesia -Cipto Mangunkusumo Hospital, Jakarta, Indonesia"
+    }
+  ]
 }

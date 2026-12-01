@@ -8,7 +8,19 @@
 - Sitemap: https://wangmd-cn.com/sitemap.xml
 - 完整归档: https://wangmd-cn.com/archive/
 
-本文仅列最近 14 期（2026-12-01 至 2026-11-18）；更早内容见归档目录。
+本文仅列最近 14 期（2026-12-02 至 2026-11-19）；更早内容见归档目录。
+
+## 2026-12-02
+
+### The Evolution of Virtual Surgical Planning in Facial Plastic and Reconstructive Surgery (review)
+- 期刊: Facial Plastic Surgery
+- 第一作者: Kim ML
+- 单位: University of Southern California, Caruso Department of Otolaryngology - Head & Neck Surgery, California, United States, Los Angeles
+- PMID: 43113170 | DOI: 10.1055/a-3012-8993
+- 事实: 叙述性综述，无合并样本：按二维头影测量、计算机辅助设计制造导板、人工智能与增强现实三代，梳理虚拟手术规划在面整形与重建外科的演进。正颌、眶周手术精度有提升，鼻整形的规划与结果符合度反而下降。
+- 点评: 创新点：少见地把鼻整形单拎出来，指出数字化规划在鼻子上反而不如别的部位准。意义：三维模拟图不能当承诺给患者看，鼻部软组织回缩和软骨变形不在模型里；谈方案时要说清只是方向参考，别让患者按图验收。
+- English: This narrative review, with no pooled sample, traces virtual surgical planning (VSP) through three eras: two-dimensional cephalometric planning, computer-aided design and manufacturing (CAD/CAM) guides, and AI with augmented and virtual reality. It reports shorter operative time in fibula free-flap mandibular reconstruction and better accuracy in orthognathic and orbital surgery, but declining plan-to-result conformity in rhinoplasty. AI planning tools still lack external validation. Its value is naming rhinoplasty as the weak spot: digital planning predicts the result less well in the nose than elsewhere. Simulation images should not be shown to patients as a promise, because soft-tissue contraction and cartilage distortion are outside the model. Treat them as directional reference, not a specification to be met.
+- Permalink: https://wangmd-cn.com/#2026-12-02-pmid-43113170
 
 ## 2026-12-01
 
@@ -17,7 +29,7 @@
 ### Immediate post-injection ultrasound assessment of filler concordance with nasal tissue planes
 - 期刊: Journal of Plastic, Reconstructive & Aesthetic Surgery
 - 第一作者: Bayrouti A
-- 单位: Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada
+- 单位: Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada. Electronic address: Ali.Bayrouti@ucalgary.ca
 - PMID: 43103255 | DOI: 10.1016/j.bjps.2026.11.027
 - 事实: 回顾 64 名成人非手术鼻整形的术前与术后即时床旁超声图，比对透明质酸填充剂实际所在层次与计划层次。鼻根只有 43.5%（27/62）落在骨膜上，51.6% 为骨膜上与肌肉或表浅筋膜混层；鼻背 84.2% 在深层；鼻尖 57 处全部位于软骨膜上。
 - 点评: 创新点：把床旁超声用在注射后核对层次，64 例按鼻亚单位给出实际落点。意义：鼻根最容易打错层，术后扫一遍能当场发现；但这是描述性研究、无对照、无并发症随访，不能证明超声能减少血管并发症。
@@ -37,7 +49,7 @@
 ### Temporal Trends and Clinical Factors Associated with Implant Selection in Pediatric Cranioplasty: A 16-Year Multicenter Cohort Study
 - 期刊: World Neurosurgery
 - 第一作者: Wu FX
-- 单位: Department of Neurosurgery, Children's Hospital of Fudan University, National Children's Medical Center, Shanghai, China
+- 单位: Department of Neurosurgery, Children's Hospital of Fudan University, National Children's Medical Center, No.399 Wanyuan Road, Shanghai, China, 201200
 - PMID: 43103527 | DOI: 10.1016/j.wneu.2026.125538
 - 事实: 两家儿童医院 16 年共 97 例 18 岁以下颅骨修补，66 例用聚醚醚酮（polyetheretherketone，PEEK），31 例用钛网。缺损面积每大 10 平方厘米，选 PEEK 的校正比值比 1.35；手术年份每晚一年，比值比 1.72，选材随年代明显转向。缺损跨几个颅区与选材的独立关联不显著（P=0.058）。
 - 点评: 创新点：16 年、两中心、97 例，把儿童颅骨修补的选材趋势与影响因素摊开讲，样本在同类里算大。意义：大缺损、近年病例更常用 PEEK，可据此向家长解释为何常推 PEEK；但这只是选择模式，推不出哪种材料更好，别把趋势当疗效。
@@ -49,7 +61,7 @@
 ### AI-Based Analysis of Side-Specific Facial Asymmetry Associated with Nasal Deviation in Rhinoplasty Patients
 - 期刊: Facial Plastic Surgery & Aesthetic Medicine
 - 第一作者: Huang H
-- 单位: Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA
+- 单位: Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, California, USA
 - PMID: 43104675 | DOI: 10.1177/26893614261501290
 - 事实: 回顾性分析单中心 2260 例求诊鼻整形者的标准正面照，用人工智能（artificial intelligence，AI）测量鼻偏角与面部不对称。平均鼻偏角 1.10°±2.02°，鼻偏向哪侧，该侧外眼角到鼻翼基底的距离就更短，相关最强 ρ=0.761。
 - 点评: 创新点：2260 例在同类影像测量研究里样本很大，把鼻偏与中下面部不对称放进同一套自动测量。意义：术前别只盯鼻中线，脸型两侧差别也要一起看；沟通时讲清矫正鼻子未必能改脸型，能少一截术后落差。
@@ -59,7 +71,7 @@
 ### Ultrasound-guided Pectoralis I/II Blocks for Decreased Pain and Perioperative Intravenous Medication in Mastopexy
 - 期刊: Plastic and Reconstructive Surgery – Global Open
 - 第一作者: Mess SA
-- 单位: Sarah A. Mess MD LLC, Columbia, MD, USA
+- 单位: From the Sarah A. Mess MD LLC, Columbia, MD
 - PMID: 43095448 | DOI: 10.1097/GOX.0000000000008232
 - 事实: 回顾 25 例无假体乳房上提术，静脉镇静加超声引导胸肌 I/II 阻滞，与 30 例连续历史对照比较。阻滞组恢复室疼痛评分更低，丙泊酚用量更少，术后静脉和口服止痛药也偏少（接近显著），未见阻滞相关并发症。
 - 点评: 创新点：把胸肌阻滞从隆胸扩展到无假体上提术，并附超声定位与操作视频，别人能照着做。意义：想少用阿片、加快恢复，可把这对阻滞纳入加速康复流程；但样本小、为回顾对照，镇静与药量不能直接照搬。
@@ -81,7 +93,7 @@
 ### Augmented and Virtual Reality in Facial Plastic and Reconstructive Surgery: A Narrative Review
 - 期刊: Facial Plastic Surgery
 - 第一作者: Reddy P
-- 单位: Department of Otolaryngology-Head and Neck Surgery, Emory University School of Medicine, Atlanta, GA, USA
+- 单位: Emory University School of Medicine, Department of Otolaryngology - Head and Neck Surgery, Georgia, United States, Atlanta
 - PMID: 43078468 | DOI: 10.1055/a-2998-9360
 - 事实: 叙述性综述梳理增强现实（augmented reality，AR）与虚拟现实（virtual reality，VR）在面部整形重建的进展：AR 导航配准误差已小于 2 毫米，主要用于颅颌面骨、游离皮瓣和鼻整形，软组织仍偏早。
 - 点评: 创新点：按骨性与软组织分开评估成熟度，并点出比较研究缺口。意义：目前可指望 AR 做骨性导航和皮瓣定位，鼻尖软组织判断仍靠手感；成本高、缺对照，短期内进不了常规门诊。
@@ -103,7 +115,7 @@
 ### From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty
 - 期刊: Facial Plastic Surgery
 - 第一作者: Farrokhian N
-- 单位: Department of Otolaryngology-Head and Neck Surgery, University of Kansas School of Medicine, Kansas City, USA
+- 单位: The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas, United States, Kansas City
 - PMID: 43085748 | DOI: 10.1055/a-3012-8897
 - 事实: 前瞻队列 19 例开放鼻整形患者（平均 38.8 岁），术中用手机 Polycam 拍外鼻和暴露的下外侧软骨，生成三维点云。XGBoost 模型判断软骨头侧朝向的准确率 0.895（95%CI 0.669–0.987），AUC 0.911。
 - 点评: 创新点：把外鼻和术中软骨配成同一套手机三维点云，属概念验证。意义：术前手机扫描有望提示鼻尖软骨朝向和支撑，但 19 例、单中心，现在只是研究工具，进不了门诊决策。
@@ -115,7 +127,7 @@
 ### Perception Meets Precision: Parent-Reported Outcomes of Intermediate Rhinoplasty in Unilateral Cleft Lip
 - 期刊: Journal of Craniofacial Surgery
 - 第一作者: Bangun K
-- 单位: Division of Plastic Reconstructive and Aesthetic Surgery, Universitas Indonesia - Cipto Mangunkusumo Hospital, Jakarta, Indonesia
+- 单位: Division of Plastic Reconstructive and Aesthetic Surgery, Faculty of Medicine, Universitas Indonesia -Cipto Mangunkusumo Hospital, Jakarta, Indonesia
 - PMID: 43070921 | DOI: 10.1097/scs.0000000000013603
 - 事实: 印尼唇腭裂中心 2019–2025 年的中期鼻整形患儿，28 位家长中 20 位完成 Byrne 问卷，随访 1.5 个月至 6 年。90% 满意；鼻尖突度中位分 5 升到 8.5，对称性 5 到 7，通气 8 到 9。
 - 点评: 创新点：用经验证的问卷把家长眼中的效果量成可比的分数，随访跨度近 6 年。意义：术前谈话可以把突度、对称性大概能改善多少讲成具体档次，不只说会好看一些；但无对照、年龄跨度大，只能当参考。
@@ -149,7 +161,7 @@
 ### Cephalad Migration of Permanent Thread Fragments Following Nose Augmentation by Thread
 - 期刊: Plastic and Reconstructive Surgery – Global Open
 - 第一作者: Yun CW
-- 单位: View Aesthetic Plastic Surgery Clinic, Seoul, Republic of Korea
+- 单位: From the View Aesthetic Plastic Surgery Clinic, Seoul, Republic of Korea
 - PMID: 43012028 | DOI: 10.1097/gox.0000000000008126
 - 事实: 1 例 54 岁女性，鼻部线雕隆鼻 5 年后额部不平、眉间硬块；手术取出 8 段移位线（2 蓝 6 透明），nuclear magnetic resonance（核磁共振，NMR）证实为聚丙烯-聚乳酸共聚物。
 - 点评: 创新点：把多年后的线头移位追到具体共聚物材料与皱眉肌、额肌反复收缩的力学，而非笼统异物反应。意义：问诊要追问线材成分和植入年限，眉间、额部不明硬结先想到线头上移，取出按深部异物设计。
@@ -159,7 +171,7 @@
 ### Mailbox Flap Mastopexy: Structural Internal Support Technique to Enhance Lower Pole Stability Breast Ptosis Correction
 - 期刊: Plastic and Reconstructive Surgery – Global Open
 - 第一作者: Centeno-Silva J
-- 单位: Sensabell, Madrid–Valencia, Spain
+- 单位: From the Private practice, Sensabell, Madrid - Valencia, Spain
 - PMID: 43066456 | DOI: 10.1097/gox.0000000000008237
 - 事实: 84 例假体隆胸同期乳房上提（2021–2024），平均 39.7 岁，60.7% 为二次上提；4×4 厘米皮腺瓣锚定胸大肌，90.5% 完全矫正下垂，并发症 23.8%，BREAST-Q 从 35.2 升至 93.8 分。
 - 点评: 创新点：用一块 4×4 厘米去上皮皮腺瓣锚到胸大肌做内支撑，把下极稳定从皮肤受力改成结构受力。意义：假体隆胸合并中度下垂、尤其二次上提可少依赖皮肤张力；但并发症 23.8%、无对照，满意度和随访期要如实讲。
@@ -171,7 +183,7 @@
 ### Anatomical Handling Properties of Costal and Auricular Cartilage in Fresh-frozen Cadaveric Models for Revision Rhinoplasty
 - 期刊: Surgical and Radiologic Anatomy
 - 第一作者: Russo F
-- 单位: Unit of Plastic Surgery, University of Naples "Federico II", Naples, Italy
+- 单位: Unit of Plastic Surgery, University of Naples "Federico II", Via Sergio Pansini, 5, 80131, Naples, Italy
 - PMID: 43062723 | DOI: 10.1007/s00276-026-04039-x
 - 事实: 10 具新鲜冷冻尸头加 2 具胸段标本，双侧取第 5–8 肋软骨与耳甲软骨，记录切取、雕刻、缝合表现。肋软骨层状削薄 85% 碎裂，无一块能做成撑开或鼻中隔延伸移植；耳软骨保持弹性，可反复雕刻并承受缝合。
 - 点评: 创新点：首次系统检验新鲜冷冻标本能否模拟肋软骨移植制备，而不是默认尸头都能练。意义：尸头课上肋软骨只练切取和胸廓入路，雕刻改用耳软骨或更新鲜标本，别让学员在钙化肋上反复失败。
@@ -181,7 +193,7 @@
 ### The Sail-Shaped Modification for Reconstruction of Distal Nasal Defects
 - 期刊: Dermatologic Surgery
 - 第一作者: Hunter ER
-- 单位: Department of Dermatology, Hospital of the University of Pennsylvania, Philadelphia, PA, USA
+- 单位: All authors are affiliated with the Department of Dermatology, Hospital of the University of Pennsylvania, Philadelphia, Pennsylvania
 - PMID: 43049350 | DOI: 10.1097/dss.0000000000005456
 - 事实: 30 例 Mohs micrographic surgery（莫氏显微手术，MMS）后鼻远端缺损，用改良帆形鼻背旋转推进皮瓣单期修复；缺损 0.4–3.1 平方厘米（均值 0.96），随访均 9 个月，无并发症、无二次修整。
 - 点评: 创新点：皮瓣起点往远端移、回切加长，皮瓣活动度变大而瘢痕走向不变。意义：鼻尖、鼻翼旁小到中等缺损可单期关闭，不必动鼻唇沟皮瓣；延长回切沿鼻侧阴影线走，瘢痕更隐蔽。
@@ -191,7 +203,7 @@
 ### Platelet-Rich Plasma Does Not Enhance Demineralized Bone Matrix Repair of Critical-Size Calvarial Defects: A 24-Week Study
 - 期刊: Journal of Craniofacial Surgery
 - 第一作者: Alioğlu C
-- 单位: Department of Plastic, Reconstructive and Aesthetic Surgery, Kartal Lütfi Kırdar City Hospital, University of Health Sciences, Istanbul, Turkey
+- 单位: Department of Plastic, Reconstructive and Aesthetic Surgery, Kartal Lütfi Kırdar City Hospital, University of Health Sciences
 - PMID: 43059485 | DOI: 10.1097/scs.0000000000013598
 - 事实: 32 只鼠 8 mm 颅骨缺损分四组：空白、platelet-rich plasma（富血小板血浆，PRP）、demineralized bone matrix（脱钙骨基质，DBM）、合用，24 周。DBM 单用优于合用，PRP 同空白。
 - 点评: 创新点：随访拉到 24 周并设单用植骨对照，推翻 8–12 周研究里加 PRP 更好的印象。意义：颅面骨移植不必默认掺 PRP，掺了可能延迟闭合；读这类文章先看随访是否超过 12 周。
@@ -267,7 +279,7 @@
 ### Deep Plane Facelifts: A Systematic Review and Meta-Analysis of Outcomes
 - 期刊: Aesthetic Plastic Surgery
 - 第一作者: Koroma P
-- 单位: Department of Otolaryngology, Mid Yorkshire Teaching Hospital Trust, Aberford Road, Wakefield, WF1 4DG, United Kingdom
+- 单位: Department of Otolaryngology, Mid Yorkshire Teaching Hospital Trust, Aberford Road, Wakefield, WF1 4DG, United Kingdom. paulkoroma@doctors.org.uk
 - PMID: 42576065 | DOI: 10.1007/s00266-026-06138-x
 - 事实: 45 项研究、10,784 例深层平面拉皮的系统综述与 meta 分析：总体并发症 6.6%，无永久性面神经损伤，暂时性面神经损伤 1.2%、血肿 1.8%、血清肿 1.7%、感染 0.8%、增生性瘢痕 2.8%、皮肤坏死 0.1%。
 - 点评: 创新点：把“深层平面容易伤面神经”这个流传几十年的顾虑，用一万例合并率压到零例永久损伤。意义：面诊不必再拿神经风险劝人改做 SMAS，该谈的是血肿 1.8%、瘢痕 2.8%；外观更优仍是主观评价。
@@ -335,55 +347,3 @@
 - 点评: 样本小、无前瞻预测研究，SWE只能当触诊的补充，不能凭一个kPa数决定手术。
 - English: Eight reports of 2-51 patients each found periprosthetic stiffness rising with Baker grade, but neither proposed threshold (~52 and 82 kPa) has been externally validated. No study shows early elastography predicts later contracture; it remains an adjunct to palpation, not a surgical indication.
 - Permalink: https://wangmd-cn.com/#2026-11-19-pmid-43030552
-
-## 2026-11-18
-
-### Balancing Function and Aesthetics: Clinical Insights from Contemporary Rhinoplasty in a Regional Middle Eastern Cohort
-- 期刊: Aesthetic Plastic Surgery
-- 第一作者: Alzayadneh I
-- 单位: Department of Otolaryngology, Head & Neck Surgery, Mutah University, Mutah, Karak, 61710, Jordan
-- PMID: 43039986 | DOI: 10.1007/s00266-026-06355-4
-- 事实: 263例中东初次鼻整形，ROE从31.5升到84.8分，报告零重大并发症、零翻修。
-- 点评: 满意度涨53分好看，但随访期零翻修不合常理，更像随访短或失访，别照抄这组数。
-- English: In 263 primary rhinoplasties by a single surgeon, ROE improved from 31.5 to 84.8, with no major complications or revisions reported. A 53-point ROE gain alongside zero revisions over follow-up points to short or incomplete follow-up rather than surgical superiority.
-- Permalink: https://wangmd-cn.com/#2026-11-18-pmid-43039986
-
-### The L-Shaped Lateral Crural Graft: A Single-Graft Technique for the Correction of Alar Concavity and Nasal Valve Insufficiency
-- 期刊: Journal of Craniofacial Surgery
-- 第一作者: Yenigun A
-- 单位: Department of Otorhinolaryngology, Faculty of Medicine, Bezmialem Vakif University, Fatih, Istanbul, Turkey
-- PMID: 42853803 | DOI: 10.1097/scs.0000000000013483
-- 事实: 12例翻修鼻用肋软骨L形外侧脚支架，随访9.5个月，无感染、外露、变形。
-- 点评: 12例、无对照、无客观通气测量，“全部满意”只能算可行性信号，不能算疗效。
-- English: Twelve revision patients received bilateral L-shaped costal cartilage lateral crural grafts; at a mean 9.5 months there were no infections, exposures, warping or recurrences. Twelve uncontrolled cases judged by surgeon and patient report show feasibility only, not efficacy.
-- Permalink: https://wangmd-cn.com/#2026-11-18-pmid-42853803
-
-### High vs Low Septal Preservation Rhinoplasty: A Quantitative Morphologic Analysis of Hump-Supratip Dynamics
-- 期刊: Aesthetic Plastic Surgery
-- 第一作者: Ekici RF
-- 单位: Department of Plastic, Reconstructive and Aesthetic Surgery, Karaman Training and Research Hospital, Üniversite Mahallesi, 1984 Street No:1, 70200, Karaman, Turkey
-- PMID: 42809129 | DOI: 10.1007/s00266-026-06288-y
-- 事实: 30例保留鼻整形照片测量：高鼻中隔组鼻尖上区下降更多，低鼻中隔组相对更高。
-- 点评: 样本30、非随机、随访短；能说两种做法鼻尖上区反应不同，不能说哪个更好。
-- English: In 30 preservation rhinoplasties measured on standardized photographs, the high septal technique lowered the supratip more while the low septal approach left it relatively higher. Thirty non-randomized cases with short follow-up describe how the two variants move the supratip, not which one is better.
-- Permalink: https://wangmd-cn.com/#2026-11-18-pmid-42809129
-
-### The Next Step in Facial Aesthetic Surgery Outcome Evaluation: Quantifying Classical Deep Plane versus Preservation Facelift with 3-Dimensional Surface Imaging
-- 期刊: Aesthetic Plastic Surgery
-- 第一作者: Roskies M
-- 单位: Yorkville Plastic Surgery Centre, Toronto, ON, Canada
-- PMID: 43039989 | DOI: 10.1007/s00266-026-06300-5
-- 事实: 32例拉皮6个月3D测量：保留式中面部横向位移4.75mm，深平面2.54mm。
-- 点评: 位移大不等于好看，分组按时间先后而非随机，耐久性作者自己也没测。
-- English: In 32 patients imaged at six months, the preservation facelift displaced the medial midface 4.75 mm laterally versus 2.54 mm for the deep plane lift. More displacement is not a better face, allocation followed chronology rather than randomization, and durability was not measured.
-- Permalink: https://wangmd-cn.com/#2026-11-18-pmid-43039989
-
-### Breast augmentation and sensory outcomes: A systematic review of surgical techniques and their impact on nipple-areola complex and breast-skin sensibility
-- 期刊: JPRAS Open
-- 第一作者: Ghadban E
-- 单位: Department of Plastic and Reconstructive Surgery, Saint George Hospital University Medical Center, Beirut, Lebanon
-- PMID: 42903738 | DOI: 10.1016/j.jpra.2026.09.028
-- 事实: 26项研究、9190例隆胸：感觉减退多在6-12个月恢复，乳晕切口早期低感觉更多。
-- 点评: 证据只能定性汇总、测量工具各异；可用于术前告知，不能用来给切口排名。
-- English: Across 26 studies and 9,190 patients, most sensory loss after augmentation recovered within 6 to 12 months, with more early nipple hypoesthesia after periareolar incisions. Heterogeneous measures forced a qualitative synthesis, so this informs consent rather than ranking incisions.
-- Permalink: https://wangmd-cn.com/#2026-11-18-pmid-42903738

@@ -22,7 +22,7 @@
       "fact_en": "This single-center retrospective study analyzed preoperative frontal photographs of 2,260 adults evaluated for rhinoplasty, using artificial intelligence (AI) to quantify nasal angle and midfacial and lower facial asymmetry. Mean nasal angle was 1.10° ± 2.02°, and the side toward which the nose deviated consistently showed a shorter lateral canthus-to-nasal-base distance (ρ = 0.761, p < 0.0001).",
       "take_en": "Its contribution is scale plus a single automated framework linking nasal deviation to midface and lower-face asymmetry. For practice it argues against treating a deviated nose as an isolated deformity: examine and counsel about facial asymmetry, and explain that straightening the nose will not correct the cheeks.",
       "first_author": "Huang H",
-      "first_affil": "Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, USA"
+      "first_affil": "Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, California, USA"
     },
     {
       "id": "2026-11-29-pmid-43085748",
@@ -42,7 +42,7 @@
       "fact_en": "In a prospective cohort of 19 patients undergoing open rhinoplasty, smartphone photogrammetry (Polycam) generated paired 3D point clouds of the external nose and the underlying cartilaginous framework. An XGBoost model predicted cephalic orientation of the lower lateral cartilage with an accuracy of 0.895 (95% CI, 0.669–0.987) and an ROC AUC of 0.911 (95% CI, 0.744–1.000).",
       "take_en": "The novelty is pairing surface photogrammetry with intraoperative cartilage geometry into analysable records. It is proof of concept only — 19 patients and one prediction task — so it cannot replace examination, but it creates the data infrastructure for objective outcome tracking and future patient-specific planning.",
       "first_author": "Farrokhian N",
-      "first_affil": "The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas City, KS, USA"
+      "first_affil": "The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas, United States, Kansas City"
     },
     {
       "id": "2026-11-29-pmid-43095448",
@@ -62,7 +62,7 @@
       "fact_en": "This retrospective review compared 25 mastopexy patients managed with intravenous sedation plus ultrasound-guided pectoralis (PECS) I/II blocks against 30 consecutive historical controls. Block patients had significantly lower recovery-room pain scores and lower intraoperative propofol requirements, used fewer intravenous and oral analgesics (approaching significance), and had no block-related complications.",
       "take_en": "It extends PECS blocks from implant augmentation to mastopexy without implants and provides the ultrasound technique with instructional videos. The practical use is within enhanced recovery pathways to cut opioid and propofol exposure, but the small retrospective design means doses and sedation should not be copied directly.",
       "first_author": "Mess SA",
-      "first_affil": "Sarah A. Mess MD LLC, Columbia, MD, USA"
+      "first_affil": "From the Sarah A. Mess MD LLC, Columbia, MD"
     }
   ]
 }

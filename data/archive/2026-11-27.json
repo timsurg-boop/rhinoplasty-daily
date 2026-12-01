@@ -1,28 +1,28 @@
 {
- "date": "2026-11-27",
- "updated": "2026-11-27T07:45:00+08:00",
- "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
- "window": "2026-11-20..11-27；鼻整形 2 条（11-25 手机摄影测量配对三维鼻形态 19 例、11-23 唇裂鼻 Teostrut 加切碎肋软骨 16 例）；第 3 条按轮换取隆胸（11-20 信箱皮瓣乳房上提 84 例）——昨日第 3 条为颅骨修复，今日不连科，小阴唇 0 条、拉皮唯一 1 条（颧面神经定位）昨日已列不重；PRP 7 条均为喉科嗅觉、骨科膝踝、勃起功能、眼科及大鼠颅骨缺损，按口径不取；颅骨修复 4 条（3D 轮廓测量、PEEK 伤口并发症、精神心理综述、评论）本期让位轮换。",
- "items": [
-  {
-   "id": "2026-11-27-pmid-43085748",
-   "pmid": "43085748",
-   "doi": "10.1055/a-3012-8897",
-   "journal": "Facial Plastic Surgery",
-   "title": "From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty",
-   "tags": [
-    "鼻整形",
-    "三维成像",
-    "摄影测量",
-    "人工智能"
-   ],
-   "fact_zh": "前瞻队列 19 例开放鼻整形患者（平均 38.8 岁），术中用手机 Polycam 拍外鼻和暴露的下外侧软骨，生成三维点云。XGBoost 模型判断软骨头侧朝向的准确率 0.895（95%CI 0.669–0.987），AUC 0.911。",
-   "take_zh": "创新点：把外鼻和术中软骨配成同一套手机三维点云，属概念验证。意义：术前手机扫描有望提示鼻尖软骨朝向和支撑，但 19 例、单中心，现在只是研究工具，进不了门诊决策。",
-   "scene_zh": "患者问术前用手机扫一下能不能看出鼻尖软骨什么样，我说现在还在研究阶段，扫出来只能看个大概，真定方案还得切开看。",
-   "fact_en": "In a prospective cohort, 19 patients (mean age 38.8 years, SD 14.2) undergoing open rhinoplasty had the external nose photographed with the Polycam smartphone app and the exposed lower lateral cartilage scanned intraoperatively, producing paired three-dimensional point clouds. An XGBoost model predicted the cephalic orientation of the lower lateral cartilage with an accuracy of 0.895 (95% CI 0.669-0.987) and an ROC AUC of 0.911 (95% CI 0.744-1.000).",
-   "take_en": "The contribution is a paired external-and-intraoperative 3D dataset from living patients, captured with a consumer phone rather than a dedicated scanner, and a first machine-learning test of whether surface shape carries information about cartilage orientation. It points toward scan-based planning and objective outcome tracking, but with 19 patients and no validation cohort it remains a research tool, not a consultation aid.",
-   "first_author": "Farrokhian N",
-   "first_affil": "Department of Otolaryngology-Head and Neck Surgery, University of Kansas School of Medicine, Kansas City, USA"
-  }
- ]
+  "date": "2026-11-27",
+  "updated": "2026-11-27T07:45:00+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-20..11-27；鼻整形 2 条（11-25 手机摄影测量配对三维鼻形态 19 例、11-23 唇裂鼻 Teostrut 加切碎肋软骨 16 例）；第 3 条按轮换取隆胸（11-20 信箱皮瓣乳房上提 84 例）——昨日第 3 条为颅骨修复，今日不连科，小阴唇 0 条、拉皮唯一 1 条（颧面神经定位）昨日已列不重；PRP 7 条均为喉科嗅觉、骨科膝踝、勃起功能、眼科及大鼠颅骨缺损，按口径不取；颅骨修复 4 条（3D 轮廓测量、PEEK 伤口并发症、精神心理综述、评论）本期让位轮换。",
+  "items": [
+    {
+      "id": "2026-11-27-pmid-43085748",
+      "pmid": "43085748",
+      "doi": "10.1055/a-3012-8897",
+      "journal": "Facial Plastic Surgery",
+      "title": "From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty",
+      "tags": [
+        "鼻整形",
+        "三维成像",
+        "摄影测量",
+        "人工智能"
+      ],
+      "fact_zh": "前瞻队列 19 例开放鼻整形患者（平均 38.8 岁），术中用手机 Polycam 拍外鼻和暴露的下外侧软骨，生成三维点云。XGBoost 模型判断软骨头侧朝向的准确率 0.895（95%CI 0.669–0.987），AUC 0.911。",
+      "take_zh": "创新点：把外鼻和术中软骨配成同一套手机三维点云，属概念验证。意义：术前手机扫描有望提示鼻尖软骨朝向和支撑，但 19 例、单中心，现在只是研究工具，进不了门诊决策。",
+      "scene_zh": "患者问术前用手机扫一下能不能看出鼻尖软骨什么样，我说现在还在研究阶段，扫出来只能看个大概，真定方案还得切开看。",
+      "fact_en": "In a prospective cohort, 19 patients (mean age 38.8 years, SD 14.2) undergoing open rhinoplasty had the external nose photographed with the Polycam smartphone app and the exposed lower lateral cartilage scanned intraoperatively, producing paired three-dimensional point clouds. An XGBoost model predicted the cephalic orientation of the lower lateral cartilage with an accuracy of 0.895 (95% CI 0.669-0.987) and an ROC AUC of 0.911 (95% CI 0.744-1.000).",
+      "take_en": "The contribution is a paired external-and-intraoperative 3D dataset from living patients, captured with a consumer phone rather than a dedicated scanner, and a first machine-learning test of whether surface shape carries information about cartilage orientation. It points toward scan-based planning and objective outcome tracking, but with 19 patients and no validation cohort it remains a research tool, not a consultation aid.",
+      "first_author": "Farrokhian N",
+      "first_affil": "The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas, United States, Kansas City"
+    }
+  ]
 }

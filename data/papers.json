@@ -1,69 +1,71 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01T07:35:00+08:00",
+  "date": "2026-12-02",
+  "updated": "2026-12-02T07:35:00+08:00",
   "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
-  "window": "2026-11-24..12-01；六科检索：鼻整形 5 条（含 1 条系统综述，评点 2 条）、拉皮 0 条、隆胸 3 条、PRP 2 条（足底筋膜炎、新冠嗅觉障碍，均超口径不取）、颅骨修复 4 条（11-27 婴儿 PEEK 仅 5 例，且 11-30 已出颅骨修复）、小阴唇整形 0 条。第 3 条轮换：11-30 颅骨修复，按序应轮小阴唇整形（无新增）→ 拉皮（无新增）→ PRP（无合口径）→ 隆胸（11-29 已出，隔日不连），取隆胸 PECS I/II 阻滞 25 例对照 30 例。",
+  "window": "2026-11-25..12-02；六科检索：鼻整形 5 条（系统综述与 AI 面部对称性两篇 12-01 已评，今日取手机三维摄影 19 例、虚拟手术规划综述）、拉皮 1 条（仅有标题无摘要，无法核样本量，不取）、隆胸 4 条（12-01 已出，隔日不连）、PRP 3 条（足底筋膜炎、跟腱修复，属骨科/运动医学，超口径不取）、颅骨修复 5 条、小阴唇整形 0 条。第 3 条轮换：12-01 隆胸 → 按序 PRP（无合口径）→ 颅骨修复，取 16 年 97 例 PEEK/钛网选择因素队列。",
   "items": [
     {
-      "id": "2026-12-01-pmid-43095770",
-      "pmid": "43095770",
-      "doi": "10.1017/s0022215126106100",
-      "journal": "The Journal of Laryngology & Otology",
-      "title": "Do septal, conchal and costal cartilage grafts differ in functional, aesthetic and complication outcomes after septorhinoplasty? A systematic review (systematic review)",
+      "id": "2026-12-02-pmid-43085748",
+      "pmid": "43085748",
+      "doi": "10.1055/a-3012-8897",
+      "journal": "Facial Plastic Surgery",
+      "title": "From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty",
       "tags": [
         "鼻整形",
-        "鼻中隔鼻整形",
-        "肋软骨",
-        "耳廓软骨",
-        "系统综述"
+        "三维摄影",
+        "手机摄影",
+        "机器学习",
+        "鼻尖软骨"
       ],
-      "fact_zh": "系统综述纳入 2015–2025 年 13 项对照研究、3609 例成人鼻中隔鼻整形，比较鼻中隔、耳廓与肋软骨三种移植物。肋软骨支撑最稳、远期吸收最少，但取区并发症更多；耳廓与鼻中隔的中期鼻尖稳定性和满意度相当。",
-      "take_zh": "创新点：把三类移植物放进同一张表，3609 例是这道题目前最大的合成样本。意义：不必默认「肋软骨最牢」就一律取肋——小范围修整用耳廓软骨，取区代价小得多；只有大重建才动肋软骨。作者也承认高质量的标准化对照研究仍然很少。",
-      "scene_zh": "患者问取哪块软骨好，我说小修用耳后的就够，大改才取肋软骨，代价是胸口多一道疤。",
-      "fact_en": "A systematic review searched PubMed, Scopus, ScienceDirect and Google Scholar for comparative primary studies published 2015–2025 in adults undergoing septorhinoplasty, and included 13 studies with 3609 patients. Costal cartilage gave the most consistent structural stability and the lowest long-term resorption, at the cost of higher donor-site morbidity; conchal and septal grafts were comparable for mid-term tip stability and aesthetic satisfaction, and irradiated homologous costal cartilage resorbed more often than autologous rib.",
-      "take_en": "Its value is putting all three graft types on one comparable footing with 3609 patients, the largest synthesis of this question to date. Practically it argues against reaching for rib by default: conchal is enough for limited correction with far less donor morbidity, and rib is reserved for major reconstruction. The authors note that well-standardised comparative studies remain scarce.",
-      "first_author": "Handoko RE",
-      "first_affil": "Otorhinolaryngology-Head and Neck Surgery, Universitas Brawijaya, Indonesia"
+      "fact_zh": "前瞻队列 19 例开放入路鼻整形患者（平均 38.8 岁），术前用手机软件 Polycam 拍照，生成外鼻与软骨支架两套三维点云，机器学习模型判断下外侧软骨朝向，准确率 0.895，曲线下面积 0.911。",
+      "take_zh": "创新点：首次用手机摄影同时取到皮肤表面和软骨支架两套三维数据，19 例做出 0.9 的判别力。意义：术前照片以后可能提示鼻尖软骨往哪边偏，帮助决定要不要动鼻尖；但样本小、单中心，现在只能算可行性验证，不能当诊断工具。",
+      "scene_zh": "患者问多拍几张照片，能不能看出鼻尖软骨长什么样，我说现在还只能猜个大概，等这套模型成熟，照片就能提示软骨往哪边偏。",
+      "fact_en": "In a prospective cohort of 19 patients undergoing open rhinoplasty (mean age 38.8 years), smartphone photogrammetry with the Polycam app generated paired three-dimensional point clouds of the external nose and the underlying cartilaginous framework. An XGBoost model predicted the cephalic orientation of the lower lateral cartilage (LLC) with an accuracy of 0.895 (95% CI 0.669-0.987) and an ROC AUC of 0.911 (95% CI 0.744-1.000).",
+      "take_en": "The novelty is pairing surface and framework scans in the same patient, turning a transient intraoperative observation into analyzable data. It points toward preoperative photos that flag cartilage orientation and help decide whether the tip needs surgery. With 19 patients at one center, this is feasibility evidence only, not a diagnostic tool.",
+      "first_author": "Farrokhian N",
+      "first_affil": "The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas, United States, Kansas City"
     },
     {
-      "id": "2026-12-01-pmid-43104675",
-      "pmid": "43104675",
-      "doi": "10.1177/26893614261501290",
-      "journal": "Facial Plastic Surgery & Aesthetic Medicine",
-      "title": "AI-Based Analysis of Side-Specific Facial Asymmetry Associated with Nasal Deviation in Rhinoplasty Patients",
+      "id": "2026-12-02-pmid-43113170",
+      "pmid": "43113170",
+      "doi": "10.1055/a-3012-8993",
+      "journal": "Facial Plastic Surgery",
+      "title": "The Evolution of Virtual Surgical Planning in Facial Plastic and Reconstructive Surgery (review)",
       "tags": [
         "鼻整形",
-        "鼻偏斜",
-        "面部不对称",
-        "人工智能"
+        "虚拟手术规划",
+        "三维模拟",
+        "数字化",
+        "综述"
       ],
-      "fact_zh": "回顾 2260 例鼻整形者正面照，用 artificial intelligence（人工智能，AI）量鼻偏斜角与两侧面部尺寸。鼻角均值 1.10°±2.02°，外眦到鼻底相关最强（ρ=0.761）；左偏 699 例者偏斜侧更短。",
-      "take_zh": "创新点：两千多张照片把「鼻子歪」和「全脸不对称」量到同一组数字上。意义：门诊别只盯鼻梁，偏斜侧的面中和下颌常一起偏小；术前讲清楚，能少一批「鼻子做直了脸还怪」的纠纷。回顾性、只看照片，说的是相关。",
-      "scene_zh": "患者说鼻子歪，我指着照片说歪的那边脸也窄一点，先把这句话讲明白，免得做完鼻子还觉得两边不一样。",
-      "fact_en": "Preoperative frontal photographs of 2260 adults evaluated for rhinoplasty (mean age 38.8 years, 76.9% female) were measured with AI landmark models of the nose, eyes and mouth. Mean nasal angle was 1.10° ± 2.02° and correlated with every primary asymmetry index, most strongly with canthus-to-nasal-base asymmetry (ρ = 0.761, p < 0.0001). Patients deviating left (n = 699) had smaller left-sided measurements and those deviating right (n = 140) smaller right-sided ones, all significant after Bonferroni correction.",
-      "take_en": "The contribution is quantifying nasal deviation against whole-face asymmetry in a very large photographic cohort: the deviated side is systematically smaller. For the clinic that means consenting patients about residual facial asymmetry before surgery, rather than promising a straight nose will fix the face. It is retrospective and photographic, so it shows association, not causation.",
-      "first_author": "Huang H",
-      "first_affil": "Division of Facial Plastic and Reconstructive Surgery, Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, California, USA"
+      "fact_zh": "叙述性综述，无合并样本：按二维头影测量、计算机辅助设计制造导板、人工智能与增强现实三代，梳理虚拟手术规划在面整形与重建外科的演进。正颌、眶周手术精度有提升，鼻整形的规划与结果符合度反而下降。",
+      "take_zh": "创新点：少见地把鼻整形单拎出来，指出数字化规划在鼻子上反而不如别的部位准。意义：三维模拟图不能当承诺给患者看，鼻部软组织回缩和软骨变形不在模型里；谈方案时要说清只是方向参考，别让患者按图验收。",
+      "scene_zh": "患者拿着三维模拟图问能不能做成这样，我说图只能看个方向，鼻尖的软组织和软骨会回缩，最后不会跟图一模一样。",
+      "fact_en": "This narrative review, with no pooled sample, traces virtual surgical planning (VSP) through three eras: two-dimensional cephalometric planning, computer-aided design and manufacturing (CAD/CAM) guides, and AI with augmented and virtual reality. It reports shorter operative time in fibula free-flap mandibular reconstruction and better accuracy in orthognathic and orbital surgery, but declining plan-to-result conformity in rhinoplasty. AI planning tools still lack external validation.",
+      "take_en": "Its value is naming rhinoplasty as the weak spot: digital planning predicts the result less well in the nose than elsewhere. Simulation images should not be shown to patients as a promise, because soft-tissue contraction and cartilage distortion are outside the model. Treat them as directional reference, not a specification to be met.",
+      "first_author": "Kim ML",
+      "first_affil": "University of Southern California, Caruso Department of Otolaryngology - Head & Neck Surgery, California, United States, Los Angeles"
     },
     {
-      "id": "2026-12-01-pmid-43095448",
-      "pmid": "43095448",
-      "doi": "10.1097/gox.0000000000008232",
-      "journal": "Plastic and Reconstructive Surgery – Global Open",
-      "title": "Ultrasound-guided Pectoralis I/II Blocks for Decreased Pain and Perioperative Intravenous Medication in Mastopexy",
+      "id": "2026-12-02-pmid-43103527",
+      "pmid": "43103527",
+      "doi": "10.1016/j.wneu.2026.125538",
+      "journal": "World Neurosurgery",
+      "title": "Temporal Trends and Clinical Factors Associated with Implant Selection in Pediatric Cranioplasty: A 16-Year Multicenter Cohort Study",
       "tags": [
-        "隆胸",
-        "乳房下垂矫正",
-        "胸肌筋膜阻滞",
-        "术后镇痛"
+        "颅骨修复",
+        "儿童",
+        "PEEK",
+        "钛网",
+        "材料选择"
       ],
-      "fact_zh": "回顾 25 例静脉镇静下做乳房下垂矫正（不放假体）的患者，术前超声引导打 pectoralis（胸肌筋膜，PECS）I/II 阻滞，对照 30 例历史病例。阻滞组恢复室疼痛更轻、丙泊酚更少，止痛药也更少（接近显著），无并发症。",
-      "take_zh": "创新点：把胸肌筋膜阻滞从隆胸搬到不放假体的乳房下垂矫正，全程只做静脉镇静。意义：这类患者术后最难熬的是胸前胀痛，一针阻滞能少用止痛药、少恶心；但这是回顾性研究、对照取自历史病例，只能算可行性证据。",
-      "scene_zh": "患者怕全麻，我说可以只做静脉镇静，术前在胸前打一针麻药，醒来没那么疼，止痛药也吃得少。",
-      "fact_en": "25 patients undergoing mastopexy without implants under intravenous sedation received ultrasound-guided PECS I/II blocks and were compared with 30 consecutive historical controls. The block cohort had significantly lower mean PACU pain scores and lower intraoperative propofol rates, used fewer intravenous and oral PACU medications (approaching significance), and had no block-related complications.",
-      "take_en": "The novelty is extending pectoralis fascial-plane blocks from augmentation to implant-free mastopexy, with the whole case managed under sedation. It matters because chest wall pain drives opioid use and nausea in these patients, and one block appears to reduce both within an ERAS pathway. The retrospective design with historical controls limits this to feasibility evidence.",
-      "first_author": "Mess SA",
-      "first_affil": "Sarah A. Mess MD LLC, Columbia, MD; Department of Plastic Surgery, Georgetown University, Washington, DC, USA"
+      "fact_zh": "两家儿童医院 16 年队列，97 例 18 岁以下颅骨修补，聚醚醚酮 66 例、钛网 31 例。缺损每大 10 平方厘米，选聚醚醚酮的校正比值比 1.35（95% CI 1.07-1.70），每往后一年 1.72。",
+      "take_zh": "创新点：97 例、跨 16 年，第一次把「为什么选 PEEK」量化出来。意义：PEEK 用得越来越多，主因是缺损大，不是有证据证明它更好——作者明说不能据此判定优劣。小缺损用钛网仍然合理，别默认贵材料就是升级。",
+      "scene_zh": "家长问用哪种材料补，我说洞大的时候医生更倾向 PEEK，贴合塑形好；但没有证据说它一定比钛网强，钛网便宜、用得久，小缺损够用。",
+      "fact_en": "A 16-year retrospective cohort at two pediatric hospitals included 97 patients under 18 undergoing cranioplasty: 66 received polyetheretherketone (PEEK) implants and 31 titanium mesh. Larger defect area (adjusted OR 1.35 per 10 cm2, 95% CI 1.07-1.70) and later year of surgery (adjusted OR 1.72 per year, 95% CI 1.34-2.21) were independently associated with PEEK selection.",
+      "take_en": "The novelty is quantifying what actually drives material choice across 97 cases and 16 years. PEEK use rose mainly because defects were larger, not because evidence shows it is superior; the authors state the data do not establish superiority. Titanium mesh remains reasonable for small defects and should not be framed as the cheaper, lesser option.",
+      "first_author": "Wu FX",
+      "first_affil": "Department of Neurosurgery, Children's Hospital of Fudan University, National Children's Medical Center, No.399 Wanyuan Road, Shanghai, China, 201200"
     }
   ]
 }
