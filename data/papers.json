@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-02",
-  "updated": "2026-12-02T07:35:00+08:00",
+  "date": "2026-12-03",
+  "updated": "2026-12-03T07:34:52+08:00",
   "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
-  "window": "2026-11-25..12-02；六科检索：鼻整形 5 条（系统综述与 AI 面部对称性两篇 12-01 已评，今日取手机三维摄影 19 例、虚拟手术规划综述）、拉皮 1 条（仅有标题无摘要，无法核样本量，不取）、隆胸 4 条（12-01 已出，隔日不连）、PRP 3 条（足底筋膜炎、跟腱修复，属骨科/运动医学，超口径不取）、颅骨修复 5 条、小阴唇整形 0 条。第 3 条轮换：12-01 隆胸 → 按序 PRP（无合口径）→ 颅骨修复，取 16 年 97 例 PEEK/钛网选择因素队列。",
+  "window": "2026-11-26..12-03；七科检索：鼻整形 4 条（11-26 软骨移植系统综述、11-27 AI 面部不对称、11-30 虚拟手术规划，均已在 12-01/12-02 评点）、亚洲人隆鼻 0 条、拉皮 3 条（取 1）、隆胸 2 条（均为乳房再造，超口径不取）、PRP 2 条（足底筋膜炎、跟腱修复，超口径不取）、颅骨修复 3 条（12-02 已出颅骨修复，当日仅个案与已评 5 例）、小阴唇整形 0 条。7 日内鼻整形无新增，补收 09-24 东亚鼻翼弓 198 例、09-18 汉族 137 例两篇未评点旧稿。第 3 条轮换：12-02 颅骨修复 → 按序小阴唇（0）→ 拉皮，取深镇静 120 例对全麻 147 例。",
   "items": [
     {
-      "id": "2026-12-02-pmid-43085748",
-      "pmid": "43085748",
-      "doi": "10.1055/a-3012-8897",
-      "journal": "Facial Plastic Surgery",
-      "title": "From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty",
+      "id": "2026-12-03-pmid-42781764",
+      "pmid": "42781764",
+      "doi": "10.1093/asj/sjag212",
+      "journal": "Aesthetic Surgery Journal",
+      "title": "Elastic Double Arch Model-Guided Alar Cartilage Reinforcement With Ligamentous Reconstruction in East Asian Rhinoplasty: A Multicenter Prospective Observational Study",
       "tags": [
         "鼻整形",
-        "三维摄影",
-        "手机摄影",
-        "机器学习",
-        "鼻尖软骨"
+        "亚洲人隆鼻",
+        "鼻翼弓",
+        "鼻尖活动度",
+        "肋软骨"
       ],
-      "fact_zh": "前瞻队列 19 例开放入路鼻整形患者（平均 38.8 岁），术前用手机软件 Polycam 拍照，生成外鼻与软骨支架两套三维点云，机器学习模型判断下外侧软骨朝向，准确率 0.895，曲线下面积 0.911。",
-      "take_zh": "创新点：首次用手机摄影同时取到皮肤表面和软骨支架两套三维数据，19 例做出 0.9 的判别力。意义：术前照片以后可能提示鼻尖软骨往哪边偏，帮助决定要不要动鼻尖；但样本小、单中心，现在只能算可行性验证，不能当诊断工具。",
-      "scene_zh": "患者问多拍几张照片，能不能看出鼻尖软骨长什么样，我说现在还只能猜个大概，等这套模型成熟，照片就能提示软骨往哪边偏。",
-      "fact_en": "In a prospective cohort of 19 patients undergoing open rhinoplasty (mean age 38.8 years), smartphone photogrammetry with the Polycam app generated paired three-dimensional point clouds of the external nose and the underlying cartilaginous framework. An XGBoost model predicted the cephalic orientation of the lower lateral cartilage (LLC) with an accuracy of 0.895 (95% CI 0.669-0.987) and an ROC AUC of 0.911 (95% CI 0.744-1.000).",
-      "take_en": "The novelty is pairing surface and framework scans in the same patient, turning a transient intraoperative observation into analyzable data. It points toward preoperative photos that flag cartilage orientation and help decide whether the tip needs surgery. With 19 patients at one center, this is feasibility evidence only, not a diagnostic tool.",
-      "first_author": "Farrokhian N",
-      "first_affil": "The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas, United States, Kansas City"
+      "fact_zh": "多中心前瞻 213 例东亚人鼻整形，失访 15 例，分析 198 例（初诊 72、修复 126）。用薄皮质肋软骨加强鼻翼弓、重建鼻尖韧带。36 个月初诊外观评分 5.02→8.40，FACE-Q 42.5→84.2。",
+      "take_zh": "创新点：把「弹性双弓」做成可复现的术式，薄肋软骨撑鼻翼弓、韧带重建保活动度。意义：东亚人鼻尖常被做得又高又硬，这 198 例外观与功能都改善，修复组活动度还能恢复；但无对照组，36 个月数据只覆盖部分病例。",
+      "scene_zh": "患者问做完鼻子会不会硬得不能动，我说这套做法用薄肋软骨撑住鼻翼、再把韧带接回去，鼻尖还能跟着表情动，不是一块死板。",
+      "fact_en": "This multicenter prospective observational study enrolled 213 consecutive East Asian patients undergoing primary or revision rhinoplasty with thin cortical costal cartilage grafts for alar arch reinforcement and nasal tip ligamentous reconstruction. Fifteen were lost to follow-up, leaving 198 patients (72 primary, 126 revision). Among patients with 36-month data, the visual analogue scale (VAS) cosmetic score improved from 5.02 to 8.40 and the FACE-Q Rhinoplasty Module from 42.5 to 84.2 in primary cases, with similar gains in revision cases; tip mobility was preserved or restored and complications were uncommon.",
+      "take_en": "The novelty is turning an elastic double-arch concept into a reproducible technique: thin costal cartilage supports the alar arch while ligament reconstruction keeps the tip mobile. In 198 East Asian patients, both appearance and function improved, and revision cases regained meaningful tip mobility. Without a control group and with 36-month data available only for part of the cohort, this remains promising but not definitive evidence.",
+      "first_author": "Hu Y",
+      "first_affil": "Department of Plastic Surgery, Third Xiangya Hospital, Central South University, Changsha, Hunan, China"
     },
     {
-      "id": "2026-12-02-pmid-43113170",
-      "pmid": "43113170",
-      "doi": "10.1055/a-3012-8993",
-      "journal": "Facial Plastic Surgery",
-      "title": "The Evolution of Virtual Surgical Planning in Facial Plastic and Reconstructive Surgery (review)",
+      "id": "2026-12-03-pmid-42760356",
+      "pmid": "42760356",
+      "doi": "10.1007/s00266-026-06264-6",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "A Hybrid Auricular Cartilage-ePTFE Technique for Limited Nasal Lengthening and Augmentation in Selected Primary Han Chinese Rhinoplasty",
       "tags": [
         "鼻整形",
-        "虚拟手术规划",
-        "三维模拟",
-        "数字化",
-        "综述"
+        "亚洲人隆鼻",
+        "膨体",
+        "耳软骨",
+        "鼻背抬高"
       ],
-      "fact_zh": "叙述性综述，覆盖 6 类面整形与重建手术，无合并样本：按二维头影测量、计算机辅助设计制造导板、人工智能与增强现实三代，梳理虚拟手术规划在面整形与重建外科的演进。正颌、眶周手术精度提升，鼻整形的规划与结果符合度反而下降。",
-      "take_zh": "创新点：少见地把鼻整形单拎出来，指出数字化规划在鼻子上反而不如别的部位准。意义：三维模拟图不能当承诺给患者看，鼻部软组织回缩和软骨变形不在模型里；谈方案时要说清只是方向参考，别让患者按图验收。",
-      "scene_zh": "患者拿着三维模拟图问能不能做成这样，我说图只能看个方向，鼻尖的软组织和软骨会回缩，最后不会跟图一模一样。",
-      "fact_en": "This narrative review, with no pooled sample, traces virtual surgical planning (VSP) through three eras: two-dimensional cephalometric planning, computer-aided design and manufacturing (CAD/CAM) guides, and AI with augmented and virtual reality. It reports shorter operative time in fibula free-flap mandibular reconstruction and better accuracy in orthognathic and orbital surgery, but declining plan-to-result conformity in rhinoplasty. AI planning tools still lack external validation.",
-      "take_en": "Its value is naming rhinoplasty as the weak spot: digital planning predicts the result less well in the nose than elsewhere. Simulation images should not be shown to patients as a promise, because soft-tissue contraction and cartilage distortion are outside the model. Treat them as directional reference, not a specification to be met.",
-      "first_author": "Kim ML",
-      "first_affil": "University of Southern California, Caruso Department of Otolaryngology - Head & Neck Surgery, California, United States, Los Angeles"
+      "fact_zh": "单中心回顾 137 例汉族女性初次隆鼻，随访 24–60 个月（平均 36.2）。鼻背用 I 形膨体聚四氟乙烯（ePTFE）假体，耳软骨支撑鼻尖并遮挡假体远端；鼻长 43.0→45.0 mm，鼻尖突度 19.0→23.0 mm。",
+      "take_zh": "创新点：耳软骨垫在 ePTFE 远端，给假体加一层软组织挡板，降低鼻尖显形与穿出风险。意义：轻度短鼻、基础不差的人可免取肋软骨，少一个供区；但单中心回顾、证据等级 IV，偏斜 3 例、感染 3 例，长期并发症仍需更久随访。",
+      "scene_zh": "患者怕膨体穿出来，我说鼻尖那一段用耳软骨垫在假体前面挡着，三年随访没见到穿出，但感染和偏斜的风险还是有，得定期回来复查。",
+      "fact_en": "This single-center retrospective case series included 137 female Han Chinese patients with mildly short or near-normal noses who underwent primary rhinoplasty between December 2016 and July 2022, with at least 24 months of follow-up (mean 36.2). All received a custom-carved I-shaped expanded polytetrafluoroethylene (ePTFE) implant for dorsal augmentation and limited lengthening plus unilateral auricular cartilage for tip support and distal implant coverage. Mean nasal length increased from 43.0 to 45.0 mm and tip projection from 19.0 to 23.0 mm; implant deviation required revision in 3 patients (2.2%), infection occurred in 3 (2.2% combined early and late), and no extrusion was observed.",
+      "take_en": "The novelty is using auricular cartilage as a soft-tissue shield at the distal end of an ePTFE dorsal implant, aiming to reduce tip show and extrusion risk. It offers selected patients with mild shortening a way to avoid costal cartilage harvest and its donor-site cost. As a single-center retrospective series (level IV evidence) with 3 deviations and 3 infections, it cannot settle long-term implant safety.",
+      "first_author": "Liu C",
+      "first_affil": "Department of Plastic Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China"
     },
     {
-      "id": "2026-12-02-pmid-43103527",
-      "pmid": "43103527",
-      "doi": "10.1016/j.wneu.2026.125538",
-      "journal": "World Neurosurgery",
-      "title": "Temporal Trends and Clinical Factors Associated with Implant Selection in Pediatric Cranioplasty: A 16-Year Multicenter Cohort Study",
+      "id": "2026-12-03-pmid-43120172",
+      "pmid": "43120172",
+      "doi": "10.1007/s00266-026-06304-1",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Deep Sedation Versus General Anesthesia in Extended Deep-Plane Rhytidectomy: Reconsidering the Role of General Anesthesia",
       "tags": [
-        "颅骨修复",
-        "儿童",
-        "PEEK",
-        "钛网",
-        "材料选择"
+        "面部提升",
+        "拉皮",
+        "深镇静",
+        "麻醉",
+        "队列研究"
       ],
-      "fact_zh": "两家儿童医院 16 年队列，97 例 18 岁以下颅骨修补，聚醚醚酮 66 例、钛网 31 例。缺损每大 10 平方厘米，选聚醚醚酮的校正比值比 1.35（95% CI 1.07-1.70），每往后一年 1.72。",
-      "take_zh": "创新点：97 例、跨 16 年，第一次把「为什么选 PEEK」量化出来。意义：PEEK 用得越来越多，主因是缺损大，不是有证据证明它更好——作者明说不能据此判定优劣。小缺损用钛网仍然合理，别默认贵材料就是升级。",
-      "scene_zh": "家长问用哪种材料补，我说洞大的时候医生更倾向 PEEK，贴合塑形好；但没有证据说它一定比钛网强，钛网便宜、用得久，小缺损够用。",
-      "fact_en": "A 16-year retrospective cohort at two pediatric hospitals included 97 patients under 18 undergoing cranioplasty: 66 received polyetheretherketone (PEEK) implants and 31 titanium mesh. Larger defect area (adjusted OR 1.35 per 10 cm2, 95% CI 1.07-1.70) and later year of surgery (adjusted OR 1.72 per year, 95% CI 1.34-2.21) were independently associated with PEEK selection.",
-      "take_en": "The novelty is quantifying what actually drives material choice across 97 cases and 16 years. PEEK use rose mainly because defects were larger, not because evidence shows it is superior; the authors state the data do not establish superiority. Titanium mesh remains reasonable for small defects and should not be framed as the cheaper, lesser option.",
-      "first_author": "Wu FX",
-      "first_affil": "Department of Neurosurgery, Children's Hospital of Fudan University, National Children's Medical Center, No.399 Wanyuan Road, Shanghai, China, 201200"
+      "fact_zh": "单中心前瞻 120 例深镇静加局麻做扩大深层平面面颈提升，对照 147 例全麻。术中稳定、无改插管；术后 2 小时格拉斯哥昏迷评分（GCS）镇静组全 15 分、全麻组 14.2，恢复质量量表（QoR-15）124.2 对 94.6。",
+      "take_zh": "创新点：把深镇静用于扩大深层平面拉皮，120 例证明术中条件与全麻相当，术后两小时认知恢复更快、恢复质量更高。意义：合适的人可免全麻插管，早醒、恶心呕吐少；但对照是回顾性的，气道风险和病例选择仍是门槛，不能照搬到所有人。",
+      "scene_zh": "患者问拉皮能不能不插管，我说可以选深镇静加局麻，醒得快、当天没那么难受，但要看脖子和气道条件，不是人人都合适。",
+      "fact_en": "In a single-center prospective observational cohort, 120 consecutive patients underwent primary extended deep-plane cervicofacial rhytidectomy under deep sedation with local anesthesia and were compared with 147 retrospective controls operated under general anesthesia. Intraoperative hemodynamics and respiration remained stable with no conversion to intubation. At 2 hours, all sedated patients had a Glasgow Coma Scale (GCS) score of 15 versus a mean of 14.2 in the general anesthesia group, and Quality of Recovery-15 (QoR-15) scores were 124.2 versus 94.6 (p<0.05); early complications were 1.9% and comparable.",
+      "take_en": "The novelty is showing that deep sedation can hold stable intraoperative conditions during extended deep-plane lifting, with faster cognitive recovery and better early recovery quality than general anesthesia. For appropriately selected patients it may avoid intubation and the slower recovery of a general anesthetic. The retrospective control group and the airway demands of this dissection mean the findings do not transfer to every patient.",
+      "first_author": "Pascali M",
+      "first_affil": "Plastic Surgery Academy, Rome, Italy"
     }
   ]
 }

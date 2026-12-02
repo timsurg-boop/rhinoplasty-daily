@@ -8,7 +8,39 @@
 - Sitemap: https://wangmd-cn.com/sitemap.xml
 - 完整归档: https://wangmd-cn.com/archive/
 
-本文仅列最近 14 期（2026-12-02 至 2026-11-19）；更早内容见归档目录。
+本文仅列最近 14 期（2026-12-03 至 2026-11-20）；更早内容见归档目录。
+
+## 2026-12-03
+
+### Elastic Double Arch Model-Guided Alar Cartilage Reinforcement With Ligamentous Reconstruction in East Asian Rhinoplasty: A Multicenter Prospective Observational Study
+- 期刊: Aesthetic Surgery Journal
+- 第一作者: Hu Y
+- 单位: Department of Plastic Surgery, Third Xiangya Hospital, Central South University, Changsha, Hunan, China
+- PMID: 42781764 | DOI: 10.1093/asj/sjag212
+- 事实: 多中心前瞻 213 例东亚人鼻整形，失访 15 例，分析 198 例（初诊 72、修复 126）。用薄皮质肋软骨加强鼻翼弓、重建鼻尖韧带。36 个月初诊外观评分 5.02→8.40，FACE-Q 42.5→84.2。
+- 点评: 创新点：把「弹性双弓」做成可复现的术式，薄肋软骨撑鼻翼弓、韧带重建保活动度。意义：东亚人鼻尖常被做得又高又硬，这 198 例外观与功能都改善，修复组活动度还能恢复；但无对照组，36 个月数据只覆盖部分病例。
+- English: This multicenter prospective observational study enrolled 213 consecutive East Asian patients undergoing primary or revision rhinoplasty with thin cortical costal cartilage grafts for alar arch reinforcement and nasal tip ligamentous reconstruction. Fifteen were lost to follow-up, leaving 198 patients (72 primary, 126 revision). Among patients with 36-month data, the visual analogue scale (VAS) cosmetic score improved from 5.02 to 8.40 and the FACE-Q Rhinoplasty Module from 42.5 to 84.2 in primary cases, with similar gains in revision cases; tip mobility was preserved or restored and complications were uncommon. The novelty is turning an elastic double-arch concept into a reproducible technique: thin costal cartilage supports the alar arch while ligament reconstruction keeps the tip mobile. In 198 East Asian patients, both appearance and function improved, and revision cases regained meaningful tip mobility. Without a control group and with 36-month data available only for part of the cohort, this remains promising but not definitive evidence.
+- Permalink: https://wangmd-cn.com/#2026-12-03-pmid-42781764
+
+### A Hybrid Auricular Cartilage-ePTFE Technique for Limited Nasal Lengthening and Augmentation in Selected Primary Han Chinese Rhinoplasty
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Liu C
+- 单位: Department of Plastic Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China
+- PMID: 42760356 | DOI: 10.1007/s00266-026-06264-6
+- 事实: 单中心回顾 137 例汉族女性初次隆鼻，随访 24–60 个月（平均 36.2）。鼻背用 I 形膨体聚四氟乙烯（ePTFE）假体，耳软骨支撑鼻尖并遮挡假体远端；鼻长 43.0→45.0 mm，鼻尖突度 19.0→23.0 mm。
+- 点评: 创新点：耳软骨垫在 ePTFE 远端，给假体加一层软组织挡板，降低鼻尖显形与穿出风险。意义：轻度短鼻、基础不差的人可免取肋软骨，少一个供区；但单中心回顾、证据等级 IV，偏斜 3 例、感染 3 例，长期并发症仍需更久随访。
+- English: This single-center retrospective case series included 137 female Han Chinese patients with mildly short or near-normal noses who underwent primary rhinoplasty between December 2016 and July 2022, with at least 24 months of follow-up (mean 36.2). All received a custom-carved I-shaped expanded polytetrafluoroethylene (ePTFE) implant for dorsal augmentation and limited lengthening plus unilateral auricular cartilage for tip support and distal implant coverage. Mean nasal length increased from 43.0 to 45.0 mm and tip projection from 19.0 to 23.0 mm; implant deviation required revision in 3 patients (2.2%), infection occurred in 3 (2.2% combined early and late), and no extrusion was observed. The novelty is using auricular cartilage as a soft-tissue shield at the distal end of an ePTFE dorsal implant, aiming to reduce tip show and extrusion risk. It offers selected patients with mild shortening a way to avoid costal cartilage harvest and its donor-site cost. As a single-center retrospective series (level IV evidence) with 3 deviations and 3 infections, it cannot settle long-term implant safety.
+- Permalink: https://wangmd-cn.com/#2026-12-03-pmid-42760356
+
+### Deep Sedation Versus General Anesthesia in Extended Deep-Plane Rhytidectomy: Reconsidering the Role of General Anesthesia
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Pascali M
+- 单位: Plastic Surgery Academy, Rome, Italy
+- PMID: 43120172 | DOI: 10.1007/s00266-026-06304-1
+- 事实: 单中心前瞻 120 例深镇静加局麻做扩大深层平面面颈提升，对照 147 例全麻。术中稳定、无改插管；术后 2 小时格拉斯哥昏迷评分（GCS）镇静组全 15 分、全麻组 14.2，恢复质量量表（QoR-15）124.2 对 94.6。
+- 点评: 创新点：把深镇静用于扩大深层平面拉皮，120 例证明术中条件与全麻相当，术后两小时认知恢复更快、恢复质量更高。意义：合适的人可免全麻插管，早醒、恶心呕吐少；但对照是回顾性的，气道风险和病例选择仍是门槛，不能照搬到所有人。
+- English: In a single-center prospective observational cohort, 120 consecutive patients underwent primary extended deep-plane cervicofacial rhytidectomy under deep sedation with local anesthesia and were compared with 147 retrospective controls operated under general anesthesia. Intraoperative hemodynamics and respiration remained stable with no conversion to intubation. At 2 hours, all sedated patients had a Glasgow Coma Scale (GCS) score of 15 versus a mean of 14.2 in the general anesthesia group, and Quality of Recovery-15 (QoR-15) scores were 124.2 versus 94.6 (p<0.05); early complications were 1.9% and comparable. The novelty is showing that deep sedation can hold stable intraoperative conditions during extended deep-plane lifting, with faster cognitive recovery and better early recovery quality than general anesthesia. For appropriately selected patients it may avoid intubation and the slower recovery of a general anesthetic. The retrospective control group and the airway demands of this dissection mean the findings do not transfer to every patient.
+- Permalink: https://wangmd-cn.com/#2026-12-03-pmid-43120172
 
 ## 2026-12-02
 
@@ -17,7 +49,7 @@
 - 第一作者: Kim ML
 - 单位: University of Southern California, Caruso Department of Otolaryngology - Head & Neck Surgery, California, United States, Los Angeles
 - PMID: 43113170 | DOI: 10.1055/a-3012-8993
-- 事实: 叙述性综述，覆盖 6 类面整形与重建手术，无合并样本：按二维头影测量、计算机辅助设计制造导板、人工智能与增强现实三代，梳理虚拟手术规划在面整形与重建外科的演进。正颌、眶周手术精度提升，鼻整形的规划与结果符合度反而下降。
+- 事实: 叙述性综述，无合并样本：按二维头影测量、计算机辅助设计制造导板、人工智能与增强现实三代，梳理虚拟手术规划在面整形与重建外科的演进。正颌、眶周手术精度有提升，鼻整形的规划与结果符合度反而下降。
 - 点评: 创新点：少见地把鼻整形单拎出来，指出数字化规划在鼻子上反而不如别的部位准。意义：三维模拟图不能当承诺给患者看，鼻部软组织回缩和软骨变形不在模型里；谈方案时要说清只是方向参考，别让患者按图验收。
 - English: This narrative review, with no pooled sample, traces virtual surgical planning (VSP) through three eras: two-dimensional cephalometric planning, computer-aided design and manufacturing (CAD/CAM) guides, and AI with augmented and virtual reality. It reports shorter operative time in fibula free-flap mandibular reconstruction and better accuracy in orthognathic and orbital surgery, but declining plan-to-result conformity in rhinoplasty. AI planning tools still lack external validation. Its value is naming rhinoplasty as the weak spot: digital planning predicts the result less well in the nose than elsewhere. Simulation images should not be shown to patients as a promise, because soft-tissue contraction and cartilage distortion are outside the model. Treat them as directional reference, not a specification to be met.
 - Permalink: https://wangmd-cn.com/#2026-12-02-pmid-43113170
@@ -285,65 +317,3 @@
 - 点评: 创新点：把“深层平面容易伤面神经”这个流传几十年的顾虑，用一万例合并率压到零例永久损伤。意义：面诊不必再拿神经风险劝人改做 SMAS，该谈的是血肿 1.8%、瘢痕 2.8%；外观更优仍是主观评价。
 - English: A PRISMA systematic review and meta-analysis pooled 45 studies and 10,784 deep plane facelifts: overall complications were 6.6%, with no permanent facial nerve injury and temporary nerve injury at 1.2%. Haematoma occurred in 1.8%, seroma 1.7%, infection 0.8%, hypertrophic scarring 2.8% and skin necrosis 0.1%. It retires the decades-old fear that deep plane dissection costs facial nerve function, with zero permanent injuries across more than ten thousand cases. Consent can shift to haematoma 1.8% and scarring 2.8%; the claimed aesthetic superiority over SMAS remains a subjective judgement.
 - Permalink: https://wangmd-cn.com/#2026-11-20-pmid-42576065
-
-## 2026-11-19
-
-### Revision Septorhinoplasty: An Updated Narrative Review of Current Concepts in Evaluation and Surgical Management
-- 期刊: Facial Plastic Surgery
-- 第一作者: Shahidi S
-- 单位: Southampton University Hospitals NHS Trust, Department of Otolaryngology, United Kingdom of Great Britain and Northern Ireland, Southampton
-- PMID: 43044676 | DOI: 10.1055/a-2979-5431
-- 事实: 综述覆盖7类修复性畸形，主张先重建结构、再精修外形，全文无新原始数据。
-- 点评: 叙述性综述，作者自己承认缺高质量翻修研究——当操作清单可以，别当证据等级。
-- English: This narrative review covers seven revision deformity patterns and argues that stable structural reconstruction should precede contour refinement; it reports no new primary data. A narrative review whose own authors call for higher-quality revision-specific studies: a checklist, not proof of superiority.
-- Permalink: https://wangmd-cn.com/#2026-11-19-pmid-43044676
-
-### Adverse Outcomes and Complications of Autologous Versus Homologous Costal Cartilage Grafts in Septorhinoplasty: A Systematic Review and Meta-analysis
-- 期刊: Aesthetic Surgery Journal
-- 第一作者: Jullamusi W
-- 单位: 
-- PMID: 42374829 | DOI: 10.1093/asj/sjag131
-- 事实: 50项研究4482例：自体肋与同种肋并发症无显著差异，总翘曲2.9%、感染1.9%、翻修5.0%。
-- 点评: 偏倚严重到critical、有小样本效应，选材按可得性和成本，别按并发症差异讲。
-- English: Across 50 studies and 4482 patients, pooled rates were warping 2.9%, infection 1.9% and revision 5.0%, with no significant difference between autologous, irradiated, Tutoplast and fresh-frozen costal cartilage. Risk of bias was serious to critical with small-study effects, so graft choice should follow availability and cost rather than claimed safety differences.
-- Permalink: https://wangmd-cn.com/#2026-11-19-pmid-42374829
-
-### Comprehensive Evaluation of Quality of Life in Patients After Rhinoplasty Using Patient-Reported Outcome Measures (PROMs): A Systematic Review
-- 期刊: Plastic and Aesthetic Nursing
-- 第一作者: Murtiani F
-- 单位: Farida Murtiani, MStat, is an author and researcher at Sulianti Saroso Infectious Disease Hospital, Jakarta, Indonesia and Doctoral student in the Epidemiology program at the Faculty of Public Health, University Indonesia, Depok, Indonesia
-- PMID: 42895916 | DOI: 10.1097/psn.0000000000000704
-- 事实: 28项研究：鼻整形后功能、外观与心理评分方向一致改善，无某术式占优，MCID报告少。
-- 点评: 设计杂、多数没报MCID，能说的是多数人自觉好转，报不出具体涨几分。
-- English: A 28-study systematic review found consistent improvements across NOSE, SNOT-22, SCHNOS, ROE and FACE-Q after rhinoplasty, with no technique superior and limited MCID reporting. Uniform direction of effect across heterogeneous designs still does not let you promise a specific score gain.
-- Permalink: https://wangmd-cn.com/#2026-11-19-pmid-42895916
-
-### Comparing Deep Plane and Superficial Musculoaponeurotic System Facelifts Using Artificial Intelligence-Based Age Estimation
-- 期刊: Plastic and Reconstructive Surgery – Global Open
-- 第一作者: Tan SJ
-- 单位: From the College of Medicine, University of Oklahoma Health Sciences Center, Oklahoma City, OK
-- PMID: 42775335 | DOI: 10.1097/gox.0000000000008113
-- 事实: 200例照片经AI测龄：正面仅减2.5–2.8岁，侧面误差16–23岁，两种术式无差异。
-- 点评: 照片取自公开网站、无随访，AI连侧面都测不准，证明不了哪种拉皮更好。
-- English: In 200 photographs, AI estimated only 2.5-2.8 years of apparent age reduction frontally, with 16-23 years mean absolute error in profile, and no difference between deep plane and SMAS. Web-sourced photos without follow-up: AI age estimation cannot adjudicate which facelift technique works better.
-- Permalink: https://wangmd-cn.com/#2026-11-19-pmid-42775335
-
-### Predictors of Unplanned Admission After Outpatient Rhytidectomy
-- 期刊: Aesthetic Surgery Journal
-- 第一作者: Alnemri A
-- 单位: 
-- PMID: 42322187 | DOI: 10.1093/asj/sjag118
-- 事实: 129例门诊拉皮16.3%非计划住院，与麻醉574对486分钟、合并术式多、肥胖和高血压相关。
-- 点评: 单中心回顾129例、四级证据；能用来排台，不能当预测模型，合并项目越多越要留床位。
-- English: Of 129 outpatient rhytidectomies, 16.3% required unplanned admission, associated with longer anesthesia (574 vs 486 min), more concurrent procedures, obesity and hypertension. Level-4 single-center data: usable for scheduling and bed planning, not a validated prediction model.
-- Permalink: https://wangmd-cn.com/#2026-11-19-pmid-42322187
-
-### Shear-Wave Elastography for Predicting the Occurrence and Assessing the Severity of Capsular Contracture After Implant-Based Breast Augmentation and Reconstruction: A Review of the Evidence
-- 期刊: Journal of Clinical Medicine
-- 第一作者: Iliescu-Glaja M
-- 单位: Doctoral School, "Victor Babes" University of Medicine and Pharmacy, E. Murgu Square, No. 2, 300041 Timisoara, Romania
-- PMID: 43030552 | DOI: 10.3390/jcm15218408
-- 事实: 8项研究（每项2–51例）：剪切波弹性成像测包膜硬度随Baker分级升高，阈值未外部验证。
-- 点评: 样本小、无前瞻预测研究，SWE只能当触诊的补充，不能凭一个kPa数决定手术。
-- English: Eight reports of 2-51 patients each found periprosthetic stiffness rising with Baker grade, but neither proposed threshold (~52 and 82 kPa) has been externally validated. No study shows early elastography predicts later contracture; it remains an adjunct to palpation, not a surgical indication.
-- Permalink: https://wangmd-cn.com/#2026-11-19-pmid-43030552

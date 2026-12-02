@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-03",
+  "updated": "2026-12-03T07:34:52+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-26..12-03；七科检索：鼻整形 4 条（11-26 软骨移植系统综述、11-27 AI 面部不对称、11-30 虚拟手术规划，均已在 12-01/12-02 评点）、亚洲人隆鼻 0 条、拉皮 3 条（取 1）、隆胸 2 条（均为乳房再造，超口径不取）、PRP 2 条（足底筋膜炎、跟腱修复，超口径不取）、颅骨修复 3 条（12-02 已出颅骨修复，当日仅个案与已评 5 例）、小阴唇整形 0 条。7 日内鼻整形无新增，补收 09-24 东亚鼻翼弓 198 例、09-18 汉族 137 例两篇未评点旧稿。第 3 条轮换：12-02 颅骨修复 → 按序小阴唇（0）→ 拉皮，取深镇静 120 例对全麻 147 例。",
+  "items": [
+    {
+      "id": "2026-12-03-pmid-42781764",
+      "pmid": "42781764",
+      "doi": "10.1093/asj/sjag212",
+      "journal": "Aesthetic Surgery Journal",
+      "title": "Elastic Double Arch Model-Guided Alar Cartilage Reinforcement With Ligamentous Reconstruction in East Asian Rhinoplasty: A Multicenter Prospective Observational Study",
+      "tags": [
+        "鼻整形",
+        "亚洲人隆鼻",
+        "鼻翼弓",
+        "鼻尖活动度",
+        "肋软骨"
+      ],
+      "fact_zh": "多中心前瞻 213 例东亚人鼻整形，失访 15 例，分析 198 例（初诊 72、修复 126）。用薄皮质肋软骨加强鼻翼弓、重建鼻尖韧带。36 个月初诊外观评分 5.02→8.40，FACE-Q 42.5→84.2。",
+      "take_zh": "创新点：把「弹性双弓」做成可复现的术式，薄肋软骨撑鼻翼弓、韧带重建保活动度。意义：东亚人鼻尖常被做得又高又硬，这 198 例外观与功能都改善，修复组活动度还能恢复；但无对照组，36 个月数据只覆盖部分病例。",
+      "scene_zh": "患者问做完鼻子会不会硬得不能动，我说这套做法用薄肋软骨撑住鼻翼、再把韧带接回去，鼻尖还能跟着表情动，不是一块死板。",
+      "fact_en": "This multicenter prospective observational study enrolled 213 consecutive East Asian patients undergoing primary or revision rhinoplasty with thin cortical costal cartilage grafts for alar arch reinforcement and nasal tip ligamentous reconstruction. Fifteen were lost to follow-up, leaving 198 patients (72 primary, 126 revision). Among patients with 36-month data, the visual analogue scale (VAS) cosmetic score improved from 5.02 to 8.40 and the FACE-Q Rhinoplasty Module from 42.5 to 84.2 in primary cases, with similar gains in revision cases; tip mobility was preserved or restored and complications were uncommon.",
+      "take_en": "The novelty is turning an elastic double-arch concept into a reproducible technique: thin costal cartilage supports the alar arch while ligament reconstruction keeps the tip mobile. In 198 East Asian patients, both appearance and function improved, and revision cases regained meaningful tip mobility. Without a control group and with 36-month data available only for part of the cohort, this remains promising but not definitive evidence.",
+      "first_author": "Hu Y",
+      "first_affil": "Department of Plastic Surgery, Third Xiangya Hospital, Central South University, Changsha, Hunan, China"
+    },
+    {
+      "id": "2026-12-03-pmid-42760356",
+      "pmid": "42760356",
+      "doi": "10.1007/s00266-026-06264-6",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "A Hybrid Auricular Cartilage-ePTFE Technique for Limited Nasal Lengthening and Augmentation in Selected Primary Han Chinese Rhinoplasty",
+      "tags": [
+        "鼻整形",
+        "亚洲人隆鼻",
+        "膨体",
+        "耳软骨",
+        "鼻背抬高"
+      ],
+      "fact_zh": "单中心回顾 137 例汉族女性初次隆鼻，随访 24–60 个月（平均 36.2）。鼻背用 I 形膨体聚四氟乙烯（ePTFE）假体，耳软骨支撑鼻尖并遮挡假体远端；鼻长 43.0→45.0 mm，鼻尖突度 19.0→23.0 mm。",
+      "take_zh": "创新点：耳软骨垫在 ePTFE 远端，给假体加一层软组织挡板，降低鼻尖显形与穿出风险。意义：轻度短鼻、基础不差的人可免取肋软骨，少一个供区；但单中心回顾、证据等级 IV，偏斜 3 例、感染 3 例，长期并发症仍需更久随访。",
+      "scene_zh": "患者怕膨体穿出来，我说鼻尖那一段用耳软骨垫在假体前面挡着，三年随访没见到穿出，但感染和偏斜的风险还是有，得定期回来复查。",
+      "fact_en": "This single-center retrospective case series included 137 female Han Chinese patients with mildly short or near-normal noses who underwent primary rhinoplasty between December 2016 and July 2022, with at least 24 months of follow-up (mean 36.2). All received a custom-carved I-shaped expanded polytetrafluoroethylene (ePTFE) implant for dorsal augmentation and limited lengthening plus unilateral auricular cartilage for tip support and distal implant coverage. Mean nasal length increased from 43.0 to 45.0 mm and tip projection from 19.0 to 23.0 mm; implant deviation required revision in 3 patients (2.2%), infection occurred in 3 (2.2% combined early and late), and no extrusion was observed.",
+      "take_en": "The novelty is using auricular cartilage as a soft-tissue shield at the distal end of an ePTFE dorsal implant, aiming to reduce tip show and extrusion risk. It offers selected patients with mild shortening a way to avoid costal cartilage harvest and its donor-site cost. As a single-center retrospective series (level IV evidence) with 3 deviations and 3 infections, it cannot settle long-term implant safety.",
+      "first_author": "Liu C",
+      "first_affil": "Department of Plastic Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China"
+    },
+    {
+      "id": "2026-12-03-pmid-43120172",
+      "pmid": "43120172",
+      "doi": "10.1007/s00266-026-06304-1",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Deep Sedation Versus General Anesthesia in Extended Deep-Plane Rhytidectomy: Reconsidering the Role of General Anesthesia",
+      "tags": [
+        "面部提升",
+        "拉皮",
+        "深镇静",
+        "麻醉",
+        "队列研究"
+      ],
+      "fact_zh": "单中心前瞻 120 例深镇静加局麻做扩大深层平面面颈提升，对照 147 例全麻。术中稳定、无改插管；术后 2 小时格拉斯哥昏迷评分（GCS）镇静组全 15 分、全麻组 14.2，恢复质量量表（QoR-15）124.2 对 94.6。",
+      "take_zh": "创新点：把深镇静用于扩大深层平面拉皮，120 例证明术中条件与全麻相当，术后两小时认知恢复更快、恢复质量更高。意义：合适的人可免全麻插管，早醒、恶心呕吐少；但对照是回顾性的，气道风险和病例选择仍是门槛，不能照搬到所有人。",
+      "scene_zh": "患者问拉皮能不能不插管，我说可以选深镇静加局麻，醒得快、当天没那么难受，但要看脖子和气道条件，不是人人都合适。",
+      "fact_en": "In a single-center prospective observational cohort, 120 consecutive patients underwent primary extended deep-plane cervicofacial rhytidectomy under deep sedation with local anesthesia and were compared with 147 retrospective controls operated under general anesthesia. Intraoperative hemodynamics and respiration remained stable with no conversion to intubation. At 2 hours, all sedated patients had a Glasgow Coma Scale (GCS) score of 15 versus a mean of 14.2 in the general anesthesia group, and Quality of Recovery-15 (QoR-15) scores were 124.2 versus 94.6 (p<0.05); early complications were 1.9% and comparable.",
+      "take_en": "The novelty is showing that deep sedation can hold stable intraoperative conditions during extended deep-plane lifting, with faster cognitive recovery and better early recovery quality than general anesthesia. For appropriately selected patients it may avoid intubation and the slower recovery of a general anesthetic. The retrospective control group and the airway demands of this dissection mean the findings do not transfer to every patient.",
+      "first_author": "Pascali M",
+      "first_affil": "Plastic Surgery Academy, Rome, Italy"
+    }
+  ]
+}
