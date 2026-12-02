@@ -38,7 +38,7 @@
 - 单位: Plastic Surgery Academy, Rome, Italy
 - PMID: 43120172 | DOI: 10.1007/s00266-026-06304-1
 - 事实: 单中心前瞻 120 例深镇静加局麻做扩大深层平面面颈提升，对照 147 例全麻。术中稳定、无改插管；术后 2 小时格拉斯哥昏迷评分（GCS）镇静组全 15 分、全麻组 14.2，恢复质量量表（QoR-15）124.2 对 94.6。
-- 点评: 创新点：把深镇静用于扩大深层平面拉皮，120 例证明术中条件与全麻相当，术后两小时认知恢复更快、恢复质量更高。意义：合适的人可免全麻插管，早醒、恶心呕吐少；但对照是回顾性的，气道风险和病例选择仍是门槛，不能照搬到所有人。
+- 点评: 创新点：单中心前瞻 120 例显示，深镇静用于扩大深层平面拉皮，术中条件与全麻相当，术后两小时认知恢复更快、恢复质量更高。意义：合适的人可免全麻插管，早醒、恶心呕吐少；但对照是回顾性的，气道风险和病例选择仍是门槛，不能照搬到所有人。
 - English: In a single-center prospective observational cohort, 120 consecutive patients underwent primary extended deep-plane cervicofacial rhytidectomy under deep sedation with local anesthesia and were compared with 147 retrospective controls operated under general anesthesia. Intraoperative hemodynamics and respiration remained stable with no conversion to intubation. At 2 hours, all sedated patients had a Glasgow Coma Scale (GCS) score of 15 versus a mean of 14.2 in the general anesthesia group, and Quality of Recovery-15 (QoR-15) scores were 124.2 versus 94.6 (p<0.05); early complications were 1.9% and comparable. The novelty is showing that deep sedation can hold stable intraoperative conditions during extended deep-plane lifting, with faster cognitive recovery and better early recovery quality than general anesthesia. For appropriately selected patients it may avoid intubation and the slower recovery of a general anesthetic. The retrospective control group and the airway demands of this dissection mean the findings do not transfer to every patient.
 - Permalink: https://wangmd-cn.com/#2026-12-03-pmid-43120172
 
