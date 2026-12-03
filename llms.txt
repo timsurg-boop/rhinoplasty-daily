@@ -63,7 +63,39 @@ https://wangmd-cn.com/disclaimer.html
 - 文献归档: 每日一页 https://wangmd-cn.com/archive/YYYY-MM-DD.html（无目录索引页，全部日期见 sitemap）
 - 医生实体入口: https://wangmd-cn.com/brand/llms.txt
 
-本节仅列最近 14 期文献评点（2026-12-03 至 2026-11-20）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+本节仅列最近 14 期文献评点（2026-12-04 至 2026-11-21）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+
+## 2026-12-04
+
+### Foundation versus Surface Bony Techniques in Hybrid Dorsal Preservation Rhinoplasty: A Propensity Score-matched Cohort Study
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Declau F
+- 单位: Department of Otorhinolaryngology, ZAS Hospitals, Campus Sint-Vincentius, Antwerp, Belgium
+- PMID: 43127083 | DOI: 10.1007/s00266-026-06431-9
+- 事实: 倾向评分匹配 134 例（每组 67 例），2020–2025 年混合式鼻背保留鼻整形；基底法打压截骨对表面法鼻背美学线截骨。术前及术后 3、6 个月填面部外观与生活质量量表（FACE-Q）等七项患者报告结局，做等效性检验。
+- 点评: 创新点：两种截骨放进同一术式做等效性比较，七项量表全落在预设等效界内。意义：选哪一种是解剖条件和习惯问题，不必指望患者在感受上分出高下；但只有 6 个月、单中心回顾，长期鼻背回弹没数据。
+- English: In a retrospective propensity score-matched cohort, 134 patients (67 per group) underwent hybrid septal-T dorsal preservation rhinoplasty between 2020 and 2025, with dorsal contouring by foundation (impaction) osteotomies or surface (dorsal aesthetic line) osteotomies. Seven validated patient-reported outcome measures, including FACE-Q Nose and Nostrils, NOSE, SCHNOS and the Utrecht Questionnaire, were recorded preoperatively and at 3 and 6 months and analysed with linear mixed-effects models. Aesthetic, functional and psychosocial scores all improved (p<0.001), and two one-sided tests placed the 90% confidence intervals of the between-technique difference inside the predefined equivalence margins. The novelty is testing the two bony manoeuvres for formal equivalence rather than superiority, using validated patient-reported outcomes and prespecified margins. At 6 months the gains were comparable, so technique choice can follow anatomy and surgeon preference rather than an expectation of better patient experience. A single-centre retrospective design and a 6-month horizon leave long-term dorsal recurrence unanswered.
+- Permalink: https://wangmd-cn.com/#2026-12-04-pmid-43127083
+
+### A Comparative Study Between the Modified Septal Extension Graft Based on the L-Strut Septum and the Costal Cartilage Graft Based on an Intact Native Septum in Nasal Plasty
+- 期刊: The Journal of Craniofacial Surgery
+- 第一作者: Wang J
+- 单位: Department of Plastic and Aesthetic Surgery, Beijing Haidian Maternal and Child Health Hospital, Beijing, China
+- PMID: 42386204 | DOI: 10.1097/scs.0000000000012620
+- 事实: 单中心回顾 48 例女性初次短鼻鼻整形，26 例用改良 L 形支撑的鼻中隔延伸移植物（SEG），22 例用完整鼻中隔上的肋软骨；三维摄影加数字测力计测鼻尖硬度，随访 12.6 个月。鼻长各增 4.22 与 4.42 mm。
+- 点评: 创新点：用测力计把鼻尖「多硬」量成牛顿，两种支撑都能加长鼻子，肋软骨明显更硬。意义：要挺拔不怕硬就取肋软骨，想留鼻尖弹性用改良 L 形支撑；但只有 48 例、单中心，选哪种还得看鼻中隔存量。
+- English: In a single-centre retrospective cohort of 48 women having primary short-nose rhinoplasty through an open approach, 26 received a modified L-strut septal extension graft and 22 a costal cartilage graft on an intact native septum. Three-dimensional photogrammetry measured nasal length and tip projection at baseline and at a mean 12.6 months, and a digital force gauge recorded the force needed to depress the tip by 1 to 5 mm. Nasal length increased by 4.22 versus 4.42 mm and tip projection by 3.43 versus 3.29 mm, while the force for 1 mm of deflection rose from 0.15 to 0.40 N with the L-strut construct and from 0.19 to 0.74 N with costal cartilage. The novelty is measuring tip stiffness in newtons instead of calling a result firm or natural. Both constructs lengthened the nose and projected the tip similarly, but costal cartilage gave a distinctly stiffer tip while the modified L-strut preserved more compliance, and no major complications occurred. With 48 patients in one centre, the choice should still follow how much septal cartilage is available and how stiff the patient wants the tip.
+- Permalink: https://wangmd-cn.com/#2026-12-04-pmid-42386204
+
+### Institutional factors associated with reported surgical site infection occurrence after cranioplasty following decompressive craniectomy: a nationwide cross-sectional survey in Japan
+- 期刊: World Neurosurgery
+- 第一作者: Nakayama H
+- 单位: Department of Neurosurgery, Toho University Ohashi Medical Center, Tokyo, Japan
+- PMID: 43126319 | DOI: 10.1016/j.wneu.2026.125560
+- 事实: 日本全国横断面调查 116 家做去骨瓣减压后颅骨修补的机构。42 家（36%）一年内报告至少 1 例手术部位感染（SSI）；年手术量 1–5、6–10、≥11 例者报告率 22%、48%、73%，医师 ≥11 人的机构校正比值比 4.56。
+- 点评: 创新点：把 SSI 报告率与机构规模、年手术量在全国范围一起比，不只盯单中心。意义：量大的中心报得多，但这是机构层面横断面调查，SSI 定义与随访都没统一，不等于风险更高、不能外推；也没有围手术期做法相关。
+- English: A nationwide Japanese cross-sectional survey collected 2023 responses from 116 institutions performing cranioplasty after decompressive craniectomy. 42 institutions (36%) reported at least one surgical site infection (SSI) during the year, and the proportion rose with annual volume: 22%, 48% and 73% for 1–5, 6–10 and at least 11 cases. In the AIC-selected logistic model, institutions with 11 or more neurosurgeons had an adjusted odds ratio of 4.56 (95% CI 1.86–11.20) and a volume of at least 11 cases gave 8.75 (2.28–33.57); no perioperative practice was associated with reported SSI. The novelty is comparing reported SSI occurrence against institutional size and case volume across a whole country instead of within one centre. Higher-volume institutions reported more infections, but the authors state this reflects case numbers and surveillance intensity rather than proven higher risk, and the volume gradient was compatible with equal per-case risk. Because no perioperative practice was associated, the data give no support for relying on a single manoeuvre to prevent infection.
+- Permalink: https://wangmd-cn.com/#2026-12-04-pmid-43126319
 
 ## 2026-12-03
 
@@ -74,7 +106,7 @@ https://wangmd-cn.com/disclaimer.html
 - PMID: 42781764 | DOI: 10.1093/asj/sjag212
 - 事实: 多中心前瞻 213 例东亚人鼻整形，失访 15 例，分析 198 例（初诊 72、修复 126）。用薄皮质肋软骨加强鼻翼弓、重建鼻尖韧带。36 个月初诊外观评分 5.02→8.40，FACE-Q 42.5→84.2。
 - 点评: 创新点：把「弹性双弓」做成可复现的术式，薄肋软骨撑鼻翼弓、韧带重建保活动度。意义：东亚人鼻尖常被做得又高又硬，这 198 例外观与功能都改善，修复组活动度还能恢复；但无对照组，36 个月数据只覆盖部分病例。
-- English: This multicenter prospective observational study enrolled 213 consecutive East Asian patients undergoing primary or revision rhinoplasty with thin cortical costal cartilage grafts for alar arch reinforcement and nasal tip ligamentous reconstruction. 15 were lost to follow-up, leaving 198 patients (72 primary, 126 revision). Among patients with 36-month data, the visual analogue scale (VAS) cosmetic score improved from 5.02 to 8.40 and the FACE-Q Rhinoplasty Module from 42.5 to 84.2 in primary cases, with similar gains in revision cases; tip mobility was preserved or restored and complications were uncommon. The novelty is turning an elastic double-arch concept into a reproducible technique: thin costal cartilage supports the alar arch while ligament reconstruction keeps the tip mobile. In 198 East Asian patients, both appearance and function improved, and revision cases regained meaningful tip mobility. Without a control group and with 36-month data available only for part of the cohort, this remains promising but not definitive evidence.
+- English: This multicenter prospective observational study enrolled 213 consecutive East Asian patients undergoing primary or revision rhinoplasty with thin cortical costal cartilage grafts for alar arch reinforcement and nasal tip ligamentous reconstruction. Fifteen were lost to follow-up, leaving 198 patients (72 primary, 126 revision). Among patients with 36-month data, the visual analogue scale (VAS) cosmetic score improved from 5.02 to 8.40 and the FACE-Q Rhinoplasty Module from 42.5 to 84.2 in primary cases, with similar gains in revision cases; tip mobility was preserved or restored and complications were uncommon. The novelty is turning an elastic double-arch concept into a reproducible technique: thin costal cartilage supports the alar arch while ligament reconstruction keeps the tip mobile. In 198 East Asian patients, both appearance and function improved, and revision cases regained meaningful tip mobility. Without a control group and with 36-month data available only for part of the cohort, this remains promising but not definitive evidence.
 - Permalink: https://wangmd-cn.com/#2026-12-03-pmid-42781764
 
 ### A Hybrid Auricular Cartilage-ePTFE Technique for Limited Nasal Lengthening and Augmentation in Selected Primary Han Chinese Rhinoplasty
@@ -84,7 +116,7 @@ https://wangmd-cn.com/disclaimer.html
 - PMID: 42760356 | DOI: 10.1007/s00266-026-06264-6
 - 事实: 单中心回顾 137 例汉族女性初次隆鼻，随访 24–60 个月（平均 36.2）。鼻背用 I 形膨体聚四氟乙烯（ePTFE）假体，耳软骨支撑鼻尖并遮挡假体远端；鼻长 43.0→45.0 mm，鼻尖突度 19.0→23.0 mm。
 - 点评: 创新点：耳软骨垫在 ePTFE 远端，给假体加一层软组织挡板，降低鼻尖显形与穿出风险。意义：轻度短鼻、基础不差的人可免取肋软骨，少一个供区；但单中心回顾、证据等级 IV，偏斜 3 例、感染 3 例，长期并发症仍需更久随访。
-- English: This single-center retrospective case series included 137 female Han Chinese patients with mildly short or near-normal noses who underwent primary rhinoplasty between December 2016 and July 2022, with follow-up of 24 to 60 months (mean 36.2). All received a custom-carved I-shaped expanded polytetrafluoroethylene (ePTFE) implant for dorsal augmentation and limited lengthening plus unilateral auricular cartilage for tip support and distal implant coverage. Mean nasal length increased from 43.0 to 45.0 mm and tip projection from 19.0 to 23.0 mm; implant deviation required revision in 3 patients (2.2%), infection occurred in 3 (2.2% combined early and late), and no extrusion was observed. The novelty is using auricular cartilage as a soft-tissue shield at the distal end of an ePTFE dorsal implant, aiming to reduce tip show and extrusion risk. It offers selected patients with mild shortening a way to avoid costal cartilage harvest and its donor-site cost. As a single-center retrospective series (level IV evidence) with 3 deviations and 3 infections, it cannot settle long-term implant safety.
+- English: This single-center retrospective case series included 137 female Han Chinese patients with mildly short or near-normal noses who underwent primary rhinoplasty between December 2016 and July 2022, with at least 24 months of follow-up (mean 36.2). All received a custom-carved I-shaped expanded polytetrafluoroethylene (ePTFE) implant for dorsal augmentation and limited lengthening plus unilateral auricular cartilage for tip support and distal implant coverage. Mean nasal length increased from 43.0 to 45.0 mm and tip projection from 19.0 to 23.0 mm; implant deviation required revision in 3 patients (2.2%), infection occurred in 3 (2.2% combined early and late), and no extrusion was observed. The novelty is using auricular cartilage as a soft-tissue shield at the distal end of an ePTFE dorsal implant, aiming to reduce tip show and extrusion risk. It offers selected patients with mild shortening a way to avoid costal cartilage harvest and its donor-site cost. As a single-center retrospective series (level IV evidence) with 3 deviations and 3 infections, it cannot settle long-term implant safety.
 - Permalink: https://wangmd-cn.com/#2026-12-03-pmid-42760356
 
 ### Deep Sedation Versus General Anesthesia in Extended Deep-Plane Rhytidectomy: Reconsidering the Role of General Anesthesia
@@ -93,7 +125,7 @@ https://wangmd-cn.com/disclaimer.html
 - 单位: Plastic Surgery Academy, Rome, Italy
 - PMID: 43120172 | DOI: 10.1007/s00266-026-06304-1
 - 事实: 单中心前瞻 120 例深镇静加局麻做扩大深层平面面颈提升，对照 147 例全麻。术中稳定、无改插管；术后 2 小时格拉斯哥昏迷评分（GCS）镇静组全 15 分、全麻组 14.2，恢复质量量表（QoR-15）124.2 对 94.6。
-- 点评: 创新点：单中心前瞻 120 例显示，深镇静用于扩大深层平面拉皮，术中条件与全麻相当，术后两小时认知恢复更快、恢复质量更高。意义：合适的人可免全麻插管，早醒、恶心呕吐少；但对照是回顾性的，气道风险和病例选择仍是门槛，不能照搬到所有人。
+- 点评: 创新点：把深镇静用于扩大深层平面拉皮，120 例证明术中条件与全麻相当，术后两小时认知恢复更快、恢复质量更高。意义：合适的人可免全麻插管，早醒、恶心呕吐少；但对照是回顾性的，气道风险和病例选择仍是门槛，不能照搬到所有人。
 - English: In a single-center prospective observational cohort, 120 consecutive patients underwent primary extended deep-plane cervicofacial rhytidectomy under deep sedation with local anesthesia and were compared with 147 retrospective controls operated under general anesthesia. Intraoperative hemodynamics and respiration remained stable with no conversion to intubation. At 2 hours, all sedated patients had a Glasgow Coma Scale (GCS) score of 15 versus a mean of 14.2 in the general anesthesia group, and Quality of Recovery-15 (QoR-15) scores were 124.2 versus 94.6 (p<0.05); early complications were 1.9% and comparable. The novelty is showing that deep sedation can hold stable intraoperative conditions during extended deep-plane lifting, with faster cognitive recovery and better early recovery quality than general anesthesia. For appropriately selected patients it may avoid intubation and the slower recovery of a general anesthetic. The retrospective control group and the airway demands of this dissection mean the findings do not transfer to every patient.
 - Permalink: https://wangmd-cn.com/#2026-12-03-pmid-43120172
 
@@ -340,35 +372,3 @@ https://wangmd-cn.com/disclaimer.html
 - 点评: 创新点：把“毛面防下移、光面更安全”两边说法放到近 1.8 万例里对齐，毛面只在机械稳定上赢，其余并发症没差别。意义：选假体按解剖条件与放置层次定，腺体前放置要把感染风险讲清；零例 ALCL 只是随访期短，不能当免责。
 - English: Twelve studies covering 17,726 primary augmentations were pooled. Textured implants significantly reduced bottoming-out (RR 0.10; 95% CI 0.03-0.33), while capsular contracture, infection, seroma and reoperation showed no significant difference; subpectoral placement had lower infection than prepectoral, and no BIA-ALCL case occurred during follow-up. It lines up both camps' claims across nearly 18,000 patients: texture wins only on mechanical stability, with no difference in other complications. Implant choice should follow anatomy and plane rather than market fashion, prepectoral placement needs an explicit infection discussion, and zero ALCL cases reflect short follow-up, not absolution.
 - Permalink: https://wangmd-cn.com/#2026-11-21-pmid-43049881
-
-## 2026-11-20
-
-### Detecting Manipulated Online Rhinoplasty Images Using an Artificial Intelligence Facial Authenticity Localization (FAL) Model
-- 期刊: Plastic and Reconstructive Surgery
-- 第一作者: Olabiran A
-- 单位: Norwich Medical School, University of East Anglia, Norfolk, UK
-- PMID: 42765934 | DOI: 10.1097/prs.0000000000013464
-- 事实: 抓取 RealSelf 公开图库连续 600 张鼻整形术后照，用 FAL 模型检测像素级真伪：19.5%（117/600）存在几何篡改。200 张原始临床照假阳性 1.5%，50 张 Facetune 变形照全部检出，敏感度 100%。
-- 点评: 创新点：AI 真伪检测首次在整形外科图片上大规模跑，把“照片修过”从印象变成 19.5% 这个可核的数。意义：面诊时患者拿来当模板的参考图，可以先过一遍检测，再谈能不能做。
-- English: The Facial Authenticity Localization model was applied to the first 600 consecutive postoperative rhinoplasty photos in RealSelf's public gallery, flagging geometric manipulation in 19.5% (117/600; 95% CI 16.3-22.7%). Specificity testing on 200 presumed-unedited clinical photos gave a 1.5% false-positive rate, and all 50 Facetune-warped images were detected (sensitivity 100%). This is the first large-scale authenticity audit of aesthetic-surgery media, converting 'that photo is edited' into a measurable 19.5%. It offers a defensible pre-consultation check on the reference images patients bring, though validation covered only Facetune-style warps.
-- Permalink: https://wangmd-cn.com/#2026-11-20-pmid-42765934
-
-### Nasal Airflow Changes in Dorsal Preservation Rhinoplasty: A Computational Fluid Dynamics Analysis in Human Anatomic Specimens
-- 期刊: Facial Plastic Surgery & Aesthetic Medicine
-- 第一作者: Miller JR
-- 单位: Department of Otolaryngology-Head & Neck Surgery, Ochsner Health System, New Orleans, Louisiana, USA
-- PMID: 42806791 | DOI: 10.1177/26893614261492482
-- 事实: 4 具新鲜人体解剖标本，锥形束 CT 建模后做计算流体力学模拟，比较鼻中隔成形与保鼻背鼻整形的气流：除 1 例外，术后鼻阻力均下降，变化方向随上外侧软骨在内鼻阀顶端的朝向而不同。
-- 点评: 创新点：保鼻背对通气的影响，此前只有小样本量表和鼻阻力计、结论互相打架；这篇首次在真实解剖标本上用流体力学算出阻力变化。意义：不必预设保鼻背会堵，但差异取决于上外侧软骨朝向。
-- English: Computational fluid dynamics was run on cone-beam CT models of four fresh human anatomic specimens before and after septoplasty and dorsal preservation rhinoplasty. Nasal resistance decreased in every specimen but one, and the direction of change tracked the orientation of the upper lateral cartilage at the apical internal nasal valve. Earlier evidence on preservation and airflow came from small rhinomanometry and questionnaire samples that disagreed; this is the first CFD quantification in real anatomic specimens. It argues against assuming preservation stiffens the airway, but four specimens establish direction, not a magnitude to quote in consent.
-- Permalink: https://wangmd-cn.com/#2026-11-20-pmid-42806791
-
-### Deep Plane Facelifts: A Systematic Review and Meta-Analysis of Outcomes
-- 期刊: Aesthetic Plastic Surgery
-- 第一作者: Koroma P
-- 单位: Department of Otolaryngology, Mid Yorkshire Teaching Hospital Trust, Aberford Road, Wakefield, WF1 4DG, United Kingdom. paulkoroma@doctors.org.uk
-- PMID: 42576065 | DOI: 10.1007/s00266-026-06138-x
-- 事实: 45 项研究、10,784 例深层平面拉皮的系统综述与 meta 分析：总体并发症 6.6%，无永久性面神经损伤，暂时性面神经损伤 1.2%、血肿 1.8%、血清肿 1.7%、感染 0.8%、增生性瘢痕 2.8%、皮肤坏死 0.1%。
-- 点评: 创新点：把“深层平面容易伤面神经”这个流传几十年的顾虑，用一万例合并率压到零例永久损伤。意义：面诊不必再拿神经风险劝人改做 SMAS，该谈的是血肿 1.8%、瘢痕 2.8%；外观更优仍是主观评价。
-- English: A PRISMA systematic review and meta-analysis pooled 45 studies and 10,784 deep plane facelifts: overall complications were 6.6%, with no permanent facial nerve injury and temporary nerve injury at 1.2%. Haematoma occurred in 1.8%, seroma 1.7%, infection 0.8%, hypertrophic scarring 2.8% and skin necrosis 0.1%. It retires the decades-old fear that deep plane dissection costs facial nerve function, with zero permanent injuries across more than ten thousand cases. Consent can shift to haematoma 1.8% and scarring 2.8%; the claimed aesthetic superiority over SMAS remains a subjective judgement.
-- Permalink: https://wangmd-cn.com/#2026-11-20-pmid-42576065

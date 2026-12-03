@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03T07:34:52+08:00",
-  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
-  "window": "2026-11-26..12-03；七科检索：鼻整形 4 条（11-26 软骨移植系统综述、11-27 AI 面部不对称、11-30 虚拟手术规划，均已在 12-01/12-02 评点）、亚洲人隆鼻 0 条、拉皮 3 条（取 1）、隆胸 2 条（均为乳房再造，超口径不取）、PRP 2 条（足底筋膜炎、跟腱修复，超口径不取）、颅骨修复 3 条（12-02 已出颅骨修复，当日仅个案与已评 5 例）、小阴唇整形 0 条。7 日内鼻整形无新增，补收 09-24 东亚鼻翼弓 198 例、09-18 汉族 137 例两篇未评点旧稿。第 3 条轮换：12-02 颅骨修复 → 按序小阴唇（0）→ 拉皮，取深镇静 120 例对全麻 147 例。",
-  "items": [
-    {
-      "id": "2026-12-03-pmid-42781764",
-      "pmid": "42781764",
-      "doi": "10.1093/asj/sjag212",
-      "journal": "Aesthetic Surgery Journal",
-      "title": "Elastic Double Arch Model-Guided Alar Cartilage Reinforcement With Ligamentous Reconstruction in East Asian Rhinoplasty: A Multicenter Prospective Observational Study",
-      "tags": [
-        "鼻整形",
-        "亚洲人隆鼻",
-        "鼻翼弓",
-        "鼻尖活动度",
-        "肋软骨"
-      ],
-      "fact_zh": "多中心前瞻 213 例东亚人鼻整形，失访 15 例，分析 198 例（初诊 72、修复 126）。用薄皮质肋软骨加强鼻翼弓、重建鼻尖韧带。36 个月初诊外观评分 5.02→8.40，FACE-Q 42.5→84.2。",
-      "take_zh": "创新点：把「弹性双弓」做成可复现的术式，薄肋软骨撑鼻翼弓、韧带重建保活动度。意义：东亚人鼻尖常被做得又高又硬，这 198 例外观与功能都改善，修复组活动度还能恢复；但无对照组，36 个月数据只覆盖部分病例。",
-      "scene_zh": "患者问做完鼻子会不会硬得不能动，我说这套做法用薄肋软骨撑住鼻翼、再把韧带接回去，鼻尖还能跟着表情动，不是一块死板。",
-      "fact_en": "This multicenter prospective observational study enrolled 213 consecutive East Asian patients undergoing primary or revision rhinoplasty with thin cortical costal cartilage grafts for alar arch reinforcement and nasal tip ligamentous reconstruction. 15 were lost to follow-up, leaving 198 patients (72 primary, 126 revision). Among patients with 36-month data, the visual analogue scale (VAS) cosmetic score improved from 5.02 to 8.40 and the FACE-Q Rhinoplasty Module from 42.5 to 84.2 in primary cases, with similar gains in revision cases; tip mobility was preserved or restored and complications were uncommon.",
-      "take_en": "The novelty is turning an elastic double-arch concept into a reproducible technique: thin costal cartilage supports the alar arch while ligament reconstruction keeps the tip mobile. In 198 East Asian patients, both appearance and function improved, and revision cases regained meaningful tip mobility. Without a control group and with 36-month data available only for part of the cohort, this remains promising but not definitive evidence.",
-      "first_author": "Hu Y",
-      "first_affil": "Department of Plastic Surgery, Third Xiangya Hospital, Central South University, Changsha, Hunan, China"
-    },
-    {
-      "id": "2026-12-03-pmid-42760356",
-      "pmid": "42760356",
-      "doi": "10.1007/s00266-026-06264-6",
-      "journal": "Aesthetic Plastic Surgery",
-      "title": "A Hybrid Auricular Cartilage-ePTFE Technique for Limited Nasal Lengthening and Augmentation in Selected Primary Han Chinese Rhinoplasty",
-      "tags": [
-        "鼻整形",
-        "亚洲人隆鼻",
-        "膨体",
-        "耳软骨",
-        "鼻背抬高"
-      ],
-      "fact_zh": "单中心回顾 137 例汉族女性初次隆鼻，随访 24–60 个月（平均 36.2）。鼻背用 I 形膨体聚四氟乙烯（ePTFE）假体，耳软骨支撑鼻尖并遮挡假体远端；鼻长 43.0→45.0 mm，鼻尖突度 19.0→23.0 mm。",
-      "take_zh": "创新点：耳软骨垫在 ePTFE 远端，给假体加一层软组织挡板，降低鼻尖显形与穿出风险。意义：轻度短鼻、基础不差的人可免取肋软骨，少一个供区；但单中心回顾、证据等级 IV，偏斜 3 例、感染 3 例，长期并发症仍需更久随访。",
-      "scene_zh": "患者怕膨体穿出来，我说鼻尖那一段用耳软骨垫在假体前面挡着，三年随访没见到穿出，但感染和偏斜的风险还是有，得定期回来复查。",
-      "fact_en": "This single-center retrospective case series included 137 female Han Chinese patients with mildly short or near-normal noses who underwent primary rhinoplasty between December 2016 and July 2022, with follow-up of 24 to 60 months (mean 36.2). All received a custom-carved I-shaped expanded polytetrafluoroethylene (ePTFE) implant for dorsal augmentation and limited lengthening plus unilateral auricular cartilage for tip support and distal implant coverage. Mean nasal length increased from 43.0 to 45.0 mm and tip projection from 19.0 to 23.0 mm; implant deviation required revision in 3 patients (2.2%), infection occurred in 3 (2.2% combined early and late), and no extrusion was observed.",
-      "take_en": "The novelty is using auricular cartilage as a soft-tissue shield at the distal end of an ePTFE dorsal implant, aiming to reduce tip show and extrusion risk. It offers selected patients with mild shortening a way to avoid costal cartilage harvest and its donor-site cost. As a single-center retrospective series (level IV evidence) with 3 deviations and 3 infections, it cannot settle long-term implant safety.",
-      "first_author": "Liu C",
-      "first_affil": "Department of Plastic Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China"
-    },
-    {
-      "id": "2026-12-03-pmid-43120172",
-      "pmid": "43120172",
-      "doi": "10.1007/s00266-026-06304-1",
-      "journal": "Aesthetic Plastic Surgery",
-      "title": "Deep Sedation Versus General Anesthesia in Extended Deep-Plane Rhytidectomy: Reconsidering the Role of General Anesthesia",
-      "tags": [
-        "面部提升",
-        "拉皮",
-        "深镇静",
-        "麻醉",
-        "队列研究"
-      ],
-      "fact_zh": "单中心前瞻 120 例深镇静加局麻做扩大深层平面面颈提升，对照 147 例全麻。术中稳定、无改插管；术后 2 小时格拉斯哥昏迷评分（GCS）镇静组全 15 分、全麻组 14.2，恢复质量量表（QoR-15）124.2 对 94.6。",
-      "take_zh": "创新点：单中心前瞻 120 例显示，深镇静用于扩大深层平面拉皮，术中条件与全麻相当，术后两小时认知恢复更快、恢复质量更高。意义：合适的人可免全麻插管，早醒、恶心呕吐少；但对照是回顾性的，气道风险和病例选择仍是门槛，不能照搬到所有人。",
-      "scene_zh": "患者问拉皮能不能不插管，我说可以选深镇静加局麻，醒得快、当天没那么难受，但要看脖子和气道条件，不是人人都合适。",
-      "fact_en": "In a single-center prospective observational cohort, 120 consecutive patients underwent primary extended deep-plane cervicofacial rhytidectomy under deep sedation with local anesthesia and were compared with 147 retrospective controls operated under general anesthesia. Intraoperative hemodynamics and respiration remained stable with no conversion to intubation. At 2 hours, all sedated patients had a Glasgow Coma Scale (GCS) score of 15 versus a mean of 14.2 in the general anesthesia group, and Quality of Recovery-15 (QoR-15) scores were 124.2 versus 94.6 (p<0.05); early complications were 1.9% and comparable.",
-      "take_en": "The novelty is showing that deep sedation can hold stable intraoperative conditions during extended deep-plane lifting, with faster cognitive recovery and better early recovery quality than general anesthesia. For appropriately selected patients it may avoid intubation and the slower recovery of a general anesthetic. The retrospective control group and the airway demands of this dissection mean the findings do not transfer to every patient.",
-      "first_author": "Pascali M",
-      "first_affil": "Plastic Surgery Academy, Rome, Italy"
-    }
-  ]
+ "date": "2026-12-04",
+ "updated": "2026-12-04T07:33:13+08:00",
+ "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+ "window": "2026-11-27..12-04；七科检索：鼻整形 6 条（2 条 11-30 已评，2 条为会议摘要与评论无摘要，1 条护理质性研究，取 12-02 鼻背保留 134 例）、亚洲人隆鼻 0 条（顺 7 日窗放宽到 06-01 起回溯，取 07-02 北京 48 例未评点旧稿）、拉皮 3 条（12-03 已出深镇静，隔日不连；minilift 范围综述留待下期，1 条无摘要）、隆胸 1 条（乳房再造，超口径不取）、PRP 6 条（骨科、运动医学为主，无整形皮肤毛发创面相关，不取）、颅骨修复 4 条（取日本 116 家 SSI 全国调查）、小阴唇整形 0 条。第 3 条轮换：12-03 拉皮 → 按序隆胸（0）→ PRP（0）→ 颅骨修复。",
+ "items": [
+  {
+   "id": "2026-12-04-pmid-43127083",
+   "pmid": "43127083",
+   "doi": "10.1007/s00266-026-06431-9",
+   "journal": "Aesthetic Plastic Surgery",
+   "title": "Foundation versus Surface Bony Techniques in Hybrid Dorsal Preservation Rhinoplasty: A Propensity Score-matched Cohort Study",
+   "tags": [
+    "鼻整形",
+    "鼻背保留",
+    "截骨",
+    "患者报告结局",
+    "等效性检验"
+   ],
+   "fact_zh": "倾向评分匹配 134 例（每组 67 例），2020–2025 年混合式鼻背保留鼻整形；基底法打压截骨对表面法鼻背美学线截骨。术前及术后 3、6 个月填面部外观与生活质量量表（FACE-Q）等七项患者报告结局，做等效性检验。",
+   "take_zh": "创新点：两种截骨放进同一术式做等效性比较，七项量表全落在预设等效界内。意义：选哪一种是解剖条件和习惯问题，不必指望患者在感受上分出高下；但只有 6 个月、单中心回顾，长期鼻背回弹没数据。",
+   "scene_zh": "患者问鼻背截骨用哪种做法好，我说两种做下来满意度差不多，我按你鼻骨厚薄和驼峰位置挑，不是越新越好。",
+   "fact_en": "In a retrospective propensity score-matched cohort, 134 patients (67 per group) underwent hybrid septal-T dorsal preservation rhinoplasty between 2020 and 2025, with dorsal contouring by foundation (impaction) osteotomies or surface (dorsal aesthetic line) osteotomies. Seven validated patient-reported outcome measures, including FACE-Q Nose and Nostrils, NOSE, SCHNOS and the Utrecht Questionnaire, were recorded preoperatively and at 3 and 6 months and analysed with linear mixed-effects models. Aesthetic, functional and psychosocial scores all improved (p<0.001), and two one-sided tests placed the 90% confidence intervals of the between-technique difference inside the predefined equivalence margins.",
+   "take_en": "The novelty is testing the two bony manoeuvres for formal equivalence rather than superiority, using validated patient-reported outcomes and prespecified margins. At 6 months the gains were comparable, so technique choice can follow anatomy and surgeon preference rather than an expectation of better patient experience. A single-centre retrospective design and a 6-month horizon leave long-term dorsal recurrence unanswered.",
+   "first_author": "Declau F",
+   "first_affil": "Department of Otorhinolaryngology, ZAS Hospitals, Campus Sint-Vincentius, Antwerp, Belgium"
+  },
+  {
+   "id": "2026-12-04-pmid-42386204",
+   "pmid": "42386204",
+   "doi": "10.1097/scs.0000000000012620",
+   "journal": "The Journal of Craniofacial Surgery",
+   "title": "A Comparative Study Between the Modified Septal Extension Graft Based on the L-Strut Septum and the Costal Cartilage Graft Based on an Intact Native Septum in Nasal Plasty",
+   "tags": [
+    "鼻整形",
+    "亚洲人隆鼻",
+    "短鼻",
+    "鼻尖支撑",
+    "肋软骨"
+   ],
+   "fact_zh": "单中心回顾 48 例女性初次短鼻鼻整形，26 例用改良 L 形支撑的鼻中隔延伸移植物（SEG），22 例用完整鼻中隔上的肋软骨；三维摄影加数字测力计测鼻尖硬度，随访 12.6 个月。鼻长各增 4.22 与 4.42 mm。",
+   "take_zh": "创新点：用测力计把鼻尖「多硬」量成牛顿，两种支撑都能加长鼻子，肋软骨明显更硬。意义：要挺拔不怕硬就取肋软骨，想留鼻尖弹性用改良 L 形支撑；但只有 48 例、单中心，选哪种还得看鼻中隔存量。",
+   "scene_zh": "患者问取肋软骨是不是更挺，我说是更硬，按下去要多一倍劲；不想鼻子摸着像块石头，可以走鼻中隔这条路，长度差不多，手感软一点。",
+   "fact_en": "In a single-centre retrospective cohort of 48 women having primary short-nose rhinoplasty through an open approach, 26 received a modified L-strut septal extension graft and 22 a costal cartilage graft on an intact native septum. Three-dimensional photogrammetry measured nasal length and tip projection at baseline and at a mean 12.6 months, and a digital force gauge recorded the force needed to depress the tip by 1 to 5 mm. Nasal length increased by 4.22 versus 4.42 mm and tip projection by 3.43 versus 3.29 mm, while the force for 1 mm of deflection rose from 0.15 to 0.40 N with the L-strut construct and from 0.19 to 0.74 N with costal cartilage.",
+   "take_en": "The novelty is measuring tip stiffness in newtons instead of calling a result firm or natural. Both constructs lengthened the nose and projected the tip similarly, but costal cartilage gave a distinctly stiffer tip while the modified L-strut preserved more compliance, and no major complications occurred. With 48 patients in one centre, the choice should still follow how much septal cartilage is available and how stiff the patient wants the tip.",
+   "first_author": "Wang J",
+   "first_affil": "Department of Plastic and Aesthetic Surgery, Beijing Haidian Maternal and Child Health Hospital, Beijing, China"
+  },
+  {
+   "id": "2026-12-04-pmid-43126319",
+   "pmid": "43126319",
+   "doi": "10.1016/j.wneu.2026.125560",
+   "journal": "World Neurosurgery",
+   "title": "Institutional factors associated with reported surgical site infection occurrence after cranioplasty following decompressive craniectomy: a nationwide cross-sectional survey in Japan",
+   "tags": [
+    "颅骨修复",
+    "颅骨修补",
+    "手术部位感染",
+    "并发症",
+    "全国调查"
+   ],
+   "fact_zh": "日本全国横断面调查 116 家做去骨瓣减压后颅骨修补的机构。42 家（36%）一年内报告至少 1 例手术部位感染（SSI）；年手术量 1–5、6–10、≥11 例者报告率 22%、48%、73%，医师 ≥11 人的机构校正比值比 4.56。",
+   "take_zh": "创新点：把 SSI 报告率与机构规模、年手术量在全国范围一起比，不只盯单中心。意义：量大的中心报得多，但这是机构层面横断面调查，SSI 定义与随访都没统一，不等于风险更高、不能外推；也没有围手术期做法相关。",
+   "scene_zh": "家属问颅骨修补后会不会感染，我说大中心报得多是因为做得多、查得细，不是手艺差；真正管用的是皮瓣血运和切口，没有哪一步能单独保平安。",
+   "fact_en": "A nationwide Japanese cross-sectional survey collected 2023 responses from 116 institutions performing cranioplasty after decompressive craniectomy. 42 institutions (36%) reported at least one surgical site infection (SSI) during the year, and the proportion rose with annual volume: 22%, 48% and 73% for 1–5, 6–10 and at least 11 cases. In the AIC-selected logistic model, institutions with 11 or more neurosurgeons had an adjusted odds ratio of 4.56 (95% CI 1.86–11.20) and a volume of at least 11 cases gave 8.75 (2.28–33.57); no perioperative practice was associated with reported SSI.",
+   "take_en": "The novelty is comparing reported SSI occurrence against institutional size and case volume across a whole country instead of within one centre. Higher-volume institutions reported more infections, but the authors state this reflects case numbers and surveillance intensity rather than proven higher risk, and the volume gradient was compatible with equal per-case risk. Because no perioperative practice was associated, the data give no support for relying on a single manoeuvre to prevent infection.",
+   "first_author": "Nakayama H",
+   "first_affil": "Department of Neurosurgery, Toho University Ohashi Medical Center, Tokyo, Japan"
+  }
+ ]
 }
