@@ -1,5 +1,119 @@
-User-agent: *
+# robots.txt — wangmd-cn.com
+# 2026-12-02 起草。发布权在小蓝，过闸门后部署。
+# 原则：搜索与答案引擎全放行；纯训练语料抓取不放。
+# 机器可读入口：https://wangmd-cn.com/llms.txt
+#
+# 变更说明（相对旧版，旧版仅 81 字节）：
+#   1) 保留原有 /v/ 禁止，未改动
+#   2) 新增 AI 检索类爬虫逐个点名放行
+#   3) 新增国内搜索引擎逐个点名
+#   4) 新增 CCBot 禁止（可选，见文件末尾说明）
+
+User-Agent: *
+Allow: /
+Disallow: /v/
+Disallow: /api/
+
+Sitemap: https://wangmd-cn.com/sitemap.xml
+
+# ── 国内搜索引擎 ──
+User-Agent: Baiduspider
 Allow: /
 Disallow: /v/
 
-Sitemap: https://wangmd-cn.com/sitemap.xml
+User-Agent: Sogou web spider
+Allow: /
+Disallow: /v/
+
+User-Agent: 360Spider
+Allow: /
+Disallow: /v/
+
+User-Agent: YisouSpider
+Allow: /
+Disallow: /v/
+
+User-Agent: Bytespider
+Allow: /
+Disallow: /v/
+
+# ── 国际搜索引擎 ──
+User-Agent: Googlebot
+Allow: /
+Disallow: /v/
+
+User-Agent: Bingbot
+Allow: /
+Disallow: /v/
+
+User-Agent: DuckDuckBot
+Allow: /
+Disallow: /v/
+
+# ── AI 检索与答案引擎 ──
+# 放行理由：这些爬虫决定 ChatGPT / Claude / Perplexity / Gemini 等
+# 在回答「大连 鼻修复 医生」这类问题时能不能读到本站。
+User-Agent: GPTBot
+Allow: /
+Disallow: /v/
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /v/
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /v/
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /v/
+
+User-Agent: Claude-Web
+Allow: /
+Disallow: /v/
+
+User-Agent: anthropic-ai
+Allow: /
+Disallow: /v/
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /v/
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /v/
+
+User-Agent: Applebot
+Allow: /
+Disallow: /v/
+
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /v/
+
+User-Agent: Amazonbot
+Allow: /
+Disallow: /v/
+
+User-Agent: meta-externalagent
+Allow: /
+Disallow: /v/
+
+User-Agent: cohere-ai
+Allow: /
+Disallow: /v/
+
+User-Agent: Diffbot
+Allow: /
+Disallow: /v/
+
+# ── 纯训练语料，不放 ──
+# CCBot 是 Common Crawl，主要被拿去训练模型，不带来访问也不带来引用。
+# 这一条是选择题：想被公开数据集收录就整段删掉；不想白送语料就留着。
+User-Agent: CCBot
+Disallow: /
+
+# 说明：llms.txt 目前没有 robots 标准指令，靠文件本身在站点根目录被主动发现。
+# 若要主动声明，可在 HTTP 响应头加：Link: </llms.txt>; rel="alternate"; type="text/plain"
