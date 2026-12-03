@@ -37,7 +37,7 @@ English：
 - [Contracture Nose Revision](https://wangmd-cn.com/brand/en/contracture-nose-revision.html)
 - [Revision Rhinoplasty](https://wangmd-cn.com/brand/en/revision-rhinoplasty.html)
 - [Rib Cartilage Revision Rhinoplasty](https://wangmd-cn.com/brand/en/rib-cartilage-nose-revision.html)
-- [English Q&A index](https://wangmd-cn.com/brand/en/qa/index.html)
+- [English Q&A index（34 问，逐条列在英文首页上；`/brand/en/qa/index.html` 不存在）](https://wangmd-cn.com/brand/en/)
 
 其他语种各三页（同一批术式）：`/brand/ja/`、`/brand/ko/`、`/brand/ru/`、`/brand/th/`
 
@@ -60,7 +60,7 @@ https://wangmd-cn.com/disclaimer.html
 - JSON Feed: https://wangmd-cn.com/feed.json
 - RSS: https://wangmd-cn.com/rss.xml
 - Sitemap: https://wangmd-cn.com/sitemap.xml
-- 完整归档: https://wangmd-cn.com/archive/
+- 文献归档: 每日一页 https://wangmd-cn.com/archive/YYYY-MM-DD.html（无目录索引页，全部日期见 sitemap）
 - 医生实体入口: https://wangmd-cn.com/brand/llms.txt
 
 本节仅列最近 14 期文献评点（2026-12-03 至 2026-11-20）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。

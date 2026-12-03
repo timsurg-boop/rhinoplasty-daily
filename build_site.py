@@ -399,7 +399,7 @@ English：
 - [Contracture Nose Revision](https://wangmd-cn.com/brand/en/contracture-nose-revision.html)
 - [Revision Rhinoplasty](https://wangmd-cn.com/brand/en/revision-rhinoplasty.html)
 - [Rib Cartilage Revision Rhinoplasty](https://wangmd-cn.com/brand/en/rib-cartilage-nose-revision.html)
-- [English Q&A index](https://wangmd-cn.com/brand/en/qa/index.html)
+- [English Q&A index（34 问，逐条列在英文首页上；`/brand/en/qa/index.html` 不存在）](https://wangmd-cn.com/brand/en/)
 
 其他语种各三页（同一批术式）：`/brand/ja/`、`/brand/ko/`、`/brand/ru/`、`/brand/th/`
 
@@ -431,7 +431,7 @@ def render_llms(days):
         f"- JSON Feed: {BASE_URL}/feed.json",
         f"- RSS: {BASE_URL}/rss.xml",
         f"- Sitemap: {BASE_URL}/sitemap.xml",
-        f"- 完整归档: {BASE_URL}/archive/",
+        f"- 文献归档: 每日一页 {BASE_URL}/archive/YYYY-MM-DD.html（无目录索引页，全部日期见 sitemap）",
         f"- 医生实体入口: {BASE_URL}/brand/llms.txt",
         "",
     ]
