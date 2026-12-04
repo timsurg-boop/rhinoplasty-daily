@@ -25,7 +25,21 @@
         "这两条正好是「自由基对」磁感受的招牌特征：光把一个分子里的电子对拆成两个自由基，它们的自旋受地磁影响，等于在化学层面给了一个方向信号。光是这个过程的开关，射频能把开关搅乱。",
         "也就是说，这只蛾子的导航仪不是一块磁铁，是一杯见光才起反应的化学汤。"
       ],
-      "take": "导航研究做了几十年，这次的新意在于把「光」从背景条件变成了实验变量：同一只蛾子，换个光谱就找不到北。要证明一种感觉靠什么，最硬的办法就是把它依赖的那一样单独拿走。"
+      "take": "导航研究做了几十年，这次的新意在于把「光」从背景条件变成了实验变量：同一只蛾子，换个光谱就找不到北。要证明一种感觉靠什么，最硬的办法就是把它依赖的那一样单独拿走。",
+      "title_en": "Moths cross a thousand kilometres by magnetism, but they need a little blue light",
+      "lead_en": "Every year the Australian bogong moth makes a 1,000 km round trip twice. On cloudy nights, with the stars hidden, it still heads the right way: by magnetism. A new study in Nature takes the compass apart. It reads the field's inclination, not its poles, and it needs a little blue light to switch on.",
+      "body_en": [
+        "The bogong moth (Agrotis infusa) is a night-flying moth of Australia. Twice a year it travels between its breeding grounds and its aestivation sites in the mountains, up to 1,000 km.",
+        "It steers by the stars. But when cloud covers the stars it still flies the right way, which suggested it has a second, magnetic compass. What that compass is and how it works had never been shown.",
+        "The method was blunt. Moths were tethered and flew in place in a flight arena. A random starfield was projected overhead, and stars and magnetic field could be controlled separately.",
+        "With the starfield scrambled and only the magnetic field left, the moths still flew in their innate direction. Magnetism on its own was enough.",
+        "Turn the whole field by 180 degrees, or invert its inclination, and the moths turn around at once.",
+        "Reversing only the polarity, north against south, does not turn them. They read the angle between the field lines and the ground, not which end is north. That is an inclination compass.",
+        "Then the most interesting step. Filter the violet-blue light (380 to 500 nm) out of the illumination and the moths lose their way. Add a weak broadband radiofrequency field (150 kHz to 60 MHz) instead, and they also lose their way.",
+        "Both are signatures of radical-pair magnetoreception: light splits an electron pair in a molecule into two radicals, their spins are swayed by the geomagnetic field, and that gives a directional signal at the chemical level. Light is the switch, and radio waves can jam it.",
+        "In other words, this moth's navigation instrument is not a magnet. It is a chemical soup that only reacts in light."
+      ],
+      "take_en": "Navigation research has run for decades. What is new here is that light stopped being background and became an experimental variable: change the spectrum and the same moth can no longer find its way. To show what a sense rests on, the hardest test is to take that one thing away on its own."
     },
     {
       "no": 2,
@@ -49,7 +63,19 @@
         "其中一部分还能区分不同的脸部花纹，这大概就是它们认个体的基础。",
         "这是第一次在无脊椎动物身上看到这么高层次的特征选择性：不是辨明暗、辨边缘，而是直接认「一张脸」。"
       ],
-      "take": "结论不是「胡蜂像人」，而是：要在一堆长得很像的脸里认人，最省事的办法就是长一群专门认脸的细胞。同一套工程方案，在两套完全不同的脑子上各演化了一次。"
+      "take": "结论不是「胡蜂像人」，而是：要在一堆长得很像的脸里认人，最省事的办法就是长一群专门认脸的细胞。同一套工程方案，在两套完全不同的脑子上各演化了一次。",
+      "title_en": "Wasps carry a small group of face cells too",
+      "lead_en": "Faces are encoded by a dedicated set of neurons, which primates have long been known to have. A new paper in Cell finds a similar small group of cells in the brain of a wasp that recognises its nestmates: they fire only to a face, seen head-on.",
+      "body_en": [
+        "People and monkeys see faces with a set of face cells: they respond to faces and ignore other objects. That finding is decades old.",
+        "But there was an argument. Is it because faces matter so much, or because primate brains are so big? To tell the two apart you want a species with no relation to primates at all.",
+        "Polistes fuscatus is a social wasp. Each wasp's face carries a different pattern, and they can tell individual nestmates apart. The ability evolved in insects independently.",
+        "The researchers showed the wasps all kinds of images while recording neuronal responses, scanning the whole brain.",
+        "They found a small cluster of neurons that fired strongly only to wasp images facing the viewer head-on. The authors call them wasp cells.",
+        "Some of them also told different face patterns apart, which is probably the basis for recognising individuals.",
+        "It is the first time such high-level feature selectivity has been seen in an invertebrate: not light against dark, not edges, but a face as such."
+      ],
+      "take_en": "The conclusion is not that wasps are like us. It is that to pick one individual out of a crowd of similar faces, the cheapest solution is a dedicated group of face cells. The same engineering answer evolved twice, in two completely different brains."
     },
     {
       "no": 3,
@@ -74,7 +100,20 @@
         "它的活动跟旁边负责听觉反馈的区域明显不同，两者可以分开。",
         "在瘫痪病人身上，从这块区域能解码出想说的话。"
       ],
-      "take": "一百年的教科书分工会被改写：不是「理解区加运动区」，而是听觉皮层里挖出了一块专门生成语言的子区域。这也解释了为什么那里的损伤会同时毁掉听懂和说出。"
+      "take": "一百年的教科书分工会被改写：不是「理解区加运动区」，而是听觉皮层里挖出了一块专门生成语言的子区域。这也解释了为什么那里的损伤会同时毁掉听懂和说出。",
+      "title_en": "Wernicke's area does not only understand speech, it also produces it",
+      "lead_en": "Textbooks put language comprehension in Wernicke's area. A new study in Science finds a small patch inside it dedicated to the next word to be spoken, and it becomes active before the mouth opens.",
+      "body_en": [
+        "Wernicke's area sits in the posterior temporal lobe and has been defined for over a century as the centre for language comprehension.",
+        "There is an old contradiction here. Patients with damage in this area do not only fail to understand, their speech breaks down as well. Why would a place for understanding stop you from speaking?",
+        "The researchers recorded directly from the brains of patients undergoing epilepsy surgery, combining electrical stimulation with lesion analysis.",
+        "They found a small region, the posterior part of the left superior temporal gyrus. It is active before speech begins, earlier than voicing.",
+        "Stimulating it interrupts speech, so it is necessary, not a lamp that lights up alongside talking.",
+        "It encodes the whole word about to be said, not low-level sound features and not the movements of lips and tongue.",
+        "Its activity is clearly different from the neighbouring area that handles auditory feedback, and the two can be separated.",
+        "In paralysed patients, the intended speech could be decoded from this region."
+      ],
+      "take_en": "A century-old textbook division of labour gets rewritten: not a comprehension area plus a motor area, but a subregion carved out of auditory cortex that generates language. It also explains why damage there wrecks understanding and speaking at the same time."
     },
     {
       "no": 4,
@@ -97,7 +136,18 @@
         "持续激活这条通路，出现机械性痛觉过敏；一阵一阵地激活，出现回避行为。两种表现可以分开。",
         "这说明早期压力本身不是损伤，而是留下一个潜伏的增益状态。后面再来一次损伤，它才被揭开。"
       ],
-      "take": "同一个伤，有人痛几个月，有人不痛。差别可能不在伤，而在之前那条被调到高位的通路。这也给了一个具体的干预靶点：不是止痛，而是把增益调回去。"
+      "take": "同一个伤，有人痛几个月，有人不痛。差别可能不在伤，而在之前那条被调到高位的通路。这也给了一个具体的干预靶点：不是止痛，而是把增益调回去。",
+      "title_en": "Why childhood stress makes chronic pain more common in women",
+      "lead_en": "People who went through adversity as children have more chronic pain and anxiety as adults, and more clearly so if they are women. A study in mice in Science traces the line: a pathway from thalamus to amygdala that is switched on only in females.",
+      "body_en": [
+        "The clinical link is solid: after childhood adversity the risk of chronic pain and anxiety in adulthood is higher, and more clearly so in women than in men. The neural mechanism in between had stayed unclear.",
+        "The design stacked two factors: social isolation in infancy, then a nerve injury in adulthood.",
+        "The change appeared only in female mice: synaptic gain strengthened along the pathway from the paraventricular nucleus of the thalamus to the central amygdala, and it came on before the pain itself appeared. Males showed no such change.",
+        "Silencing the pathway with chemogenetics reversed the abnormal behaviour, but with a condition: it worked only when stress and injury were both present.",
+        "Sustained activation produced mechanical hyperalgesia; intermittent activation produced avoidance behaviour. The two readouts can be separated.",
+        "So early stress is not the injury itself. It leaves a latent state of raised gain, and a later injury is what uncovers it."
+      ],
+      "take_en": "The same injury leaves one person in pain for months and another in none. The difference may not be in the injury but in a pathway that was already tuned high. That also gives a concrete target: not dulling pain, but turning the gain back down."
     },
     {
       "no": 5,
@@ -120,7 +170,18 @@
         "这一点在临床上对得上：他们的轻度认知损害更少，海马萎缩也更慢。",
         "研究者还排除了「某一年所有人都受影响」的日历时间因素，也就是说，不是某次筛查或诊断标准变化造成的假象。"
       ],
-      "take": "记忆的「起点」主要在童年和青少年期建成，「下降速度」由成年期的生活条件决定。所以防痴呆不是六十岁才开始的事，是从小到老一路护着。"
+      "take": "记忆的「起点」主要在童年和青少年期建成，「下降速度」由成年期的生活条件决定。所以防痴呆不是六十岁才开始的事，是从小到老一路护着。",
+      "title_en": "Later-born generations keep sharper minds in old age",
+      "lead_en": "Dementia incidence in Europe and the US falls by 13% every decade, and the reason has been unclear. A memory study of 219,000 people gives the answer: later cohorts got both ends of the deal, a higher starting point in old age and a slower decline after it.",
+      "body_en": [
+        "The data are 783,000 episodic memory assessments from 219,000 people, five longitudinal cohorts, with follow-up up to 30 years.",
+        "Two effects show up at once: later-born cohorts enter old age with higher memory scores, and they decline more slowly each year after that.",
+        "Together the two are large enough to explain the 13% per-decade fall in dementia incidence reported in the literature.",
+        "The improvement is largest in the people who used to decline fastest: later cohorts get a longer plateau.",
+        "That lines up with the clinic: they have less mild cognitive impairment, and their hippocampi shrink more slowly.",
+        "The researchers also ruled out calendar-time effects that hit everyone in a given year, so this is not an artefact of some change in screening or diagnostic criteria."
+      ],
+      "take_en": "The starting point of memory is largely built in childhood and adolescence; the speed of decline is set by living conditions in adulthood. Preventing dementia is therefore not something that starts at sixty. It runs from childhood to old age."
     },
     {
       "no": 6,
@@ -144,7 +205,19 @@
         "还有一条：小胶质细胞吞噬髓鞘和吞噬突触是两件独立的事，不是一次清扫全带走。",
         "作者提出，其他需要髓鞘的记忆类型可能也走这条路，这一点原文只是推测，还没有直接证据。"
       ],
-      "take": "遗忘不是「没存住」，而是主动拆除。这个视角一换，问题就从「怎么记住」变成「怎么让拆得慢一点」——那是下一步的事，现在还没有能用的办法。"
+      "take": "遗忘不是「没存住」，而是主动拆除。这个视角一换，问题就从「怎么记住」变成「怎么让拆得慢一点」——那是下一步的事，现在还没有能用的办法。",
+      "title_en": "Motor memories fade because microglia eat the myelin",
+      "lead_en": "Learning a movement adds myelin to the relevant circuit. Nature Neuroscience finds that forgetting runs the other way: microglia eat the myelin that is no longer used.",
+      "body_en": [
+        "Motor learning depends on myelin changing: newly generated oligodendrocytes wrap active circuits in new myelin so signals travel faster.",
+        "But motor memory fades over time, and the mechanism behind that had not been spelled out.",
+        "In mice, after activity in the memory engram cells fell, CD47 expression on the surface of oligodendrocytes fell with it. CD47 is a don't-eat-me signal.",
+        "Once the signal weakens, microglia start engulfing that myelin, the myelin is lost, and the movement is forgotten.",
+        "Knock out CD47 in oligodendrocytes and engulfment rises and forgetting speeds up; overexpress it and forgetting slows down.",
+        "One more point: microglia eating myelin and microglia eating synapses are two separate events, not one sweep that carries everything off.",
+        "The authors suggest that other memory types which depend on myelin may follow the same route. The paper only suggests this; there is no direct evidence yet."
+      ],
+      "take_en": "Forgetting is not a failure to store. It is active demolition. Change the frame and the question shifts from how do we remember to how do we slow the demolition. That is the next problem, and there is no usable answer yet."
     },
     {
       "no": 7,
@@ -168,7 +241,19 @@
         "关键实验是在动作捕捉系统外面做的：飞了 30 秒，避开障碍，最后落在一朵向日葵上。",
         "作者把它定位为给微型飞行机器人打开下一步：机载规划、机载能源。"
       ],
-      "take": "这一步的意义不在飞得多好，而在「出了实验室」。以前昆虫级机器人是演示，现在才开始能当工具用。"
+      "take": "这一步的意义不在飞得多好，而在「出了实验室」。以前昆虫级机器人是演示，现在才开始能当工具用。",
+      "title_en": "A 1.29-gram robot bee flies on its own, with no off-board computer",
+      "lead_en": "Insect-sized flying robots used to need cameras in the room and a computer outside it to stay up. MIT put the sensing and the computing into 1.29 grams; the robot flew for 30 seconds, avoided an obstacle and landed on a sunflower.",
+      "body_en": [
+        "Real insects move through branches and leaves almost without effort. A robot of the same size cannot: it needs a motion-capture system for its position and an off-board computer for control, or it falls.",
+        "That locks them inside the laboratory. Search and rescue and precision agriculture, none of it is within reach.",
+        "The 1.29 grams refers to the whole aircraft, not the payload.",
+        "On board are a set of sensors, a state estimator and a low-level controller, with position accuracy down to the centimetre; it can hover and it can follow a trajectory.",
+        "Control is split in two layers: a person gives high-level commands, such as which way to go; the flapping is handled by the robot itself.",
+        "The key experiment was done outside the motion-capture system: 30 seconds of flight, an obstacle avoided, and a landing on a sunflower.",
+        "The authors frame it as opening the next step for micro flying robots: on-board planning, on-board power."
+      ],
+      "take_en": "What matters here is not how well it flew but that it left the lab. Insect-scale robots used to be demonstrations; only now do they begin to be tools."
     },
     {
       "no": 8,
@@ -192,7 +277,19 @@
         "猪实验：11 分钟穿过塌陷、迂曲的小肠 2 米，向前的推力只有 2.2 到 6.4 牛。",
         "活体猪上做了组织活检、局部液体给药、深部实时成像，肉眼没有看到过度扩张或组织损伤。作者强调这是技术可行性，不是疗效结论。"
       ],
-      "take": "它不是在跟现有内镜比谁更好，而是在开一段以前进不去的解剖区域。真正的新意在「靠锚定往前走」，不是靠硬顶。"
+      "take": "它不是在跟现有内镜比谁更好，而是在开一段以前进不去的解剖区域。真正的新意在「靠锚定往前走」，不是靠硬顶。",
+      "title_en": "A crawling soft tube that went two metres into the small intestine",
+      "lead_en": "The small intestine is the hardest place for an endoscope to reach. MIT's soft robot BIOSENTER crawled 2 metres through pig small intestine in 11 minutes by extending and anchoring, taking biopsies and delivering drug locally on the way.",
+      "body_en": [
+        "The small intestine is long, winding and quick to collapse, so a standard flexible endoscope struggles to reach its middle. Diagnosing and treating bleeding, inflammatory bowel disease and tumours all stall at that point.",
+        "The structure is a hollow cylinder: the body is a soft pneumatic actuator that extends in a straight line; head and tail each carry a soft actuator that bulges radially, wrapped in a kirigami sleeve; a hollow channel runs through the middle for instruments; a control box outside handles navigation.",
+        "Four inflatable chambers are embedded in the body, copying the way a snake moves, for steering and for axial extension.",
+        "The kirigami sleeve generates about 1.5 N of anchoring force on the intestinal mucosa, while needing far less radial expansion than a structure without the sleeve. That is the key to moving forward without over-stretching the gut.",
+        "Speed: about 100 mm per minute outside the body, about 43 mm per minute inside a tissue-lined tube.",
+        "In pigs: 2 metres through a collapsed, tortuous small intestine in 11 minutes, with forward thrust of only 2.2 to 6.4 N.",
+        "In live pigs they took tissue biopsies, delivered liquid drug locally and imaged deep structures in real time, with no over-distension or tissue damage visible to the eye. The authors stress that this is technical feasibility, not an efficacy result."
+      ],
+      "take_en": "It is not competing with existing endoscopes over which is better. It opens up an anatomical region that could not be reached before. The real novelty is moving forward by anchoring, not by pushing hard."
     },
     {
       "no": 9,
@@ -215,7 +312,18 @@
         "能自展开、自折叠、往复摆动。",
         "作者用三个集成关节的装置验证了它作为「单通道控制的多功能驱动单元」可行。"
       ],
-      "take": "亮点不是快，是减零件：把方向选择写进结构本身，控制通道就从两条变一条。仿生在这里学的是蜘蛛腿的关节结构，不是外形。"
+      "take": "亮点不是快，是减零件：把方向选择写进结构本身，控制通道就从两条变一条。仿生在这里学的是蜘蛛腿的关节结构，不是外形。",
+      "title_en": "A soft joint that turns both ways without a second actuator",
+      "lead_en": "A soft joint that turns both ways usually needs two opposing actuators. Chongqing University and Nanyang Technological University let a pair of electrohydraulic actuators produce multiaxial strain, and the joint's own state decides which way it turns.",
+      "body_en": [
+        "Compared with motors and servos, soft actuators suit angular motion in complex environments and in contact with people. But by nature they bend one way only.",
+        "Going both ways means adding an opposing actuator, or a limit module. The structure gets more complex, the two sets push against each other, and control gets harder too.",
+        "Here a pair of synchronously controlled electrohydraulic actuators produces multiaxial strain. Which way it turns is set by the joint's physical state at that moment. No extra parts, and no asynchronous controller needed to coordinate the two sides.",
+        "Performance: 2851 degrees per second forward, 1934 degrees per second in reverse, maximum travel 156.8 degrees, response up to 40 Hz, and it can carry a load.",
+        "It can unfold itself, fold itself and swing back and forth.",
+        "The authors used a device with three integrated joints to show it works as a single-channel, multifunctional drive unit."
+      ],
+      "take_en": "The point is not the speed but the missing parts: the choice of direction is written into the structure itself, and two control channels become one. What is borrowed from biology here is the joint structure of a spider's leg, not its appearance."
     },
     {
       "no": 10,
@@ -241,7 +349,21 @@
         "落到生理层面，光合能力和水分利用效率一起提高，植株衰老也推迟了。",
         "作者的说法是，它在多种作物里把两条本来互相打架的通路拆开了，给了条广谱的路子：水多水少都能用。"
       ],
-      "take": "新意在换了个地方找答案：不从作物自己的抗逆通路里硬调，而是借极端环境微生物的一个转录因子，让抗逆和产量从对立变成同向。可信度来自跨作物、跨环境的重复：五个小麦品种，加上水稻和玉米，温室和多点田间都做了。它仍然是转基因性状，能不能落地还要过审批和公众接受这两关。"
+      "take": "新意在换了个地方找答案：不从作物自己的抗逆通路里硬调，而是借极端环境微生物的一个转录因子，让抗逆和产量从对立变成同向。可信度来自跨作物、跨环境的重复：五个小麦品种，加上水稻和玉米，温室和多点田间都做了。它仍然是转基因性状，能不能落地还要过审批和公众接受这两关。",
+      "title_en": "Borrowing a gene from an extreme environment, wheat yields more in dry fields",
+      "lead_en": "Transfer a stress-tolerance gene from a lichen-associated fungus into wheat, rice and maize, and in dry fields the yield does not fall. It comes out 20% to 40% higher.",
+      "body_en": [
+        "Drought has long limited crop yields. In a moderate drought year yields fall by 30% to 40% on average, and far more in a severe one.",
+        "Breeding keeps running into one contradiction: raise stress tolerance and yield usually falls with it. Tolerance and grain filling draw on the same budget.",
+        "The approach here was to borrow a gene from an extreme environment. The source is a symbiotic fungus living in a lichen; the gene, EpTFIIAγ, encodes a transcription factor induced by osmotic stress.",
+        "Expressed in wheat, rice and maize, it did two things at once: more drought tolerance, and higher yield.",
+        "Five wheat varieties were tested. Under water deficit, plot yields rose 19.4% to 32.8%.",
+        "For rice and maize, counted per plant in the greenhouse and across several field environments, the gain was 19.7% to 42.4%.",
+        "Mechanistically, the foreign protein binds the crop's own transcriptional activators and pushes both programmes upward together: stress response and growth.",
+        "At the physiological level, photosynthetic capacity and water-use efficiency rose together, and senescence was delayed.",
+        "The authors' claim is that in several crops it pulls apart two pathways that normally fight each other, which points to a broad route that works with plenty of water or with little."
+      ],
+      "take_en": "The novelty is where the answer was sought: not by pushing the crop's own stress pathways, but by borrowing a transcription factor from an extremophile microbe, so that tolerance and yield point the same way instead of opposite ways. The confidence comes from repetition across crops and environments: five wheat varieties, plus rice and maize, in the greenhouse and at multiple field sites. It is still a transgenic trait, so approval and public acceptance are still ahead."
     },
     {
       "no": 11,
@@ -266,7 +388,20 @@
         "更麻烦的是后劲。就算不再新开排水，只维持现在已经排干的面积，到 2100 年累计升温也几乎要翻一倍。",
         "所以历史排水的账还没结清。把泥炭地重新泡回水里，不只是保护生态，也是在给气候账止损。"
       ],
-      "take": "方法上的新意是把两百年的排水史和二氧化碳、甲烷两本账放进同一个模型里算总账，还给出了不确定区间。可信度来自三样东西互相印证：全球通量数据、水文模型、历史回推。要注意这是重建估算，不是直接测量，区间并不窄（48 到 99），用的时候要把误差带上。"
+      "take": "方法上的新意是把两百年的排水史和二氧化碳、甲烷两本账放进同一个模型里算总账，还给出了不确定区间。可信度来自三样东西互相印证：全球通量数据、水文模型、历史回推。要注意这是重建估算，不是直接测量，区间并不窄（48 到 99），用的时候要把误差带上。",
+      "title_en": "Draining peatlands cut methane, but the total account is warming",
+      "lead_en": "Over two centuries people drained peatlands to hold methane down. The full account comes out net warming, equal to 2.7% of all warming factors since industrialisation.",
+      "body_en": [
+        "Peatland is wetland that sits in water. Over millennia it has stored atmospheric carbon dioxide in the peat, hundreds of gigatonnes of it, at the price of putting some methane back into the air, for a slow net cooling effect.",
+        "Drainage is a centuries-old practice. Once the water is drawn off, peat meets air and decomposes, releasing carbon dioxide; and because the ground is no longer waterlogged and oxygen-poor, methane emissions fall.",
+        "Methane is a potent greenhouse gas, so suppressing it sounds like a good trade. But whether the extra carbon dioxide and the saved methane add up to cooling or to warming had never been settled at global scale.",
+        "This study reconstructed the radiative forcing of global peatland drainage from 1800 to 2020: new flux data, hydrologically driven carbon dioxide and methane models, and a historical reconstruction of how much land was drained and how hard.",
+        "The result is net warming: 73 milliwatts per square metre extra (range 48 to 99), equal to 2.7% (1.8% to 3.6%) of all radiative forcing since industrialisation. Drained land covers only 0.4% to 0.5% of the global land surface.",
+        "Broken down, carbon dioxide emissions from drainage contribute 83 mW per square metre (52 to 110), and the methane saved offsets only 9 mW (2 to 15). Carbon dioxide clearly wins.",
+        "The tail is worse. Even with no new drainage, holding today's drained area where it is nearly doubles the cumulative warming by 2100.",
+        "So the bill for historical drainage is not settled. Rewetting peatlands is not only about protecting ecosystems; it is stopping the loss on the climate account."
+      ],
+      "take_en": "The methodological novelty is putting two centuries of drainage history and the two accounts, carbon dioxide and methane, into one model and totalling them, with uncertainty ranges given. The confidence comes from three things checking each other: global flux data, hydrological models and the historical reconstruction. Note that this is a reconstruction, not a direct measurement, and the range is not narrow (48 to 99); carry the error when you use it."
     },
     {
       "no": 12,
@@ -291,7 +426,20 @@
         "所以同一套结构，外面来力时干的是「分散、耗能」，里面来力时干的是「集中、松脱」。结实和易碎不是两套设计，是一套结构在两个受力方向上的两种表现。",
         "作者说这个设计能给新材料提供启发，摘要把话说在这里，没有指定具体用途。照这个思路推下去（这里是推测），做抗冲击的东西时不必一味把材料做硬，可以在结构里预埋可控的弱点，再用一层能把力摊开的膜兜住，让它该扛的时候扛、该裂的时候按预定路线裂。"
       ],
-      "take": "方法上的新意是把「材料本身有多强」和「整颗蛋有多强」分开量：先单测钙化层从内、外两个方向的强度，再把形状、膜、界面放回去看整颗蛋。这样才能说清哪一分结实来自材料，哪一分来自结构。要注意摘要只给了结论和方向，没有给具体的力值，要用这些数字得回正文查。"
+      "take": "方法上的新意是把「材料本身有多强」和「整颗蛋有多强」分开量：先单测钙化层从内、外两个方向的强度，再把形状、膜、界面放回去看整颗蛋。这样才能说清哪一分结实来自材料，哪一分来自结构。要注意摘要只给了结论和方向，没有给具体的力值，要用这些数字得回正文查。",
+      "title_en": "An eggshell takes a blow from outside, but not a peck from inside",
+      "lead_en": "An eggshell has to do two opposite jobs: not crack while the chick is still growing, and give way when the chick pecks on hatching day. A study using emu eggs explains how, and it is not about thickness. It is the little cones on the inner surface working with the membrane beneath them.",
+      "body_en": [
+        "The eggshell's task is contradictory. The chick inside needs weeks to grow, and the shell must not split early; on hatching day the chick has to break it open by itself. Both demands sit on one thin layer.",
+        "That layer is not plain stone. Outside is calcified shell, and against its inner face lies a soft organic membrane. The inner surface of the shell carries little cones (mammillary cones), and the crystals start growing from them.",
+        "The study used emu eggs as a model, loading the shell from outside and from inside, measuring how much the calcified layer itself can take, then looking at how the egg's three-dimensional shape and that membrane take part.",
+        "The first result runs against intuition. Taken on its own, the calcified shell is weaker loaded from outside and stronger loaded from within. The authors' explanation: the cones on the inner surface are themselves microscopic notches.",
+        "Yet a whole egg struck from outside is not that fragile. The shell is curved, so the load spreads first; and the cones are joined to the membrane beneath, so the two redistribute stress and dissipate energy instead of letting one crack run right through. The eggshell's strength is shape plus membrane plus cones, not hard material.",
+        "Reverse the direction and it changes. Loaded from inside, the egg breaks easily: the membrane is highly sensitive to notches, the cones concentrate stress at a point, and late in incubation the interface between shell and membrane weakens. Three things together make the egg fragile from within.",
+        "So one structure spreads and dissipates when the force comes from outside, and concentrates and releases when it comes from inside. Strong and breakable are not two designs; they are one structure under two directions of load.",
+        "The authors say the design can inspire new materials, and that is as far as the abstract goes: no specific use is named. Following the line further (this part is my inference), impact-resistant products need not chase harder material; you can build in a controlled weak point and back it with a membrane that spreads the load, so it holds when it should and cracks along a planned path when it must."
+      ],
+      "take_en": "The methodological novelty is measuring how strong the material is and how strong the whole egg is as two separate questions: first the calcified layer from both directions, then put shape, membrane and interface back and look at the whole egg. That is how you can say which part of the strength comes from the material and which from the structure. Note that the abstract gives conclusions and directions but no force values; for the numbers you have to go to the paper."
     }
   ]
 }

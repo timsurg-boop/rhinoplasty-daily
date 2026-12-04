@@ -94,3 +94,9 @@
 - 英文页 `<html lang="en">`，JSON-LD 的 inLanguage 为 en
 - 中文页有 `<link rel="alternate" hreflang="en" ...>`
 - 数字与中文页一致，不新增结论
+
+## 眉弓线（2026-12-04 新开，单独维护）
+
+规则见 `../BROW-LINE.md`。要点：眉弓内容单独一条线，路径 `/brand/brow/` 与 `/brand/en/brow/`，**任何一篇文章都必须中英两版同时存在**。
+
+进度：1 篇草稿（眉弓用膨体还是 PEEK / ePTFE or PEEK for the brow ridge），未对外发布，等医生核对数字口径。
