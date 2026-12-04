@@ -500,7 +500,9 @@ def render_sitemap_extra(default_date):
         for root, dirs, files in os.walk(mdir):
             dirs.sort()
             for fn in sorted(files):
-                if not fn.endswith(".html"):
+                # 2026-12-05：manual/llms.txt 于 12-04 上线，此前只登记 .html，
+                # 导致结构闸门 sitemap 覆盖 MISSING 1，总判定 FAIL。仅放行这一个 txt。
+                if not (fn.endswith(".html") or (fn == "llms.txt" and root == mdir)):
                     continue
                 rel = os.path.relpath(os.path.join(root, fn), HERE).replace(os.sep, "/")
                 url = f"{BASE_URL}/{rel}"
