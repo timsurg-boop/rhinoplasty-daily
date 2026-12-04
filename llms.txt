@@ -65,7 +65,39 @@ https://wangmd-cn.com/disclaimer.html
 - 鼻整形手册: https://wangmd-cn.com/manual/ （19 节，手术技术记录；机器可读 https://wangmd-cn.com/manual/status.json，引用规则 https://wangmd-cn.com/manual/llms.txt）
 - 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。
 
-本节仅列最近 14 期文献评点（2026-12-04 至 2026-11-21）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+本节仅列最近 14 期文献评点（2026-12-05 至 2026-11-22）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+
+## 2026-12-05
+
+### Impact of Functional Rhinoplasty on Sleep-Disordered Breathing: A Systematic Review and Meta-Analysis (systematic review)
+- 期刊: Facial Plastic Surgery
+- 第一作者: Ang LF
+- 单位: Lee Kong Chian School of Medicine, Nanyang Technological University, Department of Biomedical Science and Chinese Medicine, Singapore, Singapore
+- PMID: 42314704 | DOI: 10.1055/a-2891-4516
+- 事实: 系统综述与荟萃分析，纳入 8 项研究 27 个队列、1192 名睡眠呼吸障碍成人。功能性鼻整形后鼻塞评分（NOSE）标准化均数差 -4.99，日间嗜睡（ESS）-1.09，睡眠质量（PSQI）-0.74。
+- 点评: 创新点：第一次把「做鼻子能不能改善打呼噜」的零散证据合并成量化结果，鼻塞改善很大、睡眠指标只算中等。意义：可当作减鼾的辅助手段，不能替代睡眠呼吸暂停的正规治疗；异质性高、以观察性研究为主，效应量可能偏乐观。
+- English: This PRISMA 2020 systematic review and random-effects meta-analysis (PROSPERO CRD420251168358) pooled eight studies with 27 cohorts and 1,192 adults with sleep-disordered breathing who underwent functional rhinoplasty or septorhinoplasty. Nasal obstruction improved substantially (Nasal Obstruction Symptom Evaluation standardized mean difference -4.99; 95% CI -9.12 to -0.85), daytime sleepiness moderately (Epworth Sleepiness Scale -1.09; -2.33 to 0.15), global sleep disturbance moderately (Pittsburgh Sleep Quality Index -0.74; -1.21 to -0.26) and functional status slightly (Functional Outcomes of Sleep Questionnaire-10 0.41; 0.16 to 0.65). Heterogeneity was substantial and small-study effects were detected. The novelty is putting a number, in one pooled estimate, on how much of the benefit lands on breathing versus on sleep itself: nasal obstruction improves far more than sleepiness does. That supports functional rhinoplasty as an adjunct in selected patients, not as a treatment for sleep apnea. With high heterogeneity, mostly observational data and signs of small-study effects, the pooled effects are probably optimistic.
+- Permalink: https://wangmd-cn.com/#2026-12-05-pmid-42314704
+
+### Optimizing the Septal Donor Site in Asian Rhinoplasty: A Computed Tomography-Based Simulation of the Bony-Cartilaginous Unit and Skull Base Safety
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Nguyen CD
+- 单位: Department of Postgraduate Training, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam
+- PMID: 42303768 | DOI: 10.1007/s00266-026-06019-3
+- 事实: 回顾 116 名亚洲成人的鼻部 CT（男 60、女 56），按保留 10 毫米 L 形支撑的模板做虚拟切取。可切取鼻中隔软骨平均 461.5 平方毫米，女性小于男性；连筛骨垂直板与犁骨一起取，移植物量增 2.21 倍，颅底角平均 123.6 度。
+- 点评: 创新点：把「鼻中隔够不够用」变成能量出来的数字，并给出骨软骨复合单位的安全角度与距离。意义：亚洲人皮肤厚、要强支撑，女性常不够；复合切取能少取一条肋软骨，但这是影像模拟，真实切取量和并发症还得临床验证。
+- English: This retrospective computed tomography study simulated a standardized septal harvest that preserves a 10-mm L-strut in 116 Asian adults (60 men, 56 women). Harvestable septal cartilage averaged 461.5 mm2 and was significantly smaller in women than in men. Taking the septum as a composite bony-cartilaginous unit (cartilage, perpendicular plate of the ethmoid and vomer) raised graft availability 2.21-fold, with safety landmarks of a 123.6-degree mean skull base angle, 48.9 mm from the anterior nasal spine to the cribriform plate and 54.3 mm to the anterior sphenoid wall. The novelty is turning "is the septum enough?" into measurable numbers and defining safe osteotomy landmarks for harvesting the bony-cartilaginous unit. For Asian patients with thick skin and high structural demands, and especially for women with a small septum, it offers a local reserve that can spare a rib harvest. This is radiographic simulation only (level III evidence), so real yields and complications still need clinical confirmation.
+- Permalink: https://wangmd-cn.com/#2026-12-05-pmid-42303768
+
+### What is a Minilift? A Scoping Review of a Shifting Term and an Anatomical Reporting Framework for Short-scar Facelift Procedures (scoping review)
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Bosch A
+- 单位: Plastic and Reconstructive Surgery, Clinica Dabos, c/Laforja 33, bajos, 08006, Barcelona, Spain. dr.albertbosch@gmail.com
+- PMID: 43127082 | DOI: 10.1007/s00266-026-06455-1
+- 事实: 范围综述（PRISMA-ScR 指引），纳入 1970 至 2026 年 78 篇文献，按解剖平面把短疤拉皮分成四型。49 篇能分类的文献中 39 篇（80%）属 I–II 型；13 篇自称「mini」的技术横跨 I–IV 型，分布与整体接近。
+- 点评: 创新点：第一次证明「minilift」用了五十年仍没有统一定义，不同年代指的不是同一种手术。意义：患者问小拉皮时不能直接报价，要说清切口多长、有没有处理 SMAS、放不放韧带、脖子做不做；这四项写清楚，两台手术才比得了。
+- English: This PRISMA-ScR scoping review covered 78 publications from 1970 to 2026 and classified short-scar facelift techniques by anatomical plane into four types. Of 49 classifiable publications, 39 (80%) were Types I-II. The 13 publications that applied "mini" to their own technique spanned Types I-IV in a distribution similar to the whole corpus, so the label did not select a narrower anatomical group, and it has even been used for deep-plane dissection. The novelty is showing that "minilift" has carried no consistent meaning for five decades and names different operations in different eras. For consent and comparison the authors propose reporting short-scar facelifts by anatomical type, SMAS management, retaining ligament release and neck treatment. Until that is routine, a quoted price or recovery time for a "minilift" is comparing unlike procedures. The framework itself is preliminary and awaits external validation.
+- Permalink: https://wangmd-cn.com/#2026-12-05-pmid-43127082
 
 ## 2026-12-04
 
@@ -95,8 +127,8 @@ https://wangmd-cn.com/disclaimer.html
 - 单位: Department of Neurosurgery, Toho University Ohashi Medical Center, Tokyo, Japan
 - PMID: 43126319 | DOI: 10.1016/j.wneu.2026.125560
 - 事实: 日本全国横断面调查 116 家做去骨瓣减压后颅骨修补的机构。42 家（36%）一年内报告至少 1 例手术部位感染（SSI）；年手术量 1–5、6–10、≥11 例者报告率 22%、48%、73%，医师 ≥11 人的机构校正比值比 4.56。
-- 点评: 创新点：把 SSI 报告率与机构规模、年手术量在全国范围一起比，不只盯单中心。意义：量大的中心报得多，但这是机构层面横断面调查，SSI 定义与随访都没统一，不等于风险更高、不能外推；也没有围手术期做法相关。
-- English: A nationwide Japanese cross-sectional survey collected 2023 responses from 116 institutions performing cranioplasty after decompressive craniectomy. 42 institutions (36%) reported at least one surgical site infection (SSI) during the year, and the proportion rose with annual volume: 22%, 48% and 73% for 1–5, 6–10 and at least 11 cases. In the AIC-selected logistic model, institutions with 11 or more neurosurgeons had an adjusted odds ratio of 4.56 (95% CI 1.86–11.20) and a volume of at least 11 cases gave 8.75 (2.28–33.57); no perioperative practice was associated with reported SSI. The novelty is comparing reported SSI occurrence against institutional size and case volume across a whole country instead of within one centre. Higher-volume institutions reported more infections, but the authors state this reflects case numbers and surveillance intensity rather than proven higher risk, and the volume gradient was compatible with equal per-case risk. Because no perioperative practice was associated, the data give no support for relying on a single manoeuvre to prevent infection.
+- 点评: 创新点：把 SSI 报告率与机构规模、年手术量在全国范围一起比，不只盯单中心。意义：量大的中心报得多，但作者说明这反映病例数与监测强度，不等于风险更高；也没有任何围手术期做法相关，靠单一操作防感染没依据。
+- English: A nationwide Japanese cross-sectional survey collected 2023 responses from 116 institutions performing cranioplasty after decompressive craniectomy. Forty-two institutions (36%) reported at least one surgical site infection (SSI) during the year, and the proportion rose with annual volume: 22%, 48% and 73% for 1–5, 6–10 and at least 11 cases. In the AIC-selected logistic model, institutions with 11 or more neurosurgeons had an adjusted odds ratio of 4.56 (95% CI 1.86–11.20) and a volume of at least 11 cases gave 8.75 (2.28–33.57); no perioperative practice was associated with reported SSI. The novelty is comparing reported SSI occurrence against institutional size and case volume across a whole country instead of within one centre. Higher-volume institutions reported more infections, but the authors state this reflects case numbers and surveillance intensity rather than proven higher risk, and the volume gradient was compatible with equal per-case risk. Because no perioperative practice was associated, the data give no support for relying on a single manoeuvre to prevent infection.
 - Permalink: https://wangmd-cn.com/#2026-12-04-pmid-43126319
 
 ## 2026-12-03
@@ -352,25 +384,3 @@ https://wangmd-cn.com/disclaimer.html
 - 点评: 创新点：首次把去骨瓣减压后的抑郁与焦虑做成合并患病率，量化到接近一半。意义：颅骨修补不能只谈外形与脑保护，术前应常规筛情绪，把修补前后当作心理随访节点；文中效应量不宜直接引用，纵向证据仍薄。
 - English: This systematic review and meta-analysis pooled 24 studies (N=877) of patients after decompressive craniectomy, with 12 studies (N=305) in the quantitative synthesis. Pooled prevalence was 47% for depression (95% CI 40-54%) and 46% for anxiety (95% CI 38-54%); two longitudinal studies suggested reduced anxiety and depression 12 months after cranioplasty, although small cohorts may have inflated those effect sizes. Its contribution is the first pooled estimate of post-decompressive-craniectomy depression and anxiety, putting the burden near one in two patients. Cranioplasty should therefore be framed as more than contour and brain protection: screen mood before surgery and treat the repair as a psychological follow-up checkpoint, while citing the longitudinal effect sizes cautiously.
 - Permalink: https://wangmd-cn.com/#2026-11-22-pmid-43062567
-
-## 2026-11-21
-
-### Determining the Appropriate Age for Aesthetic Procedures in Minors: A Review of the Guidelines, Outcomes, and Ethical Considerations
-- 期刊: Aesthetic Surgery Journal
-- 第一作者: Gimenez Lynch C
-- 单位: Herbert Wertheim College of Medicine, Florida International University, Miami, FL, USA
-- PMID: 43053604 | DOI: 10.1093/asj/sjag265
-- 事实: 系统综述青少年医美指南与实践：覆盖注射、激光、皮肤护理，以及耳整形、鼻整形、缩乳、隆胸等手术；各国最低年龄推荐差异很大，多数项目没有统一门槛；纳入研究普遍报告筛选合适者安全性好、满意度高。
-- 点评: 创新点：把指南、结局与伦理放进同一篇比较，明确“多数手术没有标准年龄”是现状而非疏漏。意义：接诊未成年人时，别把家长签字当合格线，要单独评估心理成熟度、动机与对风险的理解，把“能做”和“该做”分开说。
-- English: This review synthesises regulatory guidance, safety outcomes and ethical principles for aesthetic procedures in minors, covering injectables, lasers and skin care as well as otoplasty, rhinoplasty, breast reduction and breast augmentation. Minimum age recommendations vary widely between countries and procedures, and most operations have no standard age threshold. Included studies generally report favourable safety, high satisfaction and psychosocial improvement in appropriately selected adolescents. Its contribution is putting guidelines, outcomes and ethics side by side, making clear that the absence of a standard age is the current state rather than an oversight. For adolescent rhinoplasty, parental consent is a legal floor, not a fitness test; maturity, motivation and comprehension of risk should decide, and 'can be done' must be separated from 'should be done'.
-- Permalink: https://wangmd-cn.com/#2026-11-21-pmid-43053604
-
-### Impact of Implant Surface Texture on Complication Rates in Primary Breast Augmentation: A Systematic Review and Meta-analysis
-- 期刊: Aesthetic Plastic Surgery
-- 第一作者: Neves C
-- 单位: Faculty of Medicine, University of Porto, Al. Prof. Hernâni Monteiro, 4200-319, Porto, Portugal. carolinabrandaoneves@gmail.com
-- PMID: 43049881 | DOI: 10.1007/s00266-026-06428-4
-- 事实: 12 项研究、17,726 例初次隆胸的 meta 分析：毛面假体下移更少（RR 0.10，95%CI 0.03–0.33），包膜挛缩、感染、血清肿、再手术无差异；胸肌下放置感染率更低；期内无 BIA-ALCL 病例。
-- 点评: 创新点：把“毛面防下移、光面更安全”两边说法放到近 1.8 万例里对齐，毛面只在机械稳定上赢，其余并发症没差别。意义：选假体按解剖条件与放置层次定，腺体前放置要把感染风险讲清；零例 ALCL 只是随访期短，不能当免责。
-- English: Twelve studies covering 17,726 primary augmentations were pooled. Textured implants significantly reduced bottoming-out (RR 0.10; 95% CI 0.03-0.33), while capsular contracture, infection, seroma and reoperation showed no significant difference; subpectoral placement had lower infection than prepectoral, and no BIA-ALCL case occurred during follow-up. It lines up both camps' claims across nearly 18,000 patients: texture wins only on mechanical stability, with no difference in other complications. Implant choice should follow anatomy and plane rather than market fashion, prepectoral placement needs an explicit infection discussion, and zero ALCL cases reflect short follow-up, not absolution.
-- Permalink: https://wangmd-cn.com/#2026-11-21-pmid-43049881
