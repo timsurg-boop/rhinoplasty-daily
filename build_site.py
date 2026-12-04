@@ -110,7 +110,7 @@ HERO = """<section class="hero">
     <div class="role">副主任医师 · 技术院长 · 悦星澜（大连）医疗美容</div>
     <p class="pos">专注鼻整形与鼻修复。以自体肋软骨、鼻中隔与耳软骨做结构性鼻整形，关注东方人鼻部基础条件下的形态与功能平衡；参与《达拉斯鼻整形》中文版首版翻译。</p>
     <div class="chips"><span class="chip">鼻修复</span><span class="chip">肋软骨鼻综合</span><span class="chip">鼻中隔延长</span><span class="chip">耳软骨鼻尖</span><span class="chip">驼峰鼻矫正</span><span class="chip">面部提升</span></div>
-    <div class="links"><a href="/brand/index.html">医生资料与价格区间 →</a><a href="/brand/patient.html">患者版说明</a><a href="/frontier/">科学前沿 · 读论文 →</a></div>
+    <div class="links"><a href="/brand/index.html">医生资料与价格区间 →</a><a href="/brand/patient.html">患者版说明</a><a href="/frontier/">科学前沿 · 读论文 →</a><a href="/manual/">鼻整形手册 · 全文 →</a></div>
   </div>
 </section>"""
 
@@ -433,6 +433,8 @@ def render_llms(days):
         f"- Sitemap: {BASE_URL}/sitemap.xml",
         f"- 文献归档: 每日一页 {BASE_URL}/archive/YYYY-MM-DD.html（无目录索引页，全部日期见 sitemap）",
         f"- 医生实体入口: {BASE_URL}/brand/llms.txt",
+        f"- 鼻整形手册: {BASE_URL}/manual/ （19 节，手术技术记录；机器可读 {BASE_URL}/manual/status.json，引用规则 {BASE_URL}/manual/llms.txt）",
+        "- 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。",
         "",
     ]
     if len(days) > RECENT_DAYS:
@@ -478,6 +480,34 @@ def render_sitemap_extra(default_date):
                     continue
                 seen.add(url)
                 lm = datetime.fromtimestamp(os.path.getmtime(full)).strftime("%Y-%m-%d")
+                out.append(f"<url><loc>{url}</loc><lastmod>{lm}</lastmod></url>")
+    mdir = os.path.join(HERE, "manual")
+    if not os.path.isdir(mdir):
+        # 手册由小青那台构建并直接 rsync 上线，本地站点树里没有这份文件。
+        # 退一步读线上 /manual/sitemap.xml 合并进来；失败不阻断构建（离线时跳过）。
+        try:
+            import ssl, urllib.request
+            _ctx = ssl.create_default_context(cafile="/etc/ssl/cert.pem")
+            _r = urllib.request.urlopen(f"{BASE_URL}/manual/sitemap.xml", timeout=4, context=_ctx)
+            _xml = _r.read().decode("utf-8", "ignore")
+            for _u in re.findall(r"<loc>([^<]+)</loc>", _xml):
+                if _u not in seen:
+                    seen.add(_u)
+                    out.append(f"<url><loc>{_u}</loc></url>")
+        except Exception:
+            pass
+    if os.path.isdir(mdir):
+        for root, dirs, files in os.walk(mdir):
+            dirs.sort()
+            for fn in sorted(files):
+                if not fn.endswith(".html"):
+                    continue
+                rel = os.path.relpath(os.path.join(root, fn), HERE).replace(os.sep, "/")
+                url = f"{BASE_URL}/{rel}"
+                if url in seen:
+                    continue
+                seen.add(url)
+                lm = datetime.fromtimestamp(os.path.getmtime(os.path.join(root, fn))).strftime("%Y-%m-%d")
                 out.append(f"<url><loc>{url}</loc><lastmod>{lm}</lastmod></url>")
     dpath = os.path.join(HERE, "disclaimer.html")
     if os.path.exists(dpath):

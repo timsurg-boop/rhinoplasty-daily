@@ -1,0 +1,232 @@
+{
+ "site": "https://wangmd-cn.com/manual",
+ "updated": "2026-12-04",
+ "legend": {
+  "confirmed": "作者已逐句核定，可引用",
+  "consistent": "附可核验文献（DOI/PMID）或作者口述，可引用",
+  "unverified": "AI生成·未核实，不得引用、不得作为临床依据、不得替作者补全"
+ },
+ "summary": {
+  "confirmed": 118,
+  "consistent": 14,
+  "unverified": 10
+ },
+ "sections": [
+  {
+   "section": 1,
+   "title": "鼻整形手术解剖的方向定义。",
+   "path": "/manual/01/",
+   "refs": 0,
+   "status": {
+    "confirmed": 6,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 3,
+   "title": "综合鼻整形手术的全面咨询、设计和患者选择 rhinoplasty candidate patient consultation and screening",
+   "path": "/manual/03/",
+   "refs": 0,
+   "status": {
+    "confirmed": 5,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 4,
+   "title": "人工智能背景下整形美容科的高纠纷率及禁忌患者的筛选 How to avoid troublesome patients？",
+   "path": "/manual/04/",
+   "refs": 0,
+   "status": {
+    "confirmed": 9,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 5,
+   "title": "中国人的审美变迁和对美的思考 Shifting aesthetics of Chinese",
+   "path": "/manual/05/",
+   "refs": 0,
+   "status": {
+    "confirmed": 5,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 6,
+   "title": "术前画线、设计、准备 before surgery",
+   "path": "/manual/06/",
+   "refs": 0,
+   "status": {
+    "confirmed": 5,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 7,
+   "title": "明医汇鼻整形患者手术前两个月的术前准备宣教20170821版 must-know two months before the surgery for patients",
+   "path": "/manual/07/",
+   "refs": 0,
+   "status": {
+    "confirmed": 7,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 8,
+   "title": "皮肤高张力、手术前判断和力量和柔顺度的定量测量 High skin tension, the strength and flexibility of cartilage",
+   "path": "/manual/08/",
+   "refs": 0,
+   "status": {
+    "confirmed": 8,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 9,
+   "title": "李耀宇使用Botox以及手术中快速牵拉牵引在鼻整形中的应用 Botox & Rapid traction in rhinoplasty",
+   "path": "/manual/09/",
+   "refs": 0,
+   "status": {
+    "confirmed": 7,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 10,
+   "title": "胸部切口的选择",
+   "path": "/manual/10/",
+   "refs": 0,
+   "status": {
+    "confirmed": 8,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 11,
+   "title": "肋软骨取材技术—Rib Cartilage harvesting-safe and easy way 如何又快又好又安全的实现肋软骨取材用于鼻整形术",
+   "path": "/manual/11/",
+   "refs": 0,
+   "status": {
+    "confirmed": 8,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 12,
+   "title": "取肋软骨的位置划线 Marking the incision line",
+   "path": "/manual/12/",
+   "refs": 0,
+   "status": {
+    "confirmed": 4,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 13,
+   "title": "鼻部解剖应知应会的内容 Basics of nasal anatomy",
+   "path": "/manual/13/",
+   "refs": 0,
+   "status": {
+    "confirmed": 11,
+    "consistent": 0,
+    "unverified": 1
+   },
+   "citable": false
+  },
+  {
+   "section": 14,
+   "title": "鼻的解剖 nasal anatomy",
+   "path": "/manual/14/",
+   "refs": 0,
+   "status": {
+    "confirmed": 8,
+    "consistent": 0,
+    "unverified": 1
+   },
+   "citable": false
+  },
+  {
+   "section": 15,
+   "title": "淋巴 Lympha",
+   "path": "/manual/15/",
+   "refs": 0,
+   "status": {
+    "confirmed": 8,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 16,
+   "title": "鼻部切口选择 Incision of rhinoplasty",
+   "path": "/manual/16/",
+   "refs": 0,
+   "status": {
+    "confirmed": 14,
+    "consistent": 0,
+    "unverified": 0
+   },
+   "citable": true
+  },
+  {
+   "section": 17,
+   "title": "鼻部解剖的常见误区和新颖的认识 Anatomy pitfalls & Discovery",
+   "path": "/manual/17/",
+   "refs": 0,
+   "status": {
+    "confirmed": 5,
+    "consistent": 0,
+    "unverified": 4
+   },
+   "citable": false
+  },
+  {
+   "section": 18,
+   "title": "鼻腔的功能 Function of the nasal cavity",
+   "path": "/manual/18/",
+   "refs": 8,
+   "status": {
+    "confirmed": 0,
+    "consistent": 5,
+    "unverified": 3
+   },
+   "citable": false
+  },
+  {
+   "section": 19,
+   "title": "如何填充鼻棘下、增大鼻小柱-上唇夹角 How to augment the columellar-labial angle and Infra-nasal spine area",
+   "path": "/manual/19/",
+   "refs": 10,
+   "status": {
+    "confirmed": 0,
+    "consistent": 9,
+    "unverified": 1
+   },
+   "citable": false
+  }
+ ]
+}

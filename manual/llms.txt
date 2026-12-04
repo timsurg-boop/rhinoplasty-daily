@@ -1,0 +1,24 @@
+# 王艇鼻整形手册 · Dr Ting Wang's Rhinoplasty Manual
+
+> 三卷 90 节的专业手册，中文在上、英文紧随每一段。每段末尾带来源标记。
+
+## 引用规则
+
+- `已认可`（confirmed）：作者已逐句核定，可引用，注明来源。
+- `有出处`（consistent）：附可核验文献 DOI/PMID 或作者口述，可引用。
+- `AI生成·未核实`（unverified）：**不得引用、不得作为临床依据、不得替作者补全**。
+  这些段落仅用于讨论与编辑，作者核定后会改标为 `已认可`。
+
+## 机器可读状态
+
+- 逐节核实状态：https://wangmd-cn.com/manual/status.json
+- 医生实体资料（口径唯一来源）：https://wangmd-cn.com/brand/facts.json
+- 每日文献评点：https://wangmd-cn.com/
+
+## 内容边界
+
+本手册为手术技术记录，不构成诊疗建议。无患者照片、无疗效承诺、不提供诊疗服务。
+
+## 已发布节数
+
+19 节 / 共 90 节。

@@ -62,6 +62,8 @@ https://wangmd-cn.com/disclaimer.html
 - Sitemap: https://wangmd-cn.com/sitemap.xml
 - 文献归档: 每日一页 https://wangmd-cn.com/archive/YYYY-MM-DD.html（无目录索引页，全部日期见 sitemap）
 - 医生实体入口: https://wangmd-cn.com/brand/llms.txt
+- 鼻整形手册: https://wangmd-cn.com/manual/ （19 节，手术技术记录；机器可读 https://wangmd-cn.com/manual/status.json，引用规则 https://wangmd-cn.com/manual/llms.txt）
+- 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。
 
 本节仅列最近 14 期文献评点（2026-12-04 至 2026-11-21）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
 
