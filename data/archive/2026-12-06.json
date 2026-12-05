@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-06",
+  "updated": "2026-12-06T07:34:29+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-29..12-06；七科检索：鼻整形 5 条（1 条会议摘要无摘要、1 条 12-04 已评、1 条护理质性研究、1 条 11-30 已评综述、1 条 3D 打印器械架预印本），亚洲人隆鼻 7 日内 0 条（回溯到 09-23 取未评点者），拉皮 4 条（12-03、12-05 已出，隔日不连），隆胸 2 条（1 条乳房再造、1 条影像综述，超口径不取；回溯取 11-24 取假体后乳房塑形），PRP 6 条（骨科、运动医学、口腔正畸、检验方法，无整形皮肤毛发创面相关，不取），颅骨修复 2 条（12-04 已出 SSI 全国调查，另 1 条个案），小阴唇整形 0 条。第 3 条轮换：12-05 拉皮 → 按序隆胸。7 日内鼻整形无新增，补收 11-11 鼻翼缝合、09-23 亚洲鼻尖两篇未评点旧稿。",
+  "items": [
+    {
+      "id": "2026-12-06-pmid-43015364",
+      "pmid": "43015364",
+      "doi": "10.1007/s00266-026-06396-9",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Percutaneous Vertical Buried Mattress Suture and Bisecting Technique for External Alar Incision Closure in Combined Sill and Alar Reduction",
+      "tags": [
+        "鼻整形",
+        "鼻翼",
+        "鼻翼缩小",
+        "切口缝合",
+        "瘢痕"
+      ],
+      "fact_zh": "回顾性队列，2018–2025 年 345 例鼻翼加鼻槛联合切除患者，鼻翼外切口改用经皮垂直埋没褥式缝合配等分法关闭。鼻翼外切除 4.6 毫米，鼻翼外扩宽度由 36.5 毫米降至 32.3 毫米，瘢痕评估量表医患总分 11.3 与 12.4。",
+      "take_zh": "创新点：把张力最大的鼻翼外切口改成垂直埋没褥式缝合、切口等分对合，线结埋在皮下不露头。意义：缩鼻翼最怕留疤和凹凸不平，这套缝法把缝线外露压到 4.6%，增生疤与凹坑疤各 3.8%；但证据只到 IV 级，随访偏短。",
+      "scene_zh": "患者问缩鼻翼会不会留两道疤，我说切口藏在鼻翼沟里，缝的时候分层对合、结打在皮下，多数人半年后只剩一条浅印。",
+      "fact_en": "This retrospective cohort followed 345 patients who had combined sill and alar reduction between 2018 and 2025, closing the external alar incision with a percutaneous vertical buried mattress suture and a bisecting technique. Mean external alar excision was 4.6 ± 1.2 mm and internal sill excision 6.8 ± 0.7 mm, and alar flare width fell from 36.5 ± 2.6 mm to 32.3 ± 2.2 mm (P < 0.05). On the Patient and Observer Scar Assessment Scale (POSAS) the observer and patient totals were 11.3 ± 7.2 and 12.4 ± 8.3, with suture extrusion in 4.6%, hypertrophic scar in 3.8%, pitted scar in 3.8% and asymmetry in 2.0%.",
+      "take_en": "The novelty is the closure itself: a vertical buried mattress suture with bisecting alignment keeps tension off the alar-facial groove and leaves no knot on the skin. The clinical point is that the outcome patients fear most about alar reduction, a visible or tethered scar, was uncommon here. The evidence is level IV with short-to-mid-term follow-up, so the long-term scar result is still unproven.",
+      "first_author": "Zhang F",
+      "first_affil": "Department of Burn and Plastic Surgery, General Hospital of Southern Theater Command, PLA, No. 111 Liuhua Road, Guangzhou, China."
+    },
+    {
+      "id": "2026-12-06-pmid-42781695",
+      "pmid": "42781695",
+      "doi": "10.1097/gox.0000000000008118",
+      "journal": "Plastic and Reconstructive Surgery Global Open",
+      "title": "Dynamic Yet Stable Nasal Tip: Dual-pillar Medial Crural Reinforcement Technique Preserving Natural Alignment and Infratip Break in Asian Rhinoplasty",
+      "tags": [
+        "鼻整形",
+        "亚洲人隆鼻",
+        "鼻尖支撑",
+        "鼻尖活动度",
+        "内侧脚"
+      ],
+      "fact_zh": "回顾性系列，2023–2025 年 42 例亚洲隆鼻患者，鼻尖支撑改为双侧内侧脚加衬：0.8–2.0 毫米薄软骨片，不与鼻中隔刚性连接。鼻尖突出比由 0.51 升至 0.58，鼻尖下转折角由 139 度降至 118 度，90% 保住 3 级活动度。",
+      "take_zh": "创新点：不靠鼻中隔延伸移植物硬顶，改成两侧各加一根细支柱，鼻尖按下去还能回弹。意义：东亚人鼻尖要抬高又怕做成硬棍子，笑起来鼻尖不动最假；这组九成保住活动度，但只有 42 例、无对照，活动度靠主观分级。",
+      "scene_zh": "患者说做完鼻子怕摸上去是硬的，我说劲儿使在两边内侧脚上，不跟鼻中隔焊死，捏鼻尖还能晃一点。",
+      "fact_en": "In this retrospective series of 42 Asian patients operated between 2023 and 2025, tip support was built from paired thin cartilage grafts (0.8-2.0 mm) laid along each medial crus and fixed with interrupted 5-0 polydioxanone sutures, deliberately without rigid coupling to the septum. The Goode ratio rose from 0.51 ± 0.03 to 0.58 ± 0.02 and the infratip break angle fell from 139 ± 7 to 118 ± 5 degrees (both P < 0.001). Grade 3 tip mobility was retained in 38 patients (90%), mean satisfaction was 8.7 ± 0.9 of 10, and no patient required revision.",
+      "take_en": "The novelty is reinforcing the tip without welding it to the septum, so the tip still yields when pressed. That matters in East Asian noses, where projection is often bought at the price of a stiff tip that does not move when the patient smiles. The series is single-arm with 42 patients, grades mobility on a four-point clinical scale and has no comparator, so durability remains to be shown.",
+      "first_author": "Nakai T",
+      "first_affil": "WOM Clinic Ginza, Tokyo, Japan."
+    },
+    {
+      "id": "2026-12-06-pmid-43111413",
+      "pmid": "43111413",
+      "doi": "10.1097/prs.0000000000013638",
+      "journal": "Plastic and Reconstructive Surgery",
+      "title": "Breast Reshaping After Explantation: Safety, Outcomes and Risk Factors of Mastopexy With and Without Autologous Fat Grafting",
+      "tags": [
+        "隆胸",
+        "取假体",
+        "乳房上提",
+        "自体脂肪移植",
+        "并发症"
+      ],
+      "fact_zh": "回顾性队列，133 例取假体同期做乳房上提，平均随访 42.5 个月。按 MRI 上腺体与假体厚度之比分组：单纯上提 71 例并发症 14%，加自体脂肪移植（AFG）62 例 17.7%，吸烟与单侧脂肪超 280 毫升是危险因素。",
+      "take_zh": "创新点：用 MRI 量腺体还剩多少来决定只做上提还是加脂肪，并第一次把脂肪量和并发症挂上钩。意义：取假体后松垂是门诊最常问的事，这组说明多数人不必再放新假体；脂肪打太多反而添硬结，摸到包块先查再定。",
+      "scene_zh": "患者问取出假体胸会不会瘪成一层皮，我说先看你自己的腺体还剩多少，够就直接提，不够补点脂肪，但一次别补太多，补多了容易摸到硬块。",
+      "fact_en": "This retrospective cohort of 133 patients (mean age 48.6 years, follow-up 42.5 ± 12.7 months) had mastopexy-based reshaping at the time of implant removal, with mastopexy alone or hybrid mastopexy plus autologous fat grafting (AFG) chosen from the ratio of glandular to implant thickness on MRI. At least one complication occurred in 14% of the 71 mastopexy patients and 17.7% of the 62 hybrid patients, and palpable lumps were more frequent with grafting (9.6% vs 1.4%, p = 0.031). Smoking predicted complications (p < 0.001), and fat grafting above 280 cc per breast was associated with both clinical complications (p = 0.015) and radiologic findings (p = 0.001).",
+      "take_en": "The novelty is using an MRI measure of remaining glandular reserve to decide whether a lift alone will do, and putting a volume ceiling on the fat. For the many patients who ask what happens after explantation, it supports reshaping without a new implant in most cases, while warning that large fat volumes buy lumps. Palpable lumps after grafting are common enough that they should be expected and investigated rather than assumed to be something worse.",
+      "first_author": "Munhoz AM",
+      "first_affil": "Plastic Surgery Division, Hospital Sírio-Libanês, São Paulo, Brazil."
+    }
+  ]
+}

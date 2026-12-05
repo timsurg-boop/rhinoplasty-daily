@@ -65,7 +65,39 @@ https://wangmd-cn.com/disclaimer.html
 - 鼻整形手册: https://wangmd-cn.com/manual/ （19 节，手术技术记录；机器可读 https://wangmd-cn.com/manual/status.json，引用规则 https://wangmd-cn.com/manual/llms.txt）
 - 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。
 
-本节仅列最近 14 期文献评点（2026-12-05 至 2026-11-22）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+本节仅列最近 14 期文献评点（2026-12-06 至 2026-11-23）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+
+## 2026-12-06
+
+### Percutaneous Vertical Buried Mattress Suture and Bisecting Technique for External Alar Incision Closure in Combined Sill and Alar Reduction
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Zhang F
+- 单位: Department of Burn and Plastic Surgery, General Hospital of Southern Theater Command, PLA, No. 111 Liuhua Road, Guangzhou, China.
+- PMID: 43015364 | DOI: 10.1007/s00266-026-06396-9
+- 事实: 回顾性队列，2018–2025 年 345 例鼻翼加鼻槛联合切除患者，鼻翼外切口改用经皮垂直埋没褥式缝合配等分法关闭。鼻翼外切除 4.6 毫米，鼻翼外扩宽度由 36.5 毫米降至 32.3 毫米，瘢痕评估量表医患总分 11.3 与 12.4。
+- 点评: 创新点：把张力最大的鼻翼外切口改成垂直埋没褥式缝合、切口等分对合，线结埋在皮下不露头。意义：缩鼻翼最怕留疤和凹凸不平，这套缝法把缝线外露压到 4.6%，增生疤与凹坑疤各 3.8%；但证据只到 IV 级，随访偏短。
+- English: This retrospective cohort followed 345 patients who had combined sill and alar reduction between 2018 and 2025, closing the external alar incision with a percutaneous vertical buried mattress suture and a bisecting technique. Mean external alar excision was 4.6 ± 1.2 mm and internal sill excision 6.8 ± 0.7 mm, and alar flare width fell from 36.5 ± 2.6 mm to 32.3 ± 2.2 mm (P < 0.05). On the Patient and Observer Scar Assessment Scale (POSAS) the observer and patient totals were 11.3 ± 7.2 and 12.4 ± 8.3, with suture extrusion in 4.6%, hypertrophic scar in 3.8%, pitted scar in 3.8% and asymmetry in 2.0%. The novelty is the closure itself: a vertical buried mattress suture with bisecting alignment keeps tension off the alar-facial groove and leaves no knot on the skin. The clinical point is that the outcome patients fear most about alar reduction, a visible or tethered scar, was uncommon here. The evidence is level IV with short-to-mid-term follow-up, so the long-term scar result is still unproven.
+- Permalink: https://wangmd-cn.com/#2026-12-06-pmid-43015364
+
+### Dynamic Yet Stable Nasal Tip: Dual-pillar Medial Crural Reinforcement Technique Preserving Natural Alignment and Infratip Break in Asian Rhinoplasty
+- 期刊: Plastic and Reconstructive Surgery Global Open
+- 第一作者: Nakai T
+- 单位: WOM Clinic Ginza, Tokyo, Japan.
+- PMID: 42781695 | DOI: 10.1097/gox.0000000000008118
+- 事实: 回顾性系列，2023–2025 年 42 例亚洲隆鼻患者，鼻尖支撑改为双侧内侧脚加衬：0.8–2.0 毫米薄软骨片，不与鼻中隔刚性连接。鼻尖突出比由 0.51 升至 0.58，鼻尖下转折角由 139 度降至 118 度，90% 保住 3 级活动度。
+- 点评: 创新点：不靠鼻中隔延伸移植物硬顶，改成两侧各加一根细支柱，鼻尖按下去还能回弹。意义：东亚人鼻尖要抬高又怕做成硬棍子，笑起来鼻尖不动最假；这组九成保住活动度，但只有 42 例、无对照，活动度靠主观分级。
+- English: In this retrospective series of 42 Asian patients operated between 2023 and 2025, tip support was built from paired thin cartilage grafts (0.8-2.0 mm) laid along each medial crus and fixed with interrupted 5-0 polydioxanone sutures, deliberately without rigid coupling to the septum. The Goode ratio rose from 0.51 ± 0.03 to 0.58 ± 0.02 and the infratip break angle fell from 139 ± 7 to 118 ± 5 degrees (both P < 0.001). Grade 3 tip mobility was retained in 38 patients (90%), mean satisfaction was 8.7 ± 0.9 of 10, and no patient required revision. The novelty is reinforcing the tip without welding it to the septum, so the tip still yields when pressed. That matters in East Asian noses, where projection is often bought at the price of a stiff tip that does not move when the patient smiles. The series is single-arm with 42 patients, grades mobility on a four-point clinical scale and has no comparator, so durability remains to be shown.
+- Permalink: https://wangmd-cn.com/#2026-12-06-pmid-42781695
+
+### Breast Reshaping After Explantation: Safety, Outcomes and Risk Factors of Mastopexy With and Without Autologous Fat Grafting
+- 期刊: Plastic and Reconstructive Surgery
+- 第一作者: Munhoz AM
+- 单位: Plastic Surgery Division, Hospital Sírio-Libanês, São Paulo, Brazil.
+- PMID: 43111413 | DOI: 10.1097/prs.0000000000013638
+- 事实: 回顾性队列，133 例取假体同期做乳房上提，平均随访 42.5 个月。按 MRI 上腺体与假体厚度之比分组：单纯上提 71 例并发症 14%，加自体脂肪移植（AFG）62 例 17.7%，吸烟与单侧脂肪超 280 毫升是危险因素。
+- 点评: 创新点：用 MRI 量腺体还剩多少来决定只做上提还是加脂肪，并第一次把脂肪量和并发症挂上钩。意义：取假体后松垂是门诊最常问的事，这组说明多数人不必再放新假体；脂肪打太多反而添硬结，摸到包块先查再定。
+- English: This retrospective cohort of 133 patients (mean age 48.6 years, follow-up 42.5 ± 12.7 months) had mastopexy-based reshaping at the time of implant removal, with mastopexy alone or hybrid mastopexy plus autologous fat grafting (AFG) chosen from the ratio of glandular to implant thickness on MRI. At least one complication occurred in 14% of the 71 mastopexy patients and 17.7% of the 62 hybrid patients, and palpable lumps were more frequent with grafting (9.6% vs 1.4%, p = 0.031). Smoking predicted complications (p < 0.001), and fat grafting above 280 cc per breast was associated with both clinical complications (p = 0.015) and radiologic findings (p = 0.001). The novelty is using an MRI measure of remaining glandular reserve to decide whether a lift alone will do, and putting a volume ceiling on the fat. For the many patients who ask what happens after explantation, it supports reshaping without a new implant in most cases, while warning that large fat volumes buy lumps. Palpable lumps after grafting are common enough that they should be expected and investigated rather than assumed to be something worse.
+- Permalink: https://wangmd-cn.com/#2026-12-06-pmid-43111413
 
 ## 2026-12-05
 
@@ -85,7 +117,7 @@ https://wangmd-cn.com/disclaimer.html
 - 单位: Department of Postgraduate Training, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam
 - PMID: 42303768 | DOI: 10.1007/s00266-026-06019-3
 - 事实: 回顾 116 名亚洲成人的鼻部 CT（男 60、女 56），按保留 10 毫米 L 形支撑的模板做虚拟切取。可切取鼻中隔软骨平均 461.5 平方毫米，女性小于男性；连筛骨垂直板与犁骨一起取，移植物量增 2.21 倍，颅底角平均 123.6 度。
-- 点评: 创新点：把「鼻中隔够不够用」变成能量出来的数字，并给出骨软骨复合单位的安全角度与距离。意义：亚洲人皮肤厚、要强支撑，女性常不够；复合切取能少取一条肋软骨，但这是回顾性 CT 模拟，真实切取量和并发症还得临床验证。
+- 点评: 创新点：把「鼻中隔够不够用」变成能量出来的数字，并给出骨软骨复合单位的安全角度与距离。意义：亚洲人皮肤厚、要强支撑，女性常不够；复合切取能少取一条肋软骨，但这是影像模拟，真实切取量和并发症还得临床验证。
 - English: This retrospective computed tomography study simulated a standardized septal harvest that preserves a 10-mm L-strut in 116 Asian adults (60 men, 56 women). Harvestable septal cartilage averaged 461.5 mm2 and was significantly smaller in women than in men. Taking the septum as a composite bony-cartilaginous unit (cartilage, perpendicular plate of the ethmoid and vomer) raised graft availability 2.21-fold, with safety landmarks of a 123.6-degree mean skull base angle, 48.9 mm from the anterior nasal spine to the cribriform plate and 54.3 mm to the anterior sphenoid wall. The novelty is turning "is the septum enough?" into measurable numbers and defining safe osteotomy landmarks for harvesting the bony-cartilaginous unit. For Asian patients with thick skin and high structural demands, and especially for women with a small septum, it offers a local reserve that can spare a rib harvest. This is radiographic simulation only (level III evidence), so real yields and complications still need clinical confirmation.
 - Permalink: https://wangmd-cn.com/#2026-12-05-pmid-42303768
 
@@ -362,25 +394,3 @@ https://wangmd-cn.com/disclaimer.html
 - 点评: 创新点：随访拉到 24 周并设单用植骨对照，推翻 8–12 周研究里加 PRP 更好的印象。意义：颅面骨移植不必默认掺 PRP，掺了可能延迟闭合；读这类文章先看随访是否超过 12 周。
 - English: In a randomised four-arm study, 8 mm critical-size calvarial defects in 32 rats were left untreated or filled with platelet-rich plasma (PRP), demineralized bone matrix (DBM), or both, eight animals per group, and followed by computed tomography to 24 weeks with histological grading. Both matrix groups closed faster than untreated and PRP-only defects, but diverged from week 12: by 24 weeks every matrix-alone animal had closed more than every animal given the combination, and PRP alone never differed from untreated. Its contribution is a 24-week horizon with a graft-alone arm, which undercuts the 8–12 week studies that made adding PRP look beneficial. Adding PRP to DBM produced no extra bone and may delay closure, so cranial grafting should not add PRP by default, and combination studies should be read with their follow-up length in mind.
 - Permalink: https://wangmd-cn.com/#2026-11-23-pmid-43059485
-
-## 2026-11-22
-
-### Multimodal AI for Rhinoplasty Consultation and Simulation: A Blinded Expert Evaluation
-- 期刊: Facial Plastic Surgery
-- 第一作者: Hack S
-- 单位: Sheba Medical Center, University of Nicosia, City St. George's University London School of Medicine, Program Delivered by University of Nicosia at the Chaim Sheba Medical Center, Tel Aviv District, Israel, Tel HaShomer
-- PMID: 43063989 | DOI: 10.1055/a-3003-2319
-- 事实: 20 例鼻整形患者照片，多模态人工智能生成咨询与术后模拟图；4 名盲法面整形医生按 12 项五分制评分。语言清晰度 4.05 分最高，术式适当性 2.90、方案与模拟一致性 2.33 分垫底；完全认可方案仅 7.6%。
-- 点评: 创新点：首次让盲法专家按患者逐个打分多模态人工智能的咨询文本与模拟图，而非只看图像是否逼真。意义：模拟图可作沟通工具，不能当术前承诺；方案必须由医生独立制定，接诊时先问患者是否拿人工智能图来对标。
-- English: Preoperative photographs from 20 rhinoplasty patients were used by a multimodal AI (GPT-5.5) to generate a consultation in a standardised patient-voiced prompt and a simulated postoperative image; four blinded fellowship-trained facial plastic surgeons rated each output on 12 five-point items, two utility items and one surgical-plan agreement item, with mixed models using crossed random effects for case and evaluator. Language clarity scored highest at 4.05/5, whereas procedure appropriateness (2.90), avoidance of inappropriate procedures (2.59) and plan-to-simulation fidelity (2.33) were lowest, and full agreement with the surgical plan occurred in only 7.6% of assessments. Its contribution is a blinded, per-patient item-by-item evaluation of both AI text and AI imagery rather than a judgement of how convincing the pictures look. Simulations can support conversation but cannot serve as a preoperative promise; the operative plan must remain the surgeon's, and clinics should ask at consultation whether the patient is benchmarking against an AI-generated image.
-- Permalink: https://wangmd-cn.com/#2026-11-22-pmid-43063989
-
-### Neuropsychiatric outcomes after decompressive craniectomy and cranioplasty: a systematic review and meta-analysis (systematic review)
-- 期刊: Neurosurgical Review
-- 第一作者: Bari SSM
-- 单位: Department of Neurosurgery, Queen's Hospital, Barking, Havering and Redbridge University Hospitals NHS Trust, London, UK
-- PMID: 43062567 | DOI: 10.1007/s10143-026-04560-y
-- 事实: 24 项研究、877 例去骨瓣减压患者的系统综述与 meta 分析，12 项、305 例入池：抑郁合并患病率 47%（95%CI 40–54%），焦虑 46%；两项纵向研究示颅骨修补后情绪改善，但样本小。
-- 点评: 创新点：首次把去骨瓣减压后的抑郁与焦虑做成合并患病率，量化到接近一半。意义：颅骨修补不能只谈外形与脑保护，术前应常规筛情绪，把修补前后当作心理随访节点；文中效应量不宜直接引用，纵向证据仍薄。
-- English: This systematic review and meta-analysis pooled 24 studies (N=877) of patients after decompressive craniectomy, with 12 studies (N=305) in the quantitative synthesis. Pooled prevalence was 47% for depression (95% CI 40-54%) and 46% for anxiety (95% CI 38-54%); two longitudinal studies suggested reduced anxiety and depression 12 months after cranioplasty, although small cohorts may have inflated those effect sizes. Its contribution is the first pooled estimate of post-decompressive-craniectomy depression and anxiety, putting the burden near one in two patients. Cranioplasty should therefore be framed as more than contour and brain protection: screen mood before surgery and treat the repair as a psychological follow-up checkpoint, while citing the longitudinal effect sizes cautiously.
-- Permalink: https://wangmd-cn.com/#2026-11-22-pmid-43062567
