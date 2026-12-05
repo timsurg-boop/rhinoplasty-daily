@@ -75,7 +75,7 @@ https://wangmd-cn.com/disclaimer.html
 - 单位: Department of Burn and Plastic Surgery, General Hospital of Southern Theater Command, PLA, No. 111 Liuhua Road, Guangzhou, China.
 - PMID: 43015364 | DOI: 10.1007/s00266-026-06396-9
 - 事实: 回顾性队列，2018–2025 年 345 例鼻翼加鼻槛联合切除患者，鼻翼外切口改用经皮垂直埋没褥式缝合配等分法关闭。鼻翼外切除 4.6 毫米，鼻翼外扩宽度由 36.5 毫米降至 32.3 毫米，瘢痕评估量表医患总分 11.3 与 12.4。
-- 点评: 创新点：把张力最大的鼻翼外切口改成垂直埋没褥式缝合、切口等分对合，线结埋在皮下不露头。意义：缩鼻翼最怕留疤和凹凸不平，这套缝法把缝线外露压到 4.6%，增生疤与凹坑疤各 3.8%；但证据只到 IV 级，随访偏短。
+- 点评: 创新点：把张力最大的鼻翼外切口改成垂直埋没褥式缝合、切口等分对合，线结埋在皮下不露头。意义：缩鼻翼最怕留疤和凹凸不平，这套缝法把缝线外露压到 4.6%，增生疤与凹坑疤各 3.8%；但属回顾性、无对照组，证据只到 IV 级。
 - English: This retrospective cohort followed 345 patients who had combined sill and alar reduction between 2018 and 2025, closing the external alar incision with a percutaneous vertical buried mattress suture and a bisecting technique. Mean external alar excision was 4.6 ± 1.2 mm and internal sill excision 6.8 ± 0.7 mm, and alar flare width fell from 36.5 ± 2.6 mm to 32.3 ± 2.2 mm (P < 0.05). On the Patient and Observer Scar Assessment Scale (POSAS) the observer and patient totals were 11.3 ± 7.2 and 12.4 ± 8.3, with suture extrusion in 4.6%, hypertrophic scar in 3.8%, pitted scar in 3.8% and asymmetry in 2.0%. The novelty is the closure itself: a vertical buried mattress suture with bisecting alignment keeps tension off the alar-facial groove and leaves no knot on the skin. The clinical point is that the outcome patients fear most about alar reduction, a visible or tethered scar, was uncommon here. The evidence is level IV with short-to-mid-term follow-up, so the long-term scar result is still unproven.
 - Permalink: https://wangmd-cn.com/#2026-12-06-pmid-43015364
 
@@ -94,8 +94,8 @@ https://wangmd-cn.com/disclaimer.html
 - 第一作者: Munhoz AM
 - 单位: Plastic Surgery Division, Hospital Sírio-Libanês, São Paulo, Brazil.
 - PMID: 43111413 | DOI: 10.1097/prs.0000000000013638
-- 事实: 回顾性队列，133 例取假体同期做乳房上提，平均随访 42.5 个月。按 MRI 上腺体与假体厚度之比分组：单纯上提 71 例并发症 14%，加自体脂肪移植（AFG）62 例 17.7%，吸烟与单侧脂肪超 280 毫升是危险因素。
-- 点评: 创新点：用 MRI 量腺体还剩多少来决定只做上提还是加脂肪，并第一次把脂肪量和并发症挂上钩。意义：取假体后松垂是门诊最常问的事，这组说明多数人不必再放新假体；脂肪打太多反而添硬结，摸到包块先查再定。
+- 事实: 回顾性队列，133 例取假体同期做乳房上提，平均随访 42.5 个月。按 MRI 上腺体与假体厚度之比分组：单纯上提组 71 人并发症 14%，加自体脂肪移植（AFG）组 62 人 17.7%，吸烟与单侧脂肪超 280 毫升是危险因素。
+- 点评: 创新点：用 MRI 量腺体还剩多少来决定只做上提还是加脂肪，并第一次把脂肪量和并发症挂上钩。意义：取假体后松垂是门诊最常问的事，这组说明多数人不必再放新假体；但属回顾性、非随机分组，脂肪打太多还会添硬结。
 - English: This retrospective cohort of 133 patients (mean age 48.6 years, follow-up 42.5 ± 12.7 months) had mastopexy-based reshaping at the time of implant removal, with mastopexy alone or hybrid mastopexy plus autologous fat grafting (AFG) chosen from the ratio of glandular to implant thickness on MRI. At least one complication occurred in 14% of the 71 mastopexy patients and 17.7% of the 62 hybrid patients, and palpable lumps were more frequent with grafting (9.6% vs 1.4%, p = 0.031). Smoking predicted complications (p < 0.001), and fat grafting above 280 cc per breast was associated with both clinical complications (p = 0.015) and radiologic findings (p = 0.001). The novelty is using an MRI measure of remaining glandular reserve to decide whether a lift alone will do, and putting a volume ceiling on the fat. For the many patients who ask what happens after explantation, it supports reshaping without a new implant in most cases, while warning that large fat volumes buy lumps. Palpable lumps after grafting are common enough that they should be expected and investigated rather than assumed to be something worse.
 - Permalink: https://wangmd-cn.com/#2026-12-06-pmid-43111413
 
