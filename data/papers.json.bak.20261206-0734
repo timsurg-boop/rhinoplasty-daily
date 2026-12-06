@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-05",
+  "updated": "2026-12-05T07:35:16+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-28..12-05；七科检索：鼻整形 4 条（1 条会议摘要无摘要、1 条 12-02 已评、1 条护理质性研究、1 条 11-30 已评），亚洲人隆鼻 7 日内 0 条（回溯到 05-19 取未评点者），拉皮 3 条（12-03 已出深镇静，隔日不连；取 12-02 minilift 范围综述），隆胸 1 条（乳房再造，超口径不取），PRP 7 条（骨科、运动医学、口腔正畸，无整形皮肤毛发创面相关，不取），颅骨修复 2 条（12-04 已出 SSI 全国调查，另 1 条为个案），小阴唇整形 0 条。第 3 条轮换：12-04 颅骨修复 → 按序小阴唇（0）→ 拉皮。7 日内鼻整形无新增，补收 06-18 睡眠呼吸荟萃、06-16 鼻中隔 CT 两篇未评点旧稿。",
+  "items": [
+    {
+      "id": "2026-12-05-pmid-42314704",
+      "pmid": "42314704",
+      "doi": "10.1055/a-2891-4516",
+      "journal": "Facial Plastic Surgery",
+      "title": "Impact of Functional Rhinoplasty on Sleep-Disordered Breathing: A Systematic Review and Meta-Analysis (systematic review)",
+      "tags": [
+        "鼻整形",
+        "功能鼻整形",
+        "睡眠呼吸障碍",
+        "系统综述",
+        "荟萃分析"
+      ],
+      "fact_zh": "系统综述与荟萃分析，纳入 8 项研究 27 个队列、1192 名睡眠呼吸障碍成人。功能性鼻整形后鼻塞评分（NOSE）标准化均数差 -4.99，日间嗜睡（ESS）-1.09，睡眠质量（PSQI）-0.74。",
+      "take_zh": "创新点：第一次把「做鼻子能不能改善打呼噜」的零散证据合并成量化结果，鼻塞改善很大、睡眠指标只算中等。意义：可当作减鼾的辅助手段，不能替代睡眠呼吸暂停的正规治疗；异质性高、以观察性研究为主，效应量可能偏乐观。",
+      "scene_zh": "患者问做完鼻子能不能不打呼噜，我说鼻塞能通开一大截，打呼噜可能轻一些，真要治睡眠呼吸暂停还得去睡眠科，别指望一台鼻子手术解决。",
+      "fact_en": "This PRISMA 2020 systematic review and random-effects meta-analysis (PROSPERO CRD420251168358) pooled eight studies with 27 cohorts and 1,192 adults with sleep-disordered breathing who underwent functional rhinoplasty or septorhinoplasty. Nasal obstruction improved substantially (Nasal Obstruction Symptom Evaluation standardized mean difference -4.99; 95% CI -9.12 to -0.85), daytime sleepiness moderately (Epworth Sleepiness Scale -1.09; -2.33 to 0.15), global sleep disturbance moderately (Pittsburgh Sleep Quality Index -0.74; -1.21 to -0.26) and functional status slightly (Functional Outcomes of Sleep Questionnaire-10 0.41; 0.16 to 0.65). Heterogeneity was substantial and small-study effects were detected.",
+      "take_en": "The novelty is putting a number, in one pooled estimate, on how much of the benefit lands on breathing versus on sleep itself: nasal obstruction improves far more than sleepiness does. That supports functional rhinoplasty as an adjunct in selected patients, not as a treatment for sleep apnea. With high heterogeneity, mostly observational data and signs of small-study effects, the pooled effects are probably optimistic.",
+      "first_author": "Ang LF",
+      "first_affil": "Lee Kong Chian School of Medicine, Nanyang Technological University, Department of Biomedical Science and Chinese Medicine, Singapore, Singapore"
+    },
+    {
+      "id": "2026-12-05-pmid-42303768",
+      "pmid": "42303768",
+      "doi": "10.1007/s00266-026-06019-3",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Optimizing the Septal Donor Site in Asian Rhinoplasty: A Computed Tomography-Based Simulation of the Bony-Cartilaginous Unit and Skull Base Safety",
+      "tags": [
+        "鼻整形",
+        "亚洲人隆鼻",
+        "鼻中隔",
+        "移植物",
+        "颅底安全"
+      ],
+      "fact_zh": "回顾 116 名亚洲成人的鼻部 CT（男 60、女 56），按保留 10 毫米 L 形支撑的模板做虚拟切取。可切取鼻中隔软骨平均 461.5 平方毫米，女性小于男性；连筛骨垂直板与犁骨一起取，移植物量增 2.21 倍，颅底角平均 123.6 度。",
+      "take_zh": "创新点：把「鼻中隔够不够用」变成能量出来的数字，并给出骨软骨复合单位的安全角度与距离。意义：亚洲人皮肤厚、要强支撑，女性常不够；复合切取能少取一条肋软骨，但这是回顾性 CT 模拟，真实切取量和并发症还得临床验证。",
+      "scene_zh": "患者一听取肋软骨就害怕，我说先把鼻中隔连上面那层薄骨一起取，多数人够用；女性鼻中隔偏小，得先看 CT 量一量再定。",
+      "fact_en": "This retrospective computed tomography study simulated a standardized septal harvest that preserves a 10-mm L-strut in 116 Asian adults (60 men, 56 women). Harvestable septal cartilage averaged 461.5 mm2 and was significantly smaller in women than in men. Taking the septum as a composite bony-cartilaginous unit (cartilage, perpendicular plate of the ethmoid and vomer) raised graft availability 2.21-fold, with safety landmarks of a 123.6-degree mean skull base angle, 48.9 mm from the anterior nasal spine to the cribriform plate and 54.3 mm to the anterior sphenoid wall.",
+      "take_en": "The novelty is turning \"is the septum enough?\" into measurable numbers and defining safe osteotomy landmarks for harvesting the bony-cartilaginous unit. For Asian patients with thick skin and high structural demands, and especially for women with a small septum, it offers a local reserve that can spare a rib harvest. This is radiographic simulation only (level III evidence), so real yields and complications still need clinical confirmation.",
+      "first_author": "Nguyen CD",
+      "first_affil": "Department of Postgraduate Training, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+    },
+    {
+      "id": "2026-12-05-pmid-43127082",
+      "pmid": "43127082",
+      "doi": "10.1007/s00266-026-06455-1",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "What is a Minilift? A Scoping Review of a Shifting Term and an Anatomical Reporting Framework for Short-scar Facelift Procedures (scoping review)",
+      "tags": [
+        "面部提升",
+        "拉皮",
+        "短疤拉皮",
+        "术语",
+        "范围综述"
+      ],
+      "fact_zh": "范围综述（PRISMA-ScR 指引），纳入 1970 至 2026 年 78 篇文献，按解剖平面把短疤拉皮分成四型。49 篇能分类的文献中 39 篇（80%）属 I–II 型；13 篇自称「mini」的技术横跨 I–IV 型，分布与整体接近。",
+      "take_zh": "创新点：第一次证明「minilift」用了五十年仍没有统一定义，不同年代指的不是同一种手术。意义：患者问小拉皮时不能直接报价，要说清切口多长、有没有处理 SMAS、放不放韧带、脖子做不做；这四项写清楚，两台手术才比得了。",
+      "scene_zh": "患者问小拉皮是不是比大拉皮便宜一半，我说这词没统一意思，切多长、拉哪一层、脖子做不做，差出来的是整套手术。",
+      "fact_en": "This PRISMA-ScR scoping review covered 78 publications from 1970 to 2026 and classified short-scar facelift techniques by anatomical plane into four types. Of 49 classifiable publications, 39 (80%) were Types I-II. The 13 publications that applied \"mini\" to their own technique spanned Types I-IV in a distribution similar to the whole corpus, so the label did not select a narrower anatomical group, and it has even been used for deep-plane dissection.",
+      "take_en": "The novelty is showing that \"minilift\" has carried no consistent meaning for five decades and names different operations in different eras. For consent and comparison the authors propose reporting short-scar facelifts by anatomical type, SMAS management, retaining ligament release and neck treatment. Until that is routine, a quoted price or recovery time for a \"minilift\" is comparing unlike procedures. The framework itself is preliminary and awaits external validation.",
+      "first_author": "Bosch A",
+      "first_affil": "Plastic and Reconstructive Surgery, Clinica Dabos, c/Laforja 33, bajos, 08006, Barcelona, Spain. dr.albertbosch@gmail.com"
+    }
+  ]
+}

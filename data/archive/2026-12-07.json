@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-07",
+  "updated": "2026-12-07T07:33:34+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-11-30..12-07；七科检索：鼻整形 7 条（4 条 12-02/12-04 已评、1 条会议摘要无摘要、1 条护理质性研究、1 条 3D 打印器械架预印本，无可取新增）、亚洲人隆鼻 7 日内 0 条（30 日窗口亦仅 1 条 11-13 已评）、拉皮 4 条（12-03、12-05 已评，另 1 条无摘要）、隆胸 2 条（1 条乳房再造、1 条影像综述，超口径不取）、PRP 7 条（骨科、运动医学、口腔正畸、检验方法，仅 1 条瘢痕相关取用）、颅骨修复 2 条（12-04 已出 SSI 调查，另 1 条个案）、小阴唇整形 0 条。第 3 条轮换：12-06 隆胸 → 按序 PRP。本期鼻科两条为回溯补收未评点稿：09-14 亚洲鼻小柱基底软组织瓣、11-27 功能鼻手术客观与主观指标系统综述。",
+  "items": [
+    {
+      "id": "2026-12-07-pmid-42741784",
+      "pmid": "42741784",
+      "doi": "10.1097/gox.0000000000008078",
+      "journal": "Plastic and Reconstructive Surgery Global Open",
+      "title": "Fusion Sling-Superficial Orbicularis Oris Nasalis Composite Flap: A Soft-tissue Suspension Technique for Columellar Base Augmentation in Asian Rhinoplasty",
+      "tags": [
+        "鼻整形",
+        "亚洲人隆鼻",
+        "鼻小柱基底",
+        "鼻唇角",
+        "软组织瓣"
+      ],
+      "fact_zh": "2022–2025 年 214 例亚洲人隆鼻连续病例（179 例初鼻）用融合吊索—口轮匝肌鼻肌浅层复合瓣（FSCF）抬鼻小柱基底；鼻唇角由 93.4 度增至 101.0 度，基底前移 1.9 毫米，随访 12.4 个月。",
+      "take_zh": "创新点：不垫硬支架，把上唇的筋膜肌肉提起悬吊，8–10 毫米的瓣挂在鼻中隔延伸移植物上，上唇照样能动。意义：鼻唇角过锐、鼻前棘不足者多一条软组织路；但单中心连续病例、无对照，1.9 毫米与测量误差同量级，长期回落没数据。",
+      "scene_zh": "患者问鼻唇角太锐、笑起来上唇发紧能不能只垫点东西，我说可以不垫硬的，把上唇那层软组织提起来吊住。",
+      "fact_en": "Between 2022 and 2025, 214 consecutive Asian rhinoplasty patients (179 primary) had columellar base augmentation with a fusion sling-superficial orbicularis oris nasalis composite flap (FSCF), an 8- to 10-mm fasciomuscular flap suspended on a caudal septal soft hinge or septal extension graft. The nasolabial angle rose from 93.4 to 101.0 degrees, columellar base projection increased by 1.9 mm, and mean follow-up was 12.4 months.",
+      "take_en": "The novelty is soft-tissue suspension instead of rigid structural grafting, which keeps the upper lip mobile. The limit is design: single-center consecutive cases without a control group, and the 1.9-mm gain is close to three-dimensional measurement error, with no data on late relapse.",
+      "first_author": "Nakai T",
+      "first_affil": "WOM Clinic Ginza, Tokyo, Japan."
+    },
+    {
+      "id": "2026-12-07-pmid-43100225",
+      "pmid": "43100225",
+      "doi": "10.1017/s0022215126106586",
+      "journal": "The Journal of Laryngology & Otology",
+      "title": "Correlations of objective and subjective outcomes following functional nasal surgery: a systematic review and practical guide to clinical implementation",
+      "tags": [
+        "鼻整形",
+        "功能鼻整形",
+        "鼻中隔",
+        "患者自评量表",
+        "系统综述"
+      ],
+      "fact_zh": "系统综述纳入 58 项研究，把功能鼻手术前后的客观气流指标与自评量表逐项配对：鼻中隔术后呼气峰鼻吸气流速（PNIF）与鼻塞量表（NOSE）相关 r = −0.73，功能鼻手术成功率低至 43%。",
+      "take_zh": "创新点：把客观气流测法与自评量表逐项对上，给出能用的选择：鼻中隔术后用 PNIF，自评用 NOSE。意义：门诊里「能通多少」有两个能对齐的刻度；但相关系数是群体层面，58 项研究以鼻中隔与下鼻甲为主，预测不了某个病人。",
+      "scene_zh": "患者问做完鼻子通气能好多少，我说先别凭感觉，术前术后各吹一次 PNIF、各填一次 NOSE，两套数放一起看。",
+      "fact_en": "This systematic review pooled 58 studies reporting both objective airflow measures and patient-reported outcome measures before and after functional nasal surgery. After septoplasty, peak nasal inspiratory flow (PNIF) correlated with the Nasal Obstruction Symptom Evaluation (NOSE) scale at r = -0.73, and reported success rates for functional nasal surgery went as low as 43%.",
+      "take_en": "The novelty is pairing each objective measure with the patient-reported scale it actually tracks, which gives a rule clinicians can use: PNIF after septoplasty, NOSE as the preferred questionnaire. The limit is scope: the 58 studies are mainly septoplasty and turbinate surgery, and group-level correlations cannot predict one patient's result.",
+      "first_author": "Russell J",
+      "first_affil": "Department of ENT/Rhinology, Charing Cross Hospital, Imperial College London Faculty of Medicine, UK."
+    },
+    {
+      "id": "2026-12-07-pmid-43143595",
+      "pmid": "43143595",
+      "doi": "10.4103/aam.aam_609_26",
+      "journal": "Annals of African Medicine",
+      "title": "Efficacy and Tolerability of Intralesional Triamcinolone with Platelet-rich Plasma Versus Intralesional Triamcinolone in Keloids and Hypertrophic Scars: A Randomized Study",
+      "tags": [
+        "PRP",
+        "瘢痕",
+        "瘢痕疙瘩",
+        "注射治疗",
+        "随机对照"
+      ],
+      "fact_zh": "前瞻随机对照，入组 34 例瘢痕疙瘩与增生性瘢痕（原文写每组 16 例），分曲安奈德加富血小板血浆（PRP）组与单用曲安奈德组，每 21 天一次共 5 次；温哥华瘢痕量表总分改善 72.6% 对 48.9%。",
+      "take_zh": "创新点：把 PRP 当激素的搭档而非替代品，激素照打，靠它压低不良反应。意义：打瘢痕怕打凹、掉色、冒血丝，联合组这几项更少，评分也降得更多；但只有 34 例、单中心、随访 135 天，原文例数与分组数对不上，复发无数据。",
+      "scene_zh": "患者问打疤痕针会不会打凹、掉色，我说单打激素有这风险，加上自己的血小板血浆能少一些，代价是多跑几趟、费用更高。",
+      "fact_en": "In this prospective randomized trial, 34 patients with keloids or hypertrophic scars were assigned to intralesional triamcinolone plus platelet-rich plasma (PRP) or triamcinolone alone, with five sessions 21 days apart; the paper states 16 patients per arm, which does not add up to 34. Total Vancouver Scar Scale scores improved by 72.6% versus 48.9%.",
+      "take_en": "The novelty is casting PRP as a partner to steroid injection rather than a replacement, so the steroid still does the work while hypopigmentation, telangiectasia and dermal atrophy become less frequent. The limit is design: only 34 patients at a single center, follow-up to day 135, an internally inconsistent sample size, and no recurrence data.",
+      "first_author": "Patil K",
+      "first_affil": "Department of Dermatology, Krishna Institute of Medical Sciences, Krishna Vishwa Vidyapeeth, Satara, Maharashtra, India."
+    }
+  ]
+}
