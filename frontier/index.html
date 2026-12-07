@@ -8,6 +8,12 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
 main{max-width:700px;margin:0 auto;padding:52px 26px 88px}
+.secbanner{display:flex;gap:18px;align-items:center;margin:22px 0 6px;padding:14px 16px;border:1px solid #e6e2da;border-radius:14px;background:#fffdfa}
+.secbanner img{width:34%;max-width:260px;height:auto;border-radius:10px;flex:0 0 34%}
+.secbanner div{font-size:13.5px;line-height:1.75;color:#3a3a36}
+.secbanner b{display:block;font-size:15px;color:#1a1a1a;margin-bottom:4px}
+.secbanner span{color:#75736d;font-size:12px}
+@media(max-width:560px){.secbanner{flex-direction:column}.secbanner img{width:100%;max-width:none;flex:none}}
 a{color:var(--accent)}
 .top{font-size:13px;color:var(--muted);margin-bottom:34px}
 .top a{color:var(--muted);text-decoration:none;margin-right:16px}
@@ -42,6 +48,10 @@ ul.idx .e{display:block;font:13px/1.55 Georgia,"Times New Roman",serif;color:#8a
 </style></head><body><main>
 <div class="top"><a href="/">鼻整形文献评点</a><a href="/brand/index.html">医生资料</a></div>
 <h1>科学前沿</h1>
+<section class="secbanner">
+  <img src="/brand/img/hero/nasal-anatomy.jpg" alt="鼻部矢状剖面解剖示意：鼻根、鼻背、鼻尖、鼻中隔、大翼软骨" width="1200" height="1042" loading="lazy">
+  <div><b>先看清结构，再读结论</b>这一栏读的是别人做的研究；判断它跟我们有没有关系，还得回到这张解剖图。<br><span>矢状剖面示意 · 王艇医生绘</span></div>
+</section>
 <div class="meta">从 Nature、Cell 这类杂志里挑有意思的论文，每两三天一篇 · 已发 13 期</div>
 <p class="lead">只挑读着有意思的，不限学科。写清楚三件事：发现了什么，怎么发现的，跟我有什么关系。数字和结论都能回到原文。</p>
 <p class="en lead-en" lang="en">One interesting paper from Nature, Cell and the like, every two or three days. Each issue says what was found, how it was found, and why it matters. Every figure and conclusion traces back to the original paper.</p>

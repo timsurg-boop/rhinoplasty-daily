@@ -101,7 +101,22 @@ code{background:#efece5;padding:1px 5px;border-radius:4px;font-size:13px}
 .hero .links{font-size:13px}
 .hero .links a{color:var(--accent);text-decoration:none;margin-right:16px}
 @media(max-width:560px){.hero{flex-direction:column;gap:12px}.hero .pos{font-size:13px}}
+.banner{display:flex;gap:22px;align-items:center;margin:26px 0 8px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#fdfcf9}
+.banner img{width:38%;max-width:340px;height:auto;border-radius:10px;flex:0 0 38%}
+.banner .btext{font-size:14px;line-height:1.85;color:#3a3a36}
+.banner .btext b{display:block;font-size:17px;color:var(--ink);margin-bottom:6px}
+.banner .btext span{color:var(--muted);font-size:12px}
+@media(max-width:560px){.banner{flex-direction:column}.banner img{width:100%;max-width:none;flex:none}}
 """
+
+BANNER = """<section class="banner">
+  <img src="/brand/img/hero/nasal-anatomy.jpg" alt="鼻部矢状剖面解剖示意：鼻根 Radix、鼻背 Dorsal、鼻尖 Tip、鼻中隔 Septum、大翼软骨 LLC" width="1200" height="1042" loading="lazy">
+  <div class="btext">
+    <b>先把解剖看清，再谈形态</b>
+    鼻根、鼻背、鼻尖、鼻中隔、大翼软骨——五个位置，决定了鼻子的高度、长度、角度和支撑。所有术式都从这里出发，所有争议也都回到这里。
+    <br><span>矢状剖面示意 · 王艇医生绘</span>
+  </div>
+</section>"""
 
 HERO = """<section class="hero">
   <img src="brand/avatar.jpg" alt="王艇医生" width="88" height="88" loading="lazy">
@@ -112,7 +127,7 @@ HERO = """<section class="hero">
     <div class="chips"><span class="chip">鼻修复</span><span class="chip">肋软骨鼻综合</span><span class="chip">鼻中隔延长</span><span class="chip">耳软骨鼻尖</span><span class="chip">驼峰鼻矫正</span><span class="chip">面部提升</span></div>
     <div class="links"><a href="/brand/index.html">医生资料与价格区间 →</a><a href="/brand/patient.html">患者版说明</a><a href="/frontier/">科学前沿 · 读论文 →</a><a href="/manual/">鼻整形手册 · 全文 →</a></div>
   </div>
-</section>"""
+</section>""" + BANNER
 
 
 def load_current():
