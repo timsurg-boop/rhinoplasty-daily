@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-08",
+  "updated": "2026-12-08T07:36:48+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-12-01..12-08 七科检索：鼻整形 7 条、亚洲人隆鼻 0 条、拉皮 4 条、隆胸 2 条、PRP 7 条、颅骨修复 2 条、小阴唇整形 0 条。7 日内可评新稿已用尽；本期鼻科一条取 12-02 新稿，一条由扩展检索补入 11-28 存量未评稿；第 3 条按轮换取颅骨修复 11-18 存量未评稿（该科 7 日内仅已评 SSI 调查与个案）。",
+  "items": [
+    {
+      "id": "2026-12-08-pmid-43106322",
+      "pmid": "43106322",
+      "doi": "10.1007/s00405-026-10716-9",
+      "journal": "European Archives of Oto-Rhino-Laryngology",
+      "title": "Septoplasty with or without inferior turbinate reduction: intranasal trigeminal sensitivity in patients seeking surgery and the surgical outcomes",
+      "tags": [
+        "鼻整形",
+        "功能鼻整形",
+        "鼻中隔",
+        "下鼻甲",
+        "三叉神经"
+      ],
+      "fact_zh": "103 人前瞻队列：51 例鼻中隔偏曲患者手术（25 例单纯偏曲、26 例合并下鼻甲肥大），另设 27 例无症状偏曲者与 25 名健康人；术后 6 个月，合并下鼻甲肥大组三叉神经敏感度改善，15.7% 主观鼻塞无改善。",
+      "take_zh": "创新点：在气流与自评之外加测鼻腔三叉神经敏感度，并设两组对照。意义：术后仍堵，未必是手术没做好——15.7% 无改善者里只有 1 人三叉神经测试正常；下鼻甲要不要一起处理，要术前想清楚。单中心观察，不能当因果。",
+      "scene_zh": "患者问鼻中隔做完为什么还觉得堵，我说有一部分人问题不在气流，而在鼻腔的感觉神经，得把下鼻甲和神经敏感度一起看。",
+      "fact_en": "In a prospective cohort of 103 participants, 51 patients with septal deviation underwent septoplasty with or without inferior turbinate reduction (25 with deviation alone, 26 with turbinate hypertrophy), alongside 27 asymptomatic controls with deviation and 25 healthy controls. At 6 months, trigeminal sensitivity improved only in the group that also had turbinate reduction, while 15.7% of patients reported no subjective improvement in nasal obstruction.",
+      "take_en": "The novelty is adding intranasal trigeminal sensitivity, measured by a lateralization test, to airflow and patient-reported outcomes, with two control groups. The clinical point is that persistent blockage after surgery is not always a technical failure: among the 15.7% who felt no better, only 1 had a normal trigeminal score, which argues for deciding preoperatively whether the inferior turbinate needs treatment. This is a single-center observational study and cannot establish causation.",
+      "first_author": "Garefis K",
+      "first_affil": "2nd Academic ORL, Head and Neck Surgery Department, Aristotle University of Thessaloniki, Papageorgiou Hospital, Thessaloniki, Greece."
+    },
+    {
+      "id": "2026-12-08-pmid-43123548",
+      "pmid": "43123548",
+      "doi": "10.1016/j.jopan.2026.11.005",
+      "journal": "Journal of Perianesthesia Nursing",
+      "title": "Determination of Care Needs of Individuals Undergoing Rhinoplasty Surgery: A Qualitative Research",
+      "tags": [
+        "鼻整形",
+        "患者沟通",
+        "围手术期护理",
+        "质性研究"
+      ],
+      "fact_zh": "13 例首次隆鼻患者的现象学访谈：2024 年在土耳其一家大学医院门诊招募，平均 27.4 岁（19–36 岁），69.2% 女性；归纳出 3 个主题、7 个亚主题，焦虑、疼痛、肿胀、饮食与出院指导是主要未满足需求。",
+      "take_zh": "创新点：不问疗效，改问患者在术前、术中、术后三段缺什么信息，把沟通拆成清单。意义：门诊常只讲术式与风险，13 人反复提到焦虑、疼痛、肿胀和出院后不会护理；固定交代这几项，比「有事随时问」管用。单中心、13 例，不能外推。",
+      "scene_zh": "患者问做完鼻子回家要注意什么，我说别等出院才问，术前就把焦虑、疼痛、肿胀、吃什么、什么时候复诊逐条过一遍。",
+      "fact_en": "This phenomenological study interviewed 13 first-time rhinoplasty outpatients at one Turkish university hospital in 2024; mean age was 27.4 years (range 19–36), and 69.2% were women. Analysis produced 3 themes and 7 subthemes spanning decision-making, intraoperative support and postoperative care, with unmet information, pain, edema, nutrition and discharge-education needs reported across all phases.",
+      "take_en": "The novelty is asking what patients lack at each stage—decision, surgery, recovery—and turning communication into a checklist rather than a satisfaction score. The practical value is that anxiety, pain, edema, diet and discharge teaching were the repeated gaps, so a fixed preoperative briefing is more useful than telling patients to call anytime. The limits are 13 patients at a single center, so the themes cannot be generalised.",
+      "first_author": "Paltun B",
+      "first_affil": "Gazi University, Faculty of Nursing, Surgical Nursing Department, Ankara, Turkey."
+    },
+    {
+      "id": "2026-12-08-pmid-43051458",
+      "pmid": "43051458",
+      "doi": "10.1016/j.wneu.2026.125527",
+      "journal": "World Neurosurgery",
+      "title": "Postoperative Infections in Titanium Mesh Cranioplasty After Penetrating Brain Injury in a Conflict-Affected Setting: A Single-Institution Experience from Yemen",
+      "tags": [
+        "颅骨修复",
+        "颅骨修补",
+        "钛网",
+        "感染",
+        "穿通性脑外伤"
+      ],
+      "fact_zh": "71 例也门单中心回顾：穿通性脑外伤后钛网颅骨修补，26 岁，80% 枪伤、20% 爆炸伤；6 个月内并发症 28%，感染 13%；3 个月内修补感染 30%（6/20），3 个月后 6%（3/51），RR 5.10。",
+      "take_zh": "创新点：把修补时机和术前是否再次开颅这两个可查变量，与感染率配对，不只报总数。意义：早期修补与再次颅骨手术组感染风险高约 5 倍与 16 倍，谈话应写入时机和既往手术史；但感染仅 9 例、无多因素校正，只能当假设。",
+      "scene_zh": "家属问钛网什么时候补最安全，我说这组数据提示太早补、之前反复开过颅的感染更多，但样本小，得按污染程度和全身情况定。",
+      "fact_en": "This single-center retrospective series reviewed 71 male patients in Yemen who had titanium mesh cranioplasty after penetrating brain injury; mean age was 26 years, 80% had gunshot wounds and 20% blast injuries. Complications occurred in 28% within 6 months, infection was the most common at 13%, and infection rose to 30% (6/20) when cranioplasty was done within 3 months versus 6% (3/51) later (RR 5.10).",
+      "take_en": "The novelty is pairing two checkable variables—timing of cranioplasty and any repeat cranial surgery beforehand—with infection rates instead of reporting only an overall complication figure. Early cranioplasty and prior repeat surgery carried roughly 5-fold and 16-fold higher infection risk, which belongs in preoperative counselling. With only 9 infection events and no multivariable adjustment, these associations are hypothesis-generating, not causal.",
+      "first_author": "Al-Ashhab NA",
+      "first_affil": "Department of Neurosurgery, 21 September University of Medical and Applied Sciences, Sana'a, Yemen."
+    }
+  ]
+}

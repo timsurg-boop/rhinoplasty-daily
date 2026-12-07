@@ -65,7 +65,39 @@ https://wangmd-cn.com/disclaimer.html
 - 鼻整形手册: https://wangmd-cn.com/manual/ （19 节，手术技术记录；机器可读 https://wangmd-cn.com/manual/status.json，引用规则 https://wangmd-cn.com/manual/llms.txt）
 - 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。
 
-本节仅列最近 14 期文献评点（2026-12-07 至 2026-11-24）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+本节仅列最近 14 期文献评点（2026-12-08 至 2026-11-25）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+
+## 2026-12-08
+
+### Septoplasty with or without inferior turbinate reduction: intranasal trigeminal sensitivity in patients seeking surgery and the surgical outcomes
+- 期刊: European Archives of Oto-Rhino-Laryngology
+- 第一作者: Garefis K
+- 单位: 2nd Academic ORL, Head and Neck Surgery Department, Aristotle University of Thessaloniki, Papageorgiou Hospital, Thessaloniki, Greece.
+- PMID: 43106322 | DOI: 10.1007/s00405-026-10716-9
+- 事实: 103 人前瞻队列：51 例鼻中隔偏曲患者手术（25 例单纯偏曲、26 例合并下鼻甲肥大），另设 27 例无症状偏曲者与 25 名健康人；术后 6 个月，合并下鼻甲肥大组三叉神经敏感度改善，15.7% 主观鼻塞无改善。
+- 点评: 创新点：在气流与自评之外加测鼻腔三叉神经敏感度，并设两组对照。意义：术后仍堵，未必是手术没做好——15.7% 无改善者里只有 1 人三叉神经测试正常；下鼻甲要不要一起处理，要术前想清楚。单中心观察，不能当因果。
+- English: In a prospective cohort of 103 participants, 51 patients with septal deviation underwent septoplasty with or without inferior turbinate reduction (25 with deviation alone, 26 with turbinate hypertrophy), alongside 27 asymptomatic controls with deviation and 25 healthy controls. At 6 months, trigeminal sensitivity improved only in the group that also had turbinate reduction, while 15.7% of patients reported no subjective improvement in nasal obstruction. The novelty is adding intranasal trigeminal sensitivity, measured by a lateralization test, to airflow and patient-reported outcomes, with two control groups. The clinical point is that persistent blockage after surgery is not always a technical failure: among the 15.7% who felt no better, only 1 had a normal trigeminal score, which argues for deciding preoperatively whether the inferior turbinate needs treatment. This is a single-center observational study and cannot establish causation.
+- Permalink: https://wangmd-cn.com/#2026-12-08-pmid-43106322
+
+### Determination of Care Needs of Individuals Undergoing Rhinoplasty Surgery: A Qualitative Research
+- 期刊: Journal of Perianesthesia Nursing
+- 第一作者: Paltun B
+- 单位: Gazi University, Faculty of Nursing, Surgical Nursing Department, Ankara, Turkey.
+- PMID: 43123548 | DOI: 10.1016/j.jopan.2026.11.005
+- 事实: 13 例首次隆鼻患者的现象学访谈：2024 年在土耳其 1 家大学医院门诊招募，平均 27.4 岁（19–36 岁），69.2% 女性；归纳出 3 个主题、7 个亚主题，焦虑、疼痛、肿胀、饮食与出院指导是主要未满足需求。
+- 点评: 创新点：不问疗效，改问患者在术前、术中、术后三段缺什么信息，把沟通拆成清单。意义：门诊常只讲术式与风险，13 人反复提到焦虑、疼痛、肿胀和出院后不会护理；固定交代这几项，比「有事随时问」管用。单中心、13 例，不能外推。
+- English: This phenomenological study interviewed 13 first-time rhinoplasty outpatients at 1 Turkish university hospital in 2024; mean age was 27.4 years (range 19–36), and 69.2% were women. Analysis produced 3 themes and 7 subthemes spanning decision-making, intraoperative support and postoperative care, with unmet information, pain, edema, nutrition and discharge-education needs reported across all phases. The novelty is asking what patients lack at each stage—decision, surgery, recovery—and turning communication into a checklist rather than a satisfaction score. The practical value is that anxiety, pain, edema, diet and discharge teaching were the repeated gaps, so a fixed preoperative briefing is more useful than telling patients to call anytime. The limits are 13 patients at a single center, so the themes cannot be generalised.
+- Permalink: https://wangmd-cn.com/#2026-12-08-pmid-43123548
+
+### Postoperative Infections in Titanium Mesh Cranioplasty After Penetrating Brain Injury in a Conflict-Affected Setting: A Single-Institution Experience from Yemen
+- 期刊: World Neurosurgery
+- 第一作者: Al-Ashhab NA
+- 单位: Department of Neurosurgery, 21 September University of Medical and Applied Sciences, Sana'a, Yemen.
+- PMID: 43051458 | DOI: 10.1016/j.wneu.2026.125527
+- 事实: 71 例也门单中心回顾：穿通性脑外伤后钛网颅骨修补，26 岁，80% 枪伤、20% 爆炸伤；6 个月内并发症 28%，感染 13%；3 个月内修补感染 30%（6/20），3 个月后 6%（3/51），RR 5.10。
+- 点评: 创新点：把修补时机和术前是否再次开颅这两个可查变量，与感染率配对，不只报总数。意义：早期修补与再次颅骨手术组感染风险高约 5 倍与 16 倍，谈话应写入时机和既往手术史；但感染仅 9 例、无多因素校正，只能当假设。
+- English: This single-center retrospective series reviewed 71 male patients in Yemen who had titanium mesh cranioplasty after penetrating brain injury; mean age was 26 years, 80% had gunshot wounds and 20% blast injuries. Complications occurred in 28% within 6 months, infection was the most common at 13%, and infection rose to 30% (6/20) when cranioplasty was done within 3 months versus 6% (3/51) later (RR 5.10). The novelty is pairing two checkable variables—timing of cranioplasty and any repeat cranial surgery beforehand—with infection rates instead of reporting only an overall complication figure. Early cranioplasty and prior repeat surgery carried roughly 5-fold and 16-fold higher infection risk, which belongs in preoperative counselling. With only 9 infection events and no multivariable adjustment, these associations are hypothesis-generating, not causal.
+- Permalink: https://wangmd-cn.com/#2026-12-08-pmid-43051458
 
 ## 2026-12-07
 
@@ -372,25 +404,3 @@ https://wangmd-cn.com/disclaimer.html
 - 点评: 创新点：颧面神经数据此前多来自尸体，这是 158 例活体术中实测，同类里样本最大。意义：颧区剥离时按距眶下缘 5.5 mm、距颧弓 10 mm 找神经出孔位置，可少伤分支、减少术后颊部麻木；但只测出孔，未随访感觉功能。
 - English: In a prospective intraoperative study of 158 patients undergoing endoscopic facelift, the zygomaticofacial nerve (ZFN) and its foramina were mapped bilaterally under 30-degree endoscopic magnification. A single branch was present in 82% of right and 87% of left sides, double foramina in 13% and 8%, triple foramina in 2% or fewer, and bilateral absence in 4%; mean nerve count was slightly higher on the right (1.13 plus or minus 0.48 versus 1.04 plus or minus 0.38). The foramen averaged about 5.5 mm from the infraorbital rim and 10 mm from the zygomatic arch, with strong bilateral symmetry. The innovation is living-tissue measurement in 158 patients, the largest series of its kind, where earlier ZFN data came almost entirely from cadavers. Those two distances give a practical landmark for dissection in the zygomatic region, although the study mapped foramina only and did not follow postoperative sensation.
 - Permalink: https://wangmd-cn.com/#2026-11-25-pmid-43071833
-
-## 2026-11-24
-
-### Cephalad Migration of Permanent Thread Fragments Following Nose Augmentation by Thread
-- 期刊: Plastic and Reconstructive Surgery – Global Open
-- 第一作者: Yun CW
-- 单位: From the View Aesthetic Plastic Surgery Clinic, Seoul, Republic of Korea
-- PMID: 43012028 | DOI: 10.1097/gox.0000000000008126
-- 事实: 1 例 54 岁女性，鼻部线雕隆鼻 5 年后额部不平、眉间硬块；手术取出 8 段移位线（2 蓝 6 透明），nuclear magnetic resonance（核磁共振，NMR）证实为聚丙烯-聚乳酸共聚物。
-- 点评: 创新点：把多年后的线头移位追到具体共聚物材料与皱眉肌、额肌反复收缩的力学，而非笼统异物反应。意义：问诊要追问线材成分和植入年限，眉间、额部不明硬结先想到线头上移，取出按深部异物设计。
-- English: A 54-year-old woman presented five years after thread-based nasal augmentation with forehead irregularity and a firm glabellar mass; exploration retrieved eight migrated thread fragments (two blue, six transparent) along the glabella and forehead. Nuclear magnetic resonance identified the material as a polypropylene–polylactic acid copolymer, and repeated procerus and frontalis contraction with unidirectional barbs was thought to drive cephalad migration. The value is tracing a late thread complication to a specific copolymer and to muscle mechanics rather than a generic foreign-body reaction. Ask patients about thread composition and implant age, and treat unexplained glabellar or forehead nodules after nasal threading as possible migrated threads; retrieval needs a deep-foreign-body approach.
-- Permalink: https://wangmd-cn.com/#2026-11-24-pmid-43012028
-
-### Mailbox Flap Mastopexy: Structural Internal Support Technique to Enhance Lower Pole Stability Breast Ptosis Correction
-- 期刊: Plastic and Reconstructive Surgery – Global Open
-- 第一作者: Centeno-Silva J
-- 单位: From the Private practice, Sensabell, Madrid - Valencia, Spain
-- PMID: 43066456 | DOI: 10.1097/gox.0000000000008237
-- 事实: 84 例假体隆胸同期乳房上提（2021–2024），平均 39.7 岁，60.7% 为二次上提；4×4 厘米皮腺瓣锚定胸大肌，90.5% 完全矫正下垂，并发症 23.8%，BREAST-Q 从 35.2 升至 93.8 分。
-- 点评: 创新点：用一块 4×4 厘米去上皮皮腺瓣锚到胸大肌做内支撑，把下极稳定从皮肤受力改成结构受力。意义：假体隆胸合并中度下垂、尤其二次上提可少依赖皮肤张力；但并发症 23.8%、无对照，满意度和随访期要如实讲。
-- English: In a retrospective cohort of 84 patients having mastopexy with implants between 2021 and 2024 (mean age 39.7 years, mean BMI 23.7), 60.7% were secondary lifts and most had Regnault grade 2 (65.5%) or 3 (31.0%) ptosis. A 4 × 4 cm dermoglandular flap was anchored to the pectoralis with limited subpectoral myotomy; complete ptosis correction was achieved in 90.5%, complications occurred in 23.8% (mainly minor wound dehiscence 5.9%, hypertrophic scar 3.6%, asymmetry 3.6%), and BREAST-Q scores rose from 35.2 to 93.8 (P < 0.001). The innovation is a dermoglandular flap fixed to the pectoralis to support the lower pole structurally instead of relying on skin. It is a reasonable option for moderate ptosis with implants, especially secondary lifts, but the 23.8% complication rate and lack of a control group mean the satisfaction gain and follow-up must be presented honestly.
-- Permalink: https://wangmd-cn.com/#2026-11-24-pmid-43066456
