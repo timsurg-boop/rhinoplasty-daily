@@ -110,10 +110,10 @@ code{background:#efece5;padding:1px 5px;border-radius:4px;font-size:13px}
 """
 
 BANNER = """<section class="banner">
-  <img src="/brand/img/hero/nasal-anatomy.jpg" alt="鼻部矢状剖面解剖示意：鼻根 Radix、鼻背 Dorsal、鼻尖 Tip、鼻中隔 Septum、大翼软骨 LLC" width="1200" height="1042" loading="lazy">
+  <img src="/brand/img/hero/nasal-anatomy.jpg" alt="鼻部矢状剖面解剖示意：鼻根 Radix、鼻背 Dorsal、鼻尖 Tip、鼻中隔 Septum、大翼软骨 LLC、鼻小柱 Columella、小柱上唇角 CLA" width="1200" height="1042" loading="lazy">
   <div class="btext">
-    <b>鼻部的五个关键位置</b>
-    鼻根、鼻背、鼻尖、鼻中隔、大翼软骨。鼻子的高度、长度、角度和支撑，由这五个位置决定；手术设计也从这里开始。
+    <b>鼻部的七个标注位置</b>
+    鼻根、鼻背、鼻尖、鼻中隔、大翼软骨，再加上鼻小柱和小柱上唇角（CLA）。鼻子的高度、长度、角度和支撑，就由这几处决定；手术设计也从这里开始。
     <br><span>矢状剖面示意 · 王艇医生绘</span>
   </div>
 </section>"""
