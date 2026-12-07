@@ -440,6 +440,43 @@
         "The authors say the design can inspire new materials, and that is as far as the abstract goes: no specific use is named. Following the line further (this part is my inference), impact-resistant products need not chase harder material; you can build in a controlled weak point and back it with a membrane that spreads the load, so it holds when it should and cracks along a planned path when it must."
       ],
       "take_en": "The methodological novelty is measuring how strong the material is and how strong the whole egg is as two separate questions: first the calcified layer from both directions, then put shape, membrane and interface back and look at the whole egg. That is how you can say which part of the strength comes from the material and which from the structure. Note that the abstract gives conclusions and directions but no force values; for the numbers you have to go to the paper."
+    },
+    {
+      "no": 13,
+      "slug": "octopus-brain-built-outside",
+      "date": "2026-12-07",
+      "title": "章鱼的大脑，是在眼睛旁边造好再搬进去的",
+      "journal": "Science",
+      "paper_zh": "头足类大脑的扩张，由中枢神经系统之外的神经发生器官驱动",
+      "paper_en": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+      "authors": "Stock J, Hally AM, Sriworarat C, Palaganas R, Lucey J, Dolen G, Stein-O'Brien G, Albertin CB, Goff LA",
+      "pubdate": "2026-12-03",
+      "doi": "10.1126/science.aee8374",
+      "pmid": "43131373",
+      "lead": "章鱼和乌贼出生后几周，脑子能长到一千多倍；一项研究追到了这些新神经细胞的来历——它们不是在脑子里生的，而是在眼睛旁边的组织里造好，再搬进去的。",
+      "lead_en": "In the weeks after hatching, an octopus or squid brain can grow more than a thousandfold. A new study traces where the new neurons come from: they are not born in the brain, but made in tissues beside the eyes and then moved in.",
+      "body": [
+        "章鱼和乌贼从卵里孵出来的时候很小，脑子也小。接下来几周，它们的脑子能长到出生时的一千多倍。这不是慢慢长，是猛长。",
+        "脊椎动物长脑子，新生的神经细胞就在脑室壁附近产生，然后往里挪一小段。按这个印象，长脑子的「工厂」应该在脑子里。",
+        "这项研究在孵出后的乌贼和章鱼身上找神经前体细胞，找到的地方不在脑内，而在脑外的几块专门组织里。最显眼的那几块，紧挨着眼睛。",
+        "他们用空间转录组看这些组织。可以理解成：先给每个细胞标上它在哪，再看它开着哪些基因。结果里面不是清一色的一种细胞，而是混杂的一群神经干细胞和前体细胞。",
+        "接着他们追出了搬家路线。神经母细胞从这些脑外组织出发，一路迁进脑内各个叶，落脚的位置紧贴神经毡——那里是神经纤维最密的一层。",
+        "于是每个脑区里出现了有规律的排布：越早搬进来的细胞体越靠外，越晚的越靠里。这种「老在外、新在内」的层次，就是细胞不断从外面迁入留下的痕迹。",
+        "最后做功能验证：人为干扰这些脑外组织，出生后的正常神经发生就出问题。作者的结论是，这些组织对出生后长脑子既必需又够用——没有它不行，动它就能改变结果。",
+        "所以头足类长脑子的办法和脊椎动物不是一套。它们的脑是最大的无脊椎动物神经系统，而造脑的工厂在脑外，靠一批会长途搬家的细胞把新神经元送进去。作者说，这给「新生神经元怎么接进复杂大脑」提供了一个不一样的模型。"
+      ],
+      "body_en": [
+        "An octopus or squid hatches small, and its brain is small too. Over the next few weeks the brain can grow more than a thousandfold. It does not creep up; it surges.",
+        "In vertebrates, new neurons are born near the wall of the brain's fluid-filled cavities and then move a short way inward. On that picture, the factory that builds a brain should sit inside the brain.",
+        "This study went looking for neural progenitors in squid and octopus after hatching. It found them not inside the brain but in specialised tissues outside it. The most prominent of those tissues sit right next to the eyes.",
+        "The team mapped these tissues with spatial transcriptomics, which labels where each cell sits and then reads which genes it has switched on. What they found was not one uniform cell type but a mixed population of neural stem cells and progenitors.",
+        "They then traced the migration routes. Neuroblasts leave these outside-the-brain tissues and travel into individual lobes of the brain, settling next to the neuropil, the layer where nerve fibres are densest.",
+        "As a result, each brain region ends up with a regular arrangement: cell bodies that arrived early sit further out, later ones further in. That oldest-out, newest-in layering is the trace of cells continually moving in from outside.",
+        "Finally came the functional test. Interfering with these outside tissues disrupted normal neurogenesis after hatching. The authors conclude these tissues are both required and sufficient: without them it fails, and manipulating them changes the outcome.",
+        "So cephalopods build a brain on a different plan from vertebrates. They have the largest invertebrate nervous system, yet the factory sits outside the brain, and migrating cells carry new neurons in. The authors say this offers a heterodox model for how newborn neurons integrate into a complex brain."
+      ],
+      "take": "方法上的新意是把「细胞在哪」和「细胞是什么」绑在一起看：先用空间转录组给脑外那几块组织的细胞对好位置和身份，再画出迁徙路线，最后用功能实验证明这些细胞真进了脑、而且非它不可。要注意的是，摘要只给了方向性结论和「一千多倍」「几周」这两个量级，具体细胞数、时间点都没有，要用得回正文查。",
+      "take_en": "The methodological move is to tie location to identity: first use spatial transcriptomics to match position with cell type in those outside tissues, then map the migration routes, then use functional experiments to show the cells really enter the brain and are indispensable. Note that the abstract gives only the direction of the result plus two magnitudes, more than a thousandfold and a few weeks; it gives no cell counts or time points, so those need the full text."
     }
   ]
 }
