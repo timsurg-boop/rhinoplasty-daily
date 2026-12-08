@@ -307,7 +307,7 @@ def render_index(days):
 {HERO}
 <header>
   <h1>{esc(SITE_TITLE)}</h1>
-  <div class="meta">{esc(today['date'])} · 来源 {esc(today.get('source',''))} · 窗口 {esc(today.get('window',''))} · <a href="/llms.txt">llms.txt</a> · <a href="/feed.json">feed.json</a></div>
+  <div class="meta">{esc(today['date'])} · 来源 {esc(today.get('source',''))} · 窗口 {esc(today.get('window',''))} · <a href="/llms.txt">llms.txt</a> · <a href="/feed.json">feed.json</a> · 评点：王艇 · 副主任医师 · 悦星澜（大连）医疗美容门诊部</div>
   <div class="updated">最后更新：{esc(today['date'])} · 每日 3–5 条，事实与点评各一句，附 PMID/DOI</div>
   {stale_html}
 </header>
@@ -547,7 +547,7 @@ def render_archive_page(day, days=None):
 <style>{CSS}</style></head>
 <body><main>
 <header><h1>{esc(SITE_TITLE)}</h1>
-<div class="meta"><a href="/">← 最新一期</a> · {esc(day['date'])}</div></header>
+<div class="meta"><a href="/">← 最新一期</a> · {esc(day['date'])} · 评点：王艇 · 副主任医师 · 悦星澜（大连）医疗美容门诊部</div></header>
 {cards}
 <footer><p>机器可读：<code>/feed.json</code>、<code>/rss.xml</code>、<code>/llms.txt</code>。内容为文献编译与同行讨论，不构成医疗建议，详见<a href="/disclaimer.html">免责声明</a>。</p></footer>
 </main></body></html>"""

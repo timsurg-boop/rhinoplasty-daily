@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-09",
+  "updated": "2026-12-09T07:36:46+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-12-02..12-09 七科检索：鼻整形 7 条、亚洲人隆鼻 0 条、拉皮 4 条、隆胸 0 条、PRP 7 条、颅骨修复 1 条、小阴唇整形 0 条。7 日内可评的鼻科新稿已评完，本期两条改取 14 日窗内未评稿（11-26、12-01）；亚洲人隆鼻 7 日 0 条、60 日窗仅 2 条且均已发过；第 3 条按轮换取拉皮。隆胸与小阴唇整形本期 0 条，不顶替、不凑数。",
+  "items": [
+    {
+      "id": "2026-12-09-pmid-43148386",
+      "pmid": "43148386",
+      "doi": "10.1016/j.bjps.2026.11.033",
+      "journal": "Journal of Plastic, Reconstructive & Aesthetic Surgery (JPRAS)",
+      "title": "Long-term adult perspectives on appearance and nasal function after septorhinoplasty in unilateral cleft lip and palate: A historical cohort without primary nasal correction",
+      "tags": [
+        "鼻整形",
+        "唇腭裂鼻畸形",
+        "长期随访",
+        "患者报告结局",
+        "回顾性队列"
+      ],
+      "fact_zh": "单侧唇腭裂鼻畸形 67 例中 24 人应答（35.8%），术后中位 11.5 年回访：CLEFT-Q（唇腭裂专用量表）面部 59.5 分、鼻孔 46.0 分，NOSE（鼻塞评分）29.8 分；7 例（29.2%）再次手术。",
+      "take_zh": "创新点：把外观与通气分两套量表、隔 11 年以上问一遍，还报出再手术率。意义：不满集中在鼻孔形态，近三成人又上了一次台，谈「一次成型」得留余地。单中心、应答率 35.8%，不能外推。",
+      "scene_zh": "患者问唇裂的鼻子一次能不能做好，我说这批人里近三成后来又修了一次，先按外形和通气分开定目标。",
+      "fact_en": "This single-center retrospective cross-sectional study re-surveyed adults with unilateral cleft lip and palate who had septorhinoplasty without primary nasal correction: 24 of 67 eligible patients responded (35.8%) at a median of 11.5 years after surgery. Mean CLEFT-Q scores were 59.5 for Face and 46.0 for Nostrils, and the mean NOSE score for nasal obstruction was 29.8. Seven patients (29.2%) underwent further nasal surgery.",
+      "take_en": "The novelty is asking about appearance and airway with two validated instruments more than a decade out, and reporting how many needed a second operation. Dissatisfaction clustered around nostril shape and nearly 30% returned to theatre, so counselling should not promise a single definitive procedure. As a single-center study with a 35.8% response rate its estimates cannot be generalised.",
+      "first_author": "Damesin A",
+      "first_affil": "Department of Pediatric Plastic and Cranio-Maxillofacial Surgery, Hopital Lapeyronie, Montpellier University Hospital, Montpellier, France."
+    },
+    {
+      "id": "2026-12-09-pmid-43150542",
+      "pmid": "43150542",
+      "doi": "10.1097/md.0000000000051851",
+      "journal": "Medicine (Baltimore)",
+      "title": "Iatrogenic epinephrine overdose resulting in acute biventricular dysfunction with complete left ventricular recovery: A case report",
+      "tags": [
+        "鼻整形",
+        "局麻安全",
+        "肾上腺素",
+        "心血管并发症",
+        "个案报道"
+      ],
+      "fact_zh": "个案：22 岁男性隆鼻术后，用于止血的肾上腺素被误从静脉推入，累计 6 mg，随即心源性休克、双心室收缩功能下降，超声见弥漫性运动减弱；第 6 天出院，左心室功能完全恢复，右心室未完全正常。",
+      "take_zh": "创新点：把「局麻时那一支肾上腺素」写成可查的剂量与病程——6 mg 静脉误入就足以让双心室停摆。意义：抽药、贴标、双人核对不是流程文件，防的就是这一支；右心室恢复慢于左心室，随访别只看左心。个案 n=1，不能当发生率。",
+      "scene_zh": "患者问局麻药会不会伤心脏，我说问题不在麻药，在那支肾上腺素的剂量和有没有人核对。",
+      "fact_en": "This case report describes a 22-year-old man who developed acute cardiogenic shock with biventricular systolic dysfunction after epinephrine prepared for topical haemostasis was inadvertently given intravenously, 6 mg in total, following elective rhinoplasty. Echocardiography showed global hypokinesis without regional wall motion abnormality. With supportive care, vasopressin and furosemide in intensive care, left ventricular function fully recovered while right ventricular function was still not normal, and he was discharged on day 6.",
+      "take_en": "The novelty is documenting the dose and the recovery course of an event usually filed away as a reaction to local anaesthetic. Six milligrams given intravenously was enough to stun both ventricles, and right ventricular recovery lagged behind the left, which is what follow-up should watch. As a single report with n=1 it cannot estimate incidence.",
+      "first_author": "Kim YM",
+      "first_affil": "Department of Emergency Medicine, College of Medicine, Chungbuk National University, Cheongju-si, Republic of Korea."
+    },
+    {
+      "id": "2026-12-09-pmid-43139353",
+      "pmid": "43139353",
+      "doi": "10.1055/a-3018-6313",
+      "journal": "Facial Plastic Surgery",
+      "title": "Post-Facelift Management Patterns: A Comprehensive National Survey of Facial Plastic Surgeons",
+      "tags": [
+        "面部提升",
+        "拉皮",
+        "术后管理",
+        "横断面调查",
+        "引流与加压"
+      ],
+      "fact_zh": "美国面部整形与重建外科协会 1373 名会员中 160 人应答（11.7%）：拉皮术后 50.0% 常规放引流、83.8% 用加压头套、81.9% 开口服补充剂、36.3% 用糖皮质激素，81.3% 在私立机构执业。",
+      "take_zh": "创新点：不问效果，改问 160 位术者术后到底怎么做，把引流、加压、补充剂、激素四件事摆成一张分布。意义：同一台拉皮，术后管理没有共识，一半人放引流一半不放；患者换一家复诊，听到的交代就不一样。回收率 11.7%，只看趋势。",
+      "scene_zh": "患者问拉皮完要不要插引流，我说美国那边一半医生放一半不放，这事真没有统一标准。",
+      "fact_en": "A cross-sectional survey of members of the American Academy of Facial Plastic and Reconstructive Surgery, distributed between April and May 2025, drew 160 responses from 1,373 eligible surgeons (11.7%). Drains were used by 50.0%, compression garments by 83.8%, oral supplements by 81.9% and corticosteroids by 36.3%; 81.3% practised in private settings.",
+      "take_en": "The novelty is asking what surgeons actually do after a facelift rather than what works, turning drains, compression, supplements and steroids into a distribution. Half use drains and half do not, so identical operations get different aftercare and a patient seen elsewhere hears different advice. With an 11.7% response rate this describes practice variation, not outcomes.",
+      "first_author": "Liu L",
+      "first_affil": "LSU Health Shreveport, Department of Otolaryngology-Head and Neck Surgery, Louisiana, United States."
+    }
+  ]
+}

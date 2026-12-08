@@ -59,7 +59,7 @@
         "并发症",
         "全国调查"
       ],
-      "fact_zh": "日本全国横断面调查 116 家做去骨瓣减压后颅骨修补的机构。42 家（36%）一年内报告至少 1 例手术部位感染（SSI）；年手术量 1–5、6–10、≥11 例者报告率 22%、48%、73%，医师 ≥11 人的机构校正比值比 4.56。",
+      "fact_zh": "日本全国横断面调查 116 家做去骨瓣减压后颅骨修补的机构。42 家（36%）1 年内报告至少 1 例手术部位感染（SSI）；年手术量 1–5、6–10、≥11 例者报告率 22%、48%、73%，医师 ≥11 人的机构校正比值比 4.56。",
       "take_zh": "创新点：把 SSI 报告率与机构规模、年手术量在全国范围一起比，不只盯单中心。意义：量大的中心报得多，但作者说明这反映病例数与监测强度，不等于风险更高；也没有任何围手术期做法相关，靠单一操作防感染没依据。",
       "scene_zh": "家属问颅骨修补后会不会感染，我说大中心报得多是因为做得多、查得细，不是手艺差；真正管用的是皮瓣血运和切口，没有哪一步能单独保平安。",
       "fact_en": "A nationwide Japanese cross-sectional survey collected 2023 responses from 116 institutions performing cranioplasty after decompressive craniectomy. Forty-two institutions (36%) reported at least one surgical site infection (SSI) during the year, and the proportion rose with annual volume: 22%, 48% and 73% for 1–5, 6–10 and at least 11 cases. In the AIC-selected logistic model, institutions with 11 or more neurosurgeons had an adjusted odds ratio of 4.56 (95% CI 1.86–11.20) and a volume of at least 11 cases gave 8.75 (2.28–33.57); no perioperative practice was associated with reported SSI.",
