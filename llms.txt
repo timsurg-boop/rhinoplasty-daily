@@ -65,7 +65,39 @@ https://wangmd-cn.com/disclaimer.html
 - 鼻整形手册: https://wangmd-cn.com/manual/ （19 节，手术技术记录；机器可读 https://wangmd-cn.com/manual/status.json，引用规则 https://wangmd-cn.com/manual/llms.txt）
 - 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。
 
-本节仅列最近 14 期文献评点（2026-12-09 至 2026-11-26）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+本节仅列最近 14 期文献评点（2026-12-10 至 2026-11-27）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+
+## 2026-12-10
+
+### Can Generative AI Visually Represent Patient-expressed Aesthetic Goals As Rhinoplasty Outcome Simulations? A Plastic Surgeon-based Feasibility Evaluation
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Jefri ZE
+- 单位: Plastic Surgery Department, King Abdullah Medical City, Makkah, Saudi Arabia.
+- PMID: 43155219 | DOI: 10.1007/s00266-026-06484-w
+- 事实: 横断面可行性研究：生成式 AI 按患者口述的审美目标生成隆鼻术后效果图（全部合成病例），再由整形外科医师按结构化问卷分部位打分；鼻背轮廓最高（中位 5，IQR 4.5–5），鼻背宽度与鼻翼基底分歧最大（中位 4，IQR 3–4）。
+- 点评: 创新点：评分标准从「像不像真人」改成「对不对得上患者自己说的话」，还按部位拆开打。意义：鼻背轮廓这类大结构 AI 站得住，鼻翼基底、鼻背宽度还靠不住；当沟通和教学工具可以，当承诺书不行。合成数据、无真实病例。
+- English: This cross-sectional feasibility study had generative AI produce rhinoplasty outcome simulations directly from patient-expressed aesthetic goals, using synthetic AI-generated cases instead of real patient photographs, and asked consultant plastic surgeons to rate the output with a structured questionnaire. Dorsal contour changes scored highest (median 5, IQR 4.5-5), nostril appearance 4.5 (IQR 4-5), tip and nasal length 4, while bridge width and alar base adjustment were the most variable (median 4, IQR 3-4). Resident education drew the top rating (median 5, IQR 4.5-5). The novelty is judging output against what the patient actually asked for, domain by domain, instead of overall realism. Large structural changes held up while bridge width and alar base did not, so the tool fits counselling and teaching rather than a promise of the final result. Every case was synthetic, so the study tests visual plausibility, not accuracy on real faces.
+- Permalink: https://wangmd-cn.com/#2026-12-10-pmid-43155219
+
+### The impact of social media and the need for visibility on rhinoplasty decisions among young people: A phenomenological study on the evolution of esthetic preferences
+- 期刊: Journal of Health Psychology
+- 第一作者: Albayrak Gunday E
+- 单位: Erciyes University, Kayseri, Turkiye.
+- PMID: 43145675 | DOI: 10.1177/13591053261509889
+- 事实: 质性现象学研究：对青年隆鼻求美者做目的抽样深度访谈，按 COREQ 清单执行、Colaizzi 法分析，析出四个主题——在数字镜子里找身份、算法强加的美、为曝光度动刀、停不下来的审美旅程。摘要未报访谈人数。
+- 点评: 创新点：不问术后满不满意，先问「为什么想动刀」，把社交媒体的推力拆成四个认得出的主题。意义：动机里掺了「要被看见」，术前该做心理社会评估，不只量鼻梁高度。定性研究、样本量摘要未报，不能当比例用。
+- English: This qualitative phenomenological study interviewed young adults about rhinoplasty decisions, using purposive sampling, the COREQ checklist and Colaizzi's method of analysis. Four themes emerged: searching for identity in the digital mirror, beauty imposed by algorithms, going under the knife for visibility, and an endless aesthetic journey. The abstract does not report how many people were interviewed. Instead of measuring satisfaction, the study asks why young people want the operation and separates social media pressure into four recognisable themes. It argues for psychosocial assessment before surgery rather than measuring nasal height alone. As qualitative work without a reported sample size it describes motives and cannot be read as rates.
+- Permalink: https://wangmd-cn.com/#2026-12-10-pmid-43145675
+
+### Power-assisted Fat Injection in Autologous Breast Augmentation: A Comparative Clinical Evaluation Based on Micro-autologous Fat Transplantation Principles
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Chiu CH
+- 单位: Department of Plastic & Aesthetic Surgery, Genesis Clinic, Taipei, Taiwan.
+- PMID: 43155220 | DOI: 10.1007/s00266-026-06491-x
+- 事实: 回顾性对照 62 例首次自体脂肪隆乳：34 例用动力辅助注射器，28 例手工注射。手术时间动力组更长（64.5 对 45.8 分钟，p<0.001）；12 个月脂肪保留比值无差异（0.97 对 1.00）；并发症 5.9% 对 10.7%。
+- 点评: 创新点：把「机器代替手」量化了一遍——机器反而慢了约 19 分钟，脂肪保留和并发症打平。意义：决定效果的是注射手法，不是器械；添设备前先算手术室时间成本。回顾性、单中心、62 例，没有随机。
+- English: This retrospective comparison reviewed 62 women having primary cosmetic autologous fat breast augmentation: 34 were treated with a power-assisted auto-injector and 28 with conventional manual injection under micro-autologous fat transplantation principles. Operative time was longer with the device (64.5 vs 45.8 minutes, p<0.001). At 12 months fat retention did not differ (0.97 vs 1.00, p=0.753) and complication rates were 5.9% versus 10.7% (p=0.821). The novelty is putting numbers on the claim that power assistance improves grafting: it cost about 19 extra minutes with no gain in retention or safety. Technique rather than the device appears to determine the result, so the tool is an ergonomic adjunct. The comparison is retrospective and single-centre with 62 patients, not randomised evidence.
+- Permalink: https://wangmd-cn.com/#2026-12-10-pmid-43155220
 
 ## 2026-12-09
 
@@ -402,15 +434,3 @@ https://wangmd-cn.com/disclaimer.html
 - 点评: 创新点：把外鼻和术中软骨配成同一套手机三维点云，属概念验证。意义：术前手机扫描有望提示鼻尖软骨朝向和支撑，但 19 例、单中心，现在只是研究工具，进不了门诊决策。
 - English: In a prospective cohort, 19 patients (mean age 38.8 years, SD 14.2) undergoing open rhinoplasty had the external nose photographed with the Polycam smartphone app and the exposed lower lateral cartilage scanned intraoperatively, producing paired three-dimensional point clouds. An XGBoost model predicted the cephalic orientation of the lower lateral cartilage with an accuracy of 0.895 (95% CI 0.669-0.987) and an ROC AUC of 0.911 (95% CI 0.744-1.000). The contribution is a paired external-and-intraoperative 3D dataset from living patients, captured with a consumer phone rather than a dedicated scanner, and a first machine-learning test of whether surface shape carries information about cartilage orientation. It points toward scan-based planning and objective outcome tracking, but with 19 patients and no validation cohort it remains a research tool, not a consultation aid.
 - Permalink: https://wangmd-cn.com/#2026-11-27-pmid-43085748
-
-## 2026-11-26
-
-### Perception Meets Precision: Parent-Reported Outcomes of Intermediate Rhinoplasty in Unilateral Cleft Lip
-- 期刊: Journal of Craniofacial Surgery
-- 第一作者: Bangun K
-- 单位: Division of Plastic Reconstructive and Aesthetic Surgery, Faculty of Medicine, Universitas Indonesia -Cipto Mangunkusumo Hospital, Jakarta, Indonesia
-- PMID: 43070921 | DOI: 10.1097/scs.0000000000013603
-- 事实: 印尼唇腭裂中心 2019–2025 年的中期鼻整形患儿，28 位家长中 20 位完成 Byrne 问卷，随访 1.5 个月至 6 年。90% 满意；鼻尖突度中位分 5 升到 8.5，对称性 5 到 7，通气 8 到 9。
-- 点评: 创新点：用经验证的问卷把家长眼中的效果量成可比的分数，随访跨度近 6 年。意义：术前谈话可以把突度、对称性大概能改善多少讲成具体档次，不只说会好看一些；但无对照、年龄跨度大，只能当参考。
-- English: Parents of children with unilateral cleft lip and palate who had intermediate rhinoplasty at Indonesia's national cleft centre between 2019 and 2025 were surveyed with the validated Byrne Questionnaire; 20 of 28 eligible parents responded (71.4%), with follow-up from 1.5 months to almost 6 years. Ninety percent reported satisfaction, and median scores rose from 5 to 8.5 for tip projection, 5 to 7 for symmetry, 5 to 7 for appearance and 8 to 9 for breathing. The innovation is quantifying the parent's view with a validated instrument across a follow-up span of nearly six years, albeit in a small single-centre sample. It lets a consultation put expected gains in projection and symmetry into concrete grades instead of vague reassurance, but the absence of a control group and the wide age range keep it at the level of reference data.
-- Permalink: https://wangmd-cn.com/#2026-11-26-pmid-43070921

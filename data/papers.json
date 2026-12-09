@@ -1,71 +1,71 @@
 {
- "date": "2026-12-09",
- "updated": "2026-12-09T07:36:46+08:00",
+ "date": "2026-12-10",
+ "updated": "2026-12-10T07:33:48+08:00",
  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
- "window": "2026-12-02..12-09 七科检索：鼻整形 7 条、亚洲人隆鼻 0 条、拉皮 4 条、隆胸 0 条、PRP 7 条、颅骨修复 1 条、小阴唇整形 0 条。7 日内可评的鼻科新稿已评完，本期两条改取 14 日窗内未评稿（11-26、12-01）；亚洲人隆鼻 7 日 0 条、60 日窗仅 2 条且均已发过；第 3 条按轮换取拉皮。隆胸与小阴唇整形本期 0 条，不顶替、不凑数。",
+ "window": "2026-12-03..12-10 七科检索：鼻整形 6 条、亚洲人隆鼻 0 条、拉皮 5 条、隆胸 1 条、PRP 5 条、颅骨修复 0 条、小阴唇整形 0 条。鼻科 6 条里 2 条已发（43085748、43044676）、1 条德文无摘要、1 条预印本器械架，可评 2 条全部取用。亚洲人隆鼻 7 日 0 条、45 日窗仅 1 条且已发；Europe PMC 收录的中文刊里鼻科最近一条为 2024-01，本期无中文补充。第 3 条按五科顺序轮换取隆胸（12-09 为拉皮）；小阴唇整形与颅骨修复本期 0 条，不顶替、不凑数。",
  "items": [
   {
-   "id": "2026-12-09-pmid-43148386",
-   "pmid": "43148386",
-   "doi": "10.1016/j.bjps.2026.11.033",
-   "journal": "Journal of Plastic, Reconstructive & Aesthetic Surgery (JPRAS)",
-   "title": "Long-term adult perspectives on appearance and nasal function after septorhinoplasty in unilateral cleft lip and palate: A historical cohort without primary nasal correction",
+   "id": "2026-12-10-pmid-43155219",
+   "pmid": "43155219",
+   "doi": "10.1007/s00266-026-06484-w",
+   "journal": "Aesthetic Plastic Surgery",
+   "title": "Can Generative AI Visually Represent Patient-expressed Aesthetic Goals As Rhinoplasty Outcome Simulations? A Plastic Surgeon-based Feasibility Evaluation",
    "tags": [
     "鼻整形",
-    "唇腭裂鼻畸形",
-    "长期随访",
-    "患者报告结局",
-    "回顾性队列"
+    "生成式 AI",
+    "术前沟通",
+    "效果模拟",
+    "可行性研究"
    ],
-   "fact_zh": "单侧唇腭裂鼻畸形 67 例中 24 人应答（35.8%），术后中位 11.5 年回访：CLEFT-Q（唇腭裂专用量表）面部 59.5 分、鼻孔 46.0 分，NOSE（鼻塞评分）29.8 分；7 例（29.2%）再次手术。",
-   "take_zh": "创新点：把外观与通气分两套量表、隔 11 年以上问一遍，还报出再手术率。意义：不满集中在鼻孔形态，近三成人又上了一次台，谈「一次成型」得留余地。单中心、应答率 35.8%，不能外推。",
-   "scene_zh": "患者问唇裂的鼻子一次能不能做好，我说这批人里近三成后来又修了一次，先按外形和通气分开定目标。",
-   "fact_en": "This single-center retrospective cross-sectional study re-surveyed adults with unilateral cleft lip and palate who had septorhinoplasty without primary nasal correction: 24 of 67 eligible patients responded (35.8%) at a median of 11.5 years after surgery. Mean CLEFT-Q scores were 59.5 for Face and 46.0 for Nostrils, and the mean NOSE score for nasal obstruction was 29.8. Seven patients (29.2%) underwent further nasal surgery.",
-   "take_en": "The novelty is asking about appearance and airway with two validated instruments more than a decade out, and reporting how many needed a second operation. Dissatisfaction clustered around nostril shape and nearly 30% returned to theatre, so counselling should not promise a single definitive procedure. As a single-center study with a 35.8% response rate its estimates cannot be generalised.",
-   "first_author": "Damesin A",
-   "first_affil": "Department of Pediatric Plastic and Cranio-Maxillofacial Surgery, Hopital Lapeyronie, Montpellier University Hospital, Montpellier, France."
+   "fact_zh": "横断面可行性研究：生成式 AI 按患者口述的审美目标生成隆鼻术后效果图（全部合成病例），再由整形外科医师按结构化问卷分部位打分；鼻背轮廓最高（中位 5，IQR 4.5–5），鼻背宽度与鼻翼基底分歧最大（中位 4，IQR 3–4）。",
+   "take_zh": "创新点：评分标准从「像不像真人」改成「对不对得上患者自己说的话」，还按部位拆开打。意义：鼻背轮廓这类大结构 AI 站得住，鼻翼基底、鼻背宽度还靠不住；当沟通和教学工具可以，当承诺书不行。合成数据、无真实病例。",
+   "scene_zh": "患者拿手机上的 AI 效果图问能不能做成这样，我说大轮廓可以参考，鼻翼和鼻背宽度这两处先别照图定。",
+   "fact_en": "This cross-sectional feasibility study had generative AI produce rhinoplasty outcome simulations directly from patient-expressed aesthetic goals, using synthetic AI-generated cases instead of real patient photographs, and asked consultant plastic surgeons to rate the output with a structured questionnaire. Dorsal contour changes scored highest (median 5, IQR 4.5-5), nostril appearance 4.5 (IQR 4-5), tip and nasal length 4, while bridge width and alar base adjustment were the most variable (median 4, IQR 3-4). Resident education drew the top rating (median 5, IQR 4.5-5).",
+   "take_en": "The novelty is judging output against what the patient actually asked for, domain by domain, instead of overall realism. Large structural changes held up while bridge width and alar base did not, so the tool fits counselling and teaching rather than a promise of the final result. Every case was synthetic, so the study tests visual plausibility, not accuracy on real faces.",
+   "first_author": "Jefri ZE",
+   "first_affil": "Plastic Surgery Department, King Abdullah Medical City, Makkah, Saudi Arabia."
   },
   {
-   "id": "2026-12-09-pmid-43150542",
-   "pmid": "43150542",
-   "doi": "10.1097/md.0000000000051851",
-   "journal": "Medicine (Baltimore)",
-   "title": "Iatrogenic epinephrine overdose resulting in acute biventricular dysfunction with complete left ventricular recovery: A case report",
+   "id": "2026-12-10-pmid-43145675",
+   "pmid": "43145675",
+   "doi": "10.1177/13591053261509889",
+   "journal": "Journal of Health Psychology",
+   "title": "The impact of social media and the need for visibility on rhinoplasty decisions among young people: A phenomenological study on the evolution of esthetic preferences",
    "tags": [
     "鼻整形",
-    "局麻安全",
-    "肾上腺素",
-    "心血管并发症",
-    "个案报道"
+    "求美动机",
+    "社交媒体",
+    "质性研究",
+    "术前心理评估"
    ],
-   "fact_zh": "个案：22 岁男性隆鼻术后，用于止血的肾上腺素被误从静脉推入，累计 6 mg，随即心源性休克、双心室收缩功能下降，超声见弥漫性运动减弱；第 6 天出院，左心室功能完全恢复，右心室未完全正常。",
-   "take_zh": "创新点：把「局麻时那一支肾上腺素」写成可查的剂量与病程——6 mg 静脉误入就足以让双心室停摆。意义：抽药、贴标、双人核对不是流程文件，防的就是这一支；右心室恢复慢于左心室，随访别只看左心。个案 n=1，不能当发生率。",
-   "scene_zh": "患者问局麻药会不会伤心脏，我说问题不在麻药，在那支肾上腺素的剂量和有没有人核对。",
-   "fact_en": "This case report describes a 22-year-old man who developed acute cardiogenic shock with biventricular systolic dysfunction after epinephrine prepared for topical haemostasis was inadvertently given intravenously, 6 mg in total, following elective rhinoplasty. Echocardiography showed global hypokinesis without regional wall motion abnormality. With supportive care, vasopressin and furosemide in intensive care, left ventricular function fully recovered while right ventricular function was still not normal, and he was discharged on day 6.",
-   "take_en": "The novelty is documenting the dose and the recovery course of an event usually filed away as a reaction to local anaesthetic. Six milligrams given intravenously was enough to stun both ventricles, and right ventricular recovery lagged behind the left, which is what follow-up should watch. As a single report with n=1 it cannot estimate incidence.",
-   "first_author": "Kim YM",
-   "first_affil": "Department of Emergency Medicine, College of Medicine, Chungbuk National University, Cheongju-si, Republic of Korea."
+   "fact_zh": "质性现象学研究：对青年隆鼻求美者做目的抽样深度访谈，按 COREQ 清单执行、Colaizzi 法分析，析出四个主题——在数字镜子里找身份、算法强加的美、为曝光度动刀、停不下来的审美旅程。摘要未报访谈人数。",
+   "take_zh": "创新点：不问术后满不满意，先问「为什么想动刀」，把社交媒体的推力拆成四个认得出的主题。意义：动机里掺了「要被看见」，术前该做心理社会评估，不只量鼻梁高度。定性研究、样本量摘要未报，不能当比例用。",
+   "scene_zh": "患者说自己在镜头里鼻子显大，我会先问一句：是自己看着不舒服，还是刷到谁的视频才开始在意。",
+   "fact_en": "This qualitative phenomenological study interviewed young adults about rhinoplasty decisions, using purposive sampling, the COREQ checklist and Colaizzi's method of analysis. Four themes emerged: searching for identity in the digital mirror, beauty imposed by algorithms, going under the knife for visibility, and an endless aesthetic journey. The abstract does not report how many people were interviewed.",
+   "take_en": "Instead of measuring satisfaction, the study asks why young people want the operation and separates social media pressure into four recognisable themes. It argues for psychosocial assessment before surgery rather than measuring nasal height alone. As qualitative work without a reported sample size it describes motives and cannot be read as rates.",
+   "first_author": "Albayrak Gunday E",
+   "first_affil": "Erciyes University, Kayseri, Turkiye."
   },
   {
-   "id": "2026-12-09-pmid-43139353",
-   "pmid": "43139353",
-   "doi": "10.1055/a-3018-6313",
-   "journal": "Facial Plastic Surgery",
-   "title": "Post-Facelift Management Patterns: A Comprehensive National Survey of Facial Plastic Surgeons",
+   "id": "2026-12-10-pmid-43155220",
+   "pmid": "43155220",
+   "doi": "10.1007/s00266-026-06491-x",
+   "journal": "Aesthetic Plastic Surgery",
+   "title": "Power-assisted Fat Injection in Autologous Breast Augmentation: A Comparative Clinical Evaluation Based on Micro-autologous Fat Transplantation Principles",
    "tags": [
-    "面部提升",
-    "拉皮",
-    "术后管理",
-    "横断面调查",
-    "引流与加压"
+    "隆胸",
+    "自体脂肪移植",
+    "动力辅助注射",
+    "脂肪保留率",
+    "回顾性对照"
    ],
-   "fact_zh": "美国面部整形与重建外科协会 1373 名会员中 160 人应答（11.7%）：拉皮术后 50.0% 常规放引流、83.8% 用加压头套、81.9% 开口服补充剂、36.3% 用糖皮质激素，81.3% 在私立机构执业。",
-   "take_zh": "创新点：不问效果，改问 160 位术者术后到底怎么做，把引流、加压、补充剂、激素四件事摆成一张分布。意义：同一台拉皮，术后管理没有共识，一半人放引流一半不放；患者换一家复诊，听到的交代就不一样。回收率 11.7%，只看趋势。",
-   "scene_zh": "患者问拉皮完要不要插引流，我说美国那边一半医生放一半不放，这事真没有统一标准。",
-   "fact_en": "A cross-sectional survey of members of the American Academy of Facial Plastic and Reconstructive Surgery, distributed between April and May 2025, drew 160 responses from 1,373 eligible surgeons (11.7%). Drains were used by 50.0%, compression garments by 83.8%, oral supplements by 81.9% and corticosteroids by 36.3%; 81.3% practised in private settings.",
-   "take_en": "The novelty is asking what surgeons actually do after a facelift rather than what works, turning drains, compression, supplements and steroids into a distribution. Half use drains and half do not, so identical operations get different aftercare and a patient seen elsewhere hears different advice. With an 11.7% response rate this describes practice variation, not outcomes.",
-   "first_author": "Liu L",
-   "first_affil": "LSU Health Shreveport, Department of Otolaryngology-Head and Neck Surgery, Louisiana, United States."
+   "fact_zh": "回顾性对照 62 例首次自体脂肪隆乳：34 例用动力辅助注射器，28 例手工注射。手术时间动力组更长（64.5 对 45.8 分钟，p<0.001）；12 个月脂肪保留比值无差异（0.97 对 1.00）；并发症 5.9% 对 10.7%。",
+   "take_zh": "创新点：把「机器代替手」量化了一遍——机器反而慢了约 19 分钟，脂肪保留和并发症打平。意义：决定效果的是注射手法，不是器械；添设备前先算手术室时间成本。回顾性、单中心、62 例，没有随机。",
+   "scene_zh": "患者问机器打脂肪是不是更均匀，我说留住多少看手法，机器主要是让医生的手别那么累。",
+   "fact_en": "This retrospective comparison reviewed 62 women having primary cosmetic autologous fat breast augmentation: 34 were treated with a power-assisted auto-injector and 28 with conventional manual injection under micro-autologous fat transplantation principles. Operative time was longer with the device (64.5 vs 45.8 minutes, p<0.001). At 12 months fat retention did not differ (0.97 vs 1.00, p=0.753) and complication rates were 5.9% versus 10.7% (p=0.821).",
+   "take_en": "The novelty is putting numbers on the claim that power assistance improves grafting: it cost about 19 extra minutes with no gain in retention or safety. Technique rather than the device appears to determine the result, so the tool is an ergonomic adjunct. The comparison is retrospective and single-centre with 62 patients, not randomised evidence.",
+   "first_author": "Chiu CH",
+   "first_affil": "Department of Plastic & Aesthetic Surgery, Genesis Clinic, Taipei, Taiwan."
   }
  ]
 }
