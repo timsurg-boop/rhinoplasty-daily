@@ -17,10 +17,10 @@
     "效果模拟",
     "可行性研究"
    ],
-   "fact_zh": "横断面可行性研究：生成式 AI 按患者口述的审美目标生成隆鼻术后效果图（全部合成病例），再由整形外科医师按结构化问卷分部位打分；鼻背轮廓最高（中位 5，IQR 4.5–5），鼻背宽度与鼻翼基底分歧最大（中位 4，IQR 3–4）。",
+   "fact_zh": "鼻背轮廓最稳：生成式 AI 按患者口述目标生成隆鼻效果图的横断面研究，整形外科医师分部位打分，鼻背轮廓中位 5 分（IQR 4.5–5），鼻背宽度与鼻翼基底分歧最大，中位 4 分（IQR 3–4），全部为合成病例。",
    "take_zh": "创新点：评分标准从「像不像真人」改成「对不对得上患者自己说的话」，还按部位拆开打。意义：鼻背轮廓这类大结构 AI 站得住，鼻翼基底、鼻背宽度还靠不住；当沟通和教学工具可以，当承诺书不行。合成数据、无真实病例。",
    "scene_zh": "患者拿手机上的 AI 效果图问能不能做成这样，我说大轮廓可以参考，鼻翼和鼻背宽度这两处先别照图定。",
-   "fact_en": "This cross-sectional feasibility study had generative AI produce rhinoplasty outcome simulations directly from patient-expressed aesthetic goals, using synthetic AI-generated cases instead of real patient photographs, and asked consultant plastic surgeons to rate the output with a structured questionnaire. Dorsal contour changes scored highest (median 5, IQR 4.5-5), nostril appearance 4.5 (IQR 4-5), tip and nasal length 4, while bridge width and alar base adjustment were the most variable (median 4, IQR 3-4). Resident education drew the top rating (median 5, IQR 4.5-5).",
+   "fact_en": "Consultant plastic surgeons scored AI-generated simulations built from patient-expressed goals on a structured questionnaire; dorsal contour changes reached a median of 5 (IQR 4.5-5), the highest of any domain, in this cross-sectional feasibility study of synthetic cases. Nostril appearance scored 4.5 (IQR 4-5), tip and nasal length 4, and bridge width and alar base adjustment were the most variable (median 4, IQR 3-4). Resident education drew the top rating (median 5, IQR 4.5-5).",
    "take_en": "The novelty is judging output against what the patient actually asked for, domain by domain, instead of overall realism. Large structural changes held up while bridge width and alar base did not, so the tool fits counselling and teaching rather than a promise of the final result. Every case was synthetic, so the study tests visual plausibility, not accuracy on real faces.",
    "first_author": "Jefri ZE",
    "first_affil": "Plastic Surgery Department, King Abdullah Medical City, Makkah, Saudi Arabia."
@@ -38,10 +38,10 @@
     "质性研究",
     "术前心理评估"
    ],
-   "fact_zh": "质性现象学研究：对青年隆鼻求美者做目的抽样深度访谈，按 COREQ 清单执行、Colaizzi 法分析，析出四个主题——在数字镜子里找身份、算法强加的美、为曝光度动刀、停不下来的审美旅程。摘要未报访谈人数。",
+   "fact_zh": "质性现象学研究：对青年隆鼻求美者做目的抽样深度访谈，析出 4 个主题——在数字镜子里找身份、算法强加的美、为曝光度动刀、停不下来的审美旅程；流程按 COREQ 清单执行，摘要未报访谈人数。",
    "take_zh": "创新点：不问术后满不满意，先问「为什么想动刀」，把社交媒体的推力拆成四个认得出的主题。意义：动机里掺了「要被看见」，术前该做心理社会评估，不只量鼻梁高度。定性研究、样本量摘要未报，不能当比例用。",
    "scene_zh": "患者说自己在镜头里鼻子显大，我会先问一句：是自己看着不舒服，还是刷到谁的视频才开始在意。",
-   "fact_en": "This qualitative phenomenological study interviewed young adults about rhinoplasty decisions, using purposive sampling, the COREQ checklist and Colaizzi's method of analysis. Four themes emerged: searching for identity in the digital mirror, beauty imposed by algorithms, going under the knife for visibility, and an endless aesthetic journey. The abstract does not report how many people were interviewed.",
+   "fact_en": "This qualitative phenomenological study interviewed young adults about rhinoplasty and extracted 4 themes: searching for identity in the digital mirror, beauty imposed by algorithms, going under the knife for visibility, and an endless aesthetic journey. Methods followed the COREQ checklist and analysis used Colaizzi's approach. The abstract does not report how many people were interviewed.",
    "take_en": "Instead of measuring satisfaction, the study asks why young people want the operation and separates social media pressure into four recognisable themes. It argues for psychosocial assessment before surgery rather than measuring nasal height alone. As qualitative work without a reported sample size it describes motives and cannot be read as rates.",
    "first_author": "Albayrak Gunday E",
    "first_affil": "Erciyes University, Kayseri, Turkiye."
