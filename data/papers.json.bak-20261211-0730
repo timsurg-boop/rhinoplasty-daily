@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-10",
+ "updated": "2026-12-10T07:33:48+08:00",
+ "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+ "window": "2026-12-03..12-10 七科检索：鼻整形 6 条、亚洲人隆鼻 0 条、拉皮 5 条、隆胸 1 条、PRP 5 条、颅骨修复 0 条、小阴唇整形 0 条。鼻科 6 条里 2 条已发（43085748、43044676）、1 条德文无摘要、1 条预印本器械架，可评 2 条全部取用。亚洲人隆鼻 7 日 0 条、45 日窗仅 1 条且已发；Europe PMC 收录的中文刊里鼻科最近一条为 2024-01，本期无中文补充。第 3 条按五科顺序轮换取隆胸（12-09 为拉皮）；小阴唇整形与颅骨修复本期 0 条，不顶替、不凑数。",
+ "items": [
+  {
+   "id": "2026-12-10-pmid-43155219",
+   "pmid": "43155219",
+   "doi": "10.1007/s00266-026-06484-w",
+   "journal": "Aesthetic Plastic Surgery",
+   "title": "Can Generative AI Visually Represent Patient-expressed Aesthetic Goals As Rhinoplasty Outcome Simulations? A Plastic Surgeon-based Feasibility Evaluation",
+   "tags": [
+    "鼻整形",
+    "生成式 AI",
+    "术前沟通",
+    "效果模拟",
+    "可行性研究"
+   ],
+   "fact_zh": "鼻背轮廓最稳：生成式 AI 按患者口述目标生成隆鼻效果图的横断面研究，整形外科医师分部位打分，鼻背轮廓中位 5 分（IQR 4.5–5），鼻背宽度与鼻翼基底分歧最大，中位 4 分（IQR 3–4），全部为合成病例。",
+   "take_zh": "创新点：评分标准从「像不像真人」改成「对不对得上患者自己说的话」，还按部位拆开打。意义：鼻背轮廓这类大结构 AI 站得住，鼻翼基底、鼻背宽度还靠不住；当沟通和教学工具可以，当承诺书不行。合成数据、无真实病例。",
+   "scene_zh": "患者拿手机上的 AI 效果图问能不能做成这样，我说大轮廓可以参考，鼻翼和鼻背宽度这两处先别照图定。",
+   "fact_en": "Consultant plastic surgeons scored AI-generated simulations built from patient-expressed goals on a structured questionnaire; dorsal contour changes reached a median of 5 (IQR 4.5-5), the highest of any domain, in this cross-sectional feasibility study of synthetic cases. Nostril appearance scored 4.5 (IQR 4-5), tip and nasal length 4, and bridge width and alar base adjustment were the most variable (median 4, IQR 3-4). Resident education drew the top rating (median 5, IQR 4.5-5).",
+   "take_en": "The novelty is judging output against what the patient actually asked for, domain by domain, instead of overall realism. Large structural changes held up while bridge width and alar base did not, so the tool fits counselling and teaching rather than a promise of the final result. Every case was synthetic, so the study tests visual plausibility, not accuracy on real faces.",
+   "first_author": "Jefri ZE",
+   "first_affil": "Plastic Surgery Department, King Abdullah Medical City, Makkah, Saudi Arabia."
+  },
+  {
+   "id": "2026-12-10-pmid-43145675",
+   "pmid": "43145675",
+   "doi": "10.1177/13591053261509889",
+   "journal": "Journal of Health Psychology",
+   "title": "The impact of social media and the need for visibility on rhinoplasty decisions among young people: A phenomenological study on the evolution of esthetic preferences",
+   "tags": [
+    "鼻整形",
+    "求美动机",
+    "社交媒体",
+    "质性研究",
+    "术前心理评估"
+   ],
+   "fact_zh": "质性现象学研究：对青年隆鼻求美者做目的抽样深度访谈，析出 4 个主题——在数字镜子里找身份、算法强加的美、为曝光度动刀、停不下来的审美旅程；流程按 COREQ 清单执行，摘要未报访谈人数。",
+   "take_zh": "创新点：不问术后满不满意，先问「为什么想动刀」，把社交媒体的推力拆成四个认得出的主题。意义：动机里掺了「要被看见」，术前该做心理社会评估，不只量鼻梁高度。定性研究、样本量摘要未报，不能当比例用。",
+   "scene_zh": "患者说自己在镜头里鼻子显大，我会先问一句：是自己看着不舒服，还是刷到谁的视频才开始在意。",
+   "fact_en": "This qualitative phenomenological study interviewed young adults about rhinoplasty and extracted 4 themes: searching for identity in the digital mirror, beauty imposed by algorithms, going under the knife for visibility, and an endless aesthetic journey. Methods followed the COREQ checklist and analysis used Colaizzi's approach. The abstract does not report how many people were interviewed.",
+   "take_en": "Instead of measuring satisfaction, the study asks why young people want the operation and separates social media pressure into four recognisable themes. It argues for psychosocial assessment before surgery rather than measuring nasal height alone. As qualitative work without a reported sample size it describes motives and cannot be read as rates.",
+   "first_author": "Albayrak Gunday E",
+   "first_affil": "Erciyes University, Kayseri, Turkiye."
+  },
+  {
+   "id": "2026-12-10-pmid-43155220",
+   "pmid": "43155220",
+   "doi": "10.1007/s00266-026-06491-x",
+   "journal": "Aesthetic Plastic Surgery",
+   "title": "Power-assisted Fat Injection in Autologous Breast Augmentation: A Comparative Clinical Evaluation Based on Micro-autologous Fat Transplantation Principles",
+   "tags": [
+    "隆胸",
+    "自体脂肪移植",
+    "动力辅助注射",
+    "脂肪保留率",
+    "回顾性对照"
+   ],
+   "fact_zh": "回顾性对照 62 例首次自体脂肪隆乳：34 例用动力辅助注射器，28 例手工注射。手术时间动力组更长（64.5 对 45.8 分钟，p<0.001）；12 个月脂肪保留比值无差异（0.97 对 1.00）；并发症 5.9% 对 10.7%。",
+   "take_zh": "创新点：把「机器代替手」量化了一遍——机器反而慢了约 19 分钟，脂肪保留和并发症打平。意义：决定效果的是注射手法，不是器械；添设备前先算手术室时间成本。回顾性、单中心、62 例，没有随机。",
+   "scene_zh": "患者问机器打脂肪是不是更均匀，我说留住多少看手法，机器主要是让医生的手别那么累。",
+   "fact_en": "This retrospective comparison reviewed 62 women having primary cosmetic autologous fat breast augmentation: 34 were treated with a power-assisted auto-injector and 28 with conventional manual injection under micro-autologous fat transplantation principles. Operative time was longer with the device (64.5 vs 45.8 minutes, p<0.001). At 12 months fat retention did not differ (0.97 vs 1.00, p=0.753) and complication rates were 5.9% versus 10.7% (p=0.821).",
+   "take_en": "The novelty is putting numbers on the claim that power assistance improves grafting: it cost about 19 extra minutes with no gain in retention or safety. Technique rather than the device appears to determine the result, so the tool is an ergonomic adjunct. The comparison is retrospective and single-centre with 62 patients, not randomised evidence.",
+   "first_author": "Chiu CH",
+   "first_affil": "Department of Plastic & Aesthetic Surgery, Genesis Clinic, Taipei, Taiwan."
+  }
+ ]
+}

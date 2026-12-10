@@ -65,7 +65,39 @@ https://wangmd-cn.com/disclaimer.html
 - 鼻整形手册: https://wangmd-cn.com/manual/ （19 节，手术技术记录；机器可读 https://wangmd-cn.com/manual/status.json，引用规则 https://wangmd-cn.com/manual/llms.txt）
 - 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。
 
-本节仅列最近 14 期文献评点（2026-12-10 至 2026-11-27）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+本节仅列最近 14 期文献评点（2026-12-11 至 2026-11-28）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+
+## 2026-12-11
+
+### The Effect of 2 Types of Septal Extension Graft Configurations on Nasal Tip Rotation and Projection: A Prospective, Randomized Clinical Trial
+- 期刊: Aesthetic Surgery Journal
+- 第一作者: Bazvand S
+- 单位: 
+- PMID: 43162372 | DOI: 10.1093/asj/sjag238
+- 事实: 62 例初次鼻整形随机分为垂直组与水平组（各 31 例），分别用垂直与水平鼻中隔延伸移植物（septal extension graft，SEG），术前及术后 1、12 个月标准拍照测鼻尖上翘角度与突出度，前瞻性随机盲法试验。
+- 点评: 创新点：把移植物摆放方向单独拎出来比，用随机分组加 12 个月客观测量。意义：两种摆法抬起的角度一样稳，垂直组患者自评的美观分更高，患者感到的差别不在角度上；单中心试验、无对照（未设假手术臂），自评结论要打折。
+- English: 62 patients having primary rhinoplasty were randomised to a vertical or a horizontal septal extension graft (SEG), 31 per group, with standardised photography before surgery and at 1 and 12 months in this prospective, randomised, blinded trial. Tip rotation rose significantly and held through 12 months in both arms (P < .001 for each), with no difference between groups, while SCHNOS total and cosmetic scores at 12 months improved more with the vertical graft. The novelty is isolating graft orientation and testing it in a randomised design with 12-month objective measurement. Rotation held equally in both arms while patients scored the vertical graft better on appearance, so the perceived difference sits somewhere beyond the angle itself. It is a single-centre trial with patient-reported outcomes and no sham control.
+- Permalink: https://wangmd-cn.com/#2026-12-11-pmid-43162372
+
+### Patient-Reported Outcome Measures of Anxiety and Depression Before and After Functional Rhinoplasty
+- 期刊: The Laryngoscope
+- 第一作者: DeRoberts GA
+- 单位: Norton College of Medicine, SUNY Upstate Medical University, Syracuse, New York, USA.
+- PMID: 43158265 | DOI: 10.1002/lary.71083
+- 事实: 57 例功能性鼻整形患者术前术后同问卷的单中心回顾性队列：鼻部症状（SCHNOS）与抑郁（PHQ-9）在术后 2 个月、6 个月均显著下降（p<0.001），焦虑（GAD-7）仅术后 2 个月改善（p=0.004）。
+- 点评: 创新点：把鼻塞改善和情绪量表放在同一批人身上，还按有没有同时动外形分开比较。意义：只做通气的患者，鼻子越通、抑郁分越低（r=0.37），收益不止于呼吸；但单中心回顾、无对照组、证据等级 4，不能当成通鼻可治抑郁。
+- English: 57 patients who had functional rhinoplasty between 2022 and 2025 completed SCHNOS, GAD-7 and PHQ-9 questionnaires before and after surgery in this single-centre retrospective cohort. SCHNOS and PHQ-9 scores fell significantly at a mean of 2 months and 6 months (p < 0.001), GAD-7 improved at early follow-up (p = 0.004), and among patients with no cosmetic change, better nasal function tracked lower PHQ-9 scores (r = 0.37). The novelty is measuring nasal function and mood in the same patients and splitting those who also had a cosmetic change. Patients treated for breathing alone improved more in mood the better their nose worked (r = 0.37), so the benefit reaches past airflow. It stays a single-centre retrospective cohort with no control arm and level 4 evidence.
+- Permalink: https://wangmd-cn.com/#2026-12-11-pmid-43158265
+
+### A pilot clinicopathological study of 1565-nm non-ablative fractional laser versus platelet-rich plasma in the treatment of striae alba
+- 期刊: Lasers in Medical Science
+- 第一作者: Yuan M
+- 单位: Department of Dermatology, Dongguan Maternal and Child Health Care Hospital, Dongguan, China.
+- PMID: 43149814 | DOI: 10.1007/s10103-026-05110-0
+- 事实: 15 例女性白纹（striae alba，妊娠纹后期白线）左右腹分别做 1565 纳米点阵激光与皮内注射富血小板血浆（platelet-rich plasma，PRP），盲法评分 PRP 侧更高（p=0.003）。
+- 点评: 创新点：同一个人左右腹各做一种，把激光与 PRP 放在同一张皮肤上比，还取活检看组织学。意义：PRP 评分略胜，但只有 15 例、缺治疗前双侧基线活检、未注册，属探索性结论，可以说有苗头，不能说它比激光好。
+- English: 15 women with striae alba received 1565-nm non-ablative fractional laser on one side of the abdomen and intradermal autologous platelet-rich plasma (PRP) on the other in this pilot split-abdomen trial with blinded physician grading and skin biopsies. PRP sides scored higher for physician-assessed improvement (p = 0.003) and patient satisfaction (p = 0.046), with a trend to more organised dermal fibres and greater epidermal thickness. The novelty is treating both sides of one abdomen, laser on one and PRP on the other, and adding histology, which removes between-patient variation. PRP edged ahead on the scores. With 15 patients, no pre-treatment bilateral biopsies and no registration, this is hypothesis-generating only: worth trying, not proof that PRP beats laser.
+- Permalink: https://wangmd-cn.com/#2026-12-11-pmid-43149814
 
 ## 2026-12-10
 
@@ -74,9 +106,9 @@ https://wangmd-cn.com/disclaimer.html
 - 第一作者: Jefri ZE
 - 单位: Plastic Surgery Department, King Abdullah Medical City, Makkah, Saudi Arabia.
 - PMID: 43155219 | DOI: 10.1007/s00266-026-06484-w
-- 事实: 鼻背轮廓最稳：生成式 AI 按患者口述目标生成隆鼻效果图的横断面研究，整形外科医师分部位打分，鼻背轮廓中位 5 分（IQR 4.5–5），鼻背宽度与鼻翼基底分歧最大，中位 4 分（IQR 3–4），全部为合成病例。
+- 事实: 横断面可行性研究：生成式 AI 按患者口述的审美目标生成隆鼻术后效果图（全部合成病例），再由整形外科医师按结构化问卷分部位打分；鼻背轮廓最高（中位 5，IQR 4.5–5），鼻背宽度与鼻翼基底分歧最大（中位 4，IQR 3–4）。
 - 点评: 创新点：评分标准从「像不像真人」改成「对不对得上患者自己说的话」，还按部位拆开打。意义：鼻背轮廓这类大结构 AI 站得住，鼻翼基底、鼻背宽度还靠不住；当沟通和教学工具可以，当承诺书不行。合成数据、无真实病例。
-- English: Consultant plastic surgeons scored AI-generated simulations built from patient-expressed goals on a structured questionnaire; dorsal contour changes reached a median of 5 (IQR 4.5-5), the highest of any domain, in this cross-sectional feasibility study of synthetic cases. Nostril appearance scored 4.5 (IQR 4-5), tip and nasal length 4, and bridge width and alar base adjustment were the most variable (median 4, IQR 3-4). Resident education drew the top rating (median 5, IQR 4.5-5). The novelty is judging output against what the patient actually asked for, domain by domain, instead of overall realism. Large structural changes held up while bridge width and alar base did not, so the tool fits counselling and teaching rather than a promise of the final result. Every case was synthetic, so the study tests visual plausibility, not accuracy on real faces.
+- English: This cross-sectional feasibility study had generative AI produce rhinoplasty outcome simulations directly from patient-expressed aesthetic goals, using synthetic AI-generated cases instead of real patient photographs, and asked consultant plastic surgeons to rate the output with a structured questionnaire. Dorsal contour changes scored highest (median 5, IQR 4.5-5), nostril appearance 4.5 (IQR 4-5), tip and nasal length 4, while bridge width and alar base adjustment were the most variable (median 4, IQR 3-4). Resident education drew the top rating (median 5, IQR 4.5-5). The novelty is judging output against what the patient actually asked for, domain by domain, instead of overall realism. Large structural changes held up while bridge width and alar base did not, so the tool fits counselling and teaching rather than a promise of the final result. Every case was synthetic, so the study tests visual plausibility, not accuracy on real faces.
 - Permalink: https://wangmd-cn.com/#2026-12-10-pmid-43155219
 
 ### The impact of social media and the need for visibility on rhinoplasty decisions among young people: A phenomenological study on the evolution of esthetic preferences
@@ -84,9 +116,9 @@ https://wangmd-cn.com/disclaimer.html
 - 第一作者: Albayrak Gunday E
 - 单位: Erciyes University, Kayseri, Turkiye.
 - PMID: 43145675 | DOI: 10.1177/13591053261509889
-- 事实: 质性现象学研究：对青年隆鼻求美者做目的抽样深度访谈，析出 4 个主题——在数字镜子里找身份、算法强加的美、为曝光度动刀、停不下来的审美旅程；流程按 COREQ 清单执行，摘要未报访谈人数。
+- 事实: 质性现象学研究：对青年隆鼻求美者做目的抽样深度访谈，按 COREQ 清单执行、Colaizzi 法分析，析出四个主题——在数字镜子里找身份、算法强加的美、为曝光度动刀、停不下来的审美旅程。摘要未报访谈人数。
 - 点评: 创新点：不问术后满不满意，先问「为什么想动刀」，把社交媒体的推力拆成四个认得出的主题。意义：动机里掺了「要被看见」，术前该做心理社会评估，不只量鼻梁高度。定性研究、样本量摘要未报，不能当比例用。
-- English: This qualitative phenomenological study interviewed young adults about rhinoplasty and extracted 4 themes: searching for identity in the digital mirror, beauty imposed by algorithms, going under the knife for visibility, and an endless aesthetic journey. Methods followed the COREQ checklist and analysis used Colaizzi's approach. The abstract does not report how many people were interviewed. Instead of measuring satisfaction, the study asks why young people want the operation and separates social media pressure into four recognisable themes. It argues for psychosocial assessment before surgery rather than measuring nasal height alone. As qualitative work without a reported sample size it describes motives and cannot be read as rates.
+- English: This qualitative phenomenological study interviewed young adults about rhinoplasty decisions, using purposive sampling, the COREQ checklist and Colaizzi's method of analysis. Four themes emerged: searching for identity in the digital mirror, beauty imposed by algorithms, going under the knife for visibility, and an endless aesthetic journey. The abstract does not report how many people were interviewed. Instead of measuring satisfaction, the study asks why young people want the operation and separates social media pressure into four recognisable themes. It argues for psychosocial assessment before surgery rather than measuring nasal height alone. As qualitative work without a reported sample size it describes motives and cannot be read as rates.
 - Permalink: https://wangmd-cn.com/#2026-12-10-pmid-43145675
 
 ### Power-assisted Fat Injection in Autologous Breast Augmentation: A Comparative Clinical Evaluation Based on Micro-autologous Fat Transplantation Principles
@@ -422,15 +454,3 @@ https://wangmd-cn.com/disclaimer.html
 - 点评: 创新点：用 580 例真实世界数据把四种处理方式的结局并列，样本大于多数同类报告。意义：伤口裂开别只靠换药硬等，尽早清创或皮瓣覆盖更能保住植入物；但属单中心预印本，结论待正式发表复核。
 - English: In a single-center retrospective cohort of 580 adults undergoing delayed polyetheretherketone (PEEK) cranioplasty, wound complications occurred in 138 patients (23.8%). Success rates were 46.9% with conservative care, 71.4% with debridement and 83.3% with flap coverage, versus 0% with implant removal alone; median healing times were 57, 40 and 30 days respectively. The main contribution is a large real-world comparison of four management strategies, with flap coverage preserving the implant most often. The practical message is to escalate early to debridement or flap coverage rather than prolonged conservative dressing; however, this is a single-center preprint and needs peer-reviewed confirmation.
 - Permalink: https://wangmd-cn.com/#2026-11-28-preprint-peek-580
-
-## 2026-11-27
-
-### From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty
-- 期刊: Facial Plastic Surgery
-- 第一作者: Farrokhian N
-- 单位: The University of Kansas School of Medicine, Department of Otolaryngology-Head and Neck Surgery, Kansas, United States, Kansas City
-- PMID: 43085748 | DOI: 10.1055/a-3012-8897
-- 事实: 前瞻队列 19 例开放鼻整形患者（平均 38.8 岁），术中用手机 Polycam 拍外鼻和暴露的下外侧软骨，生成三维点云。XGBoost 模型判断软骨头侧朝向的准确率 0.895（95%CI 0.669–0.987），AUC 0.911。
-- 点评: 创新点：把外鼻和术中软骨配成同一套手机三维点云，属概念验证。意义：术前手机扫描有望提示鼻尖软骨朝向和支撑，但 19 例、单中心，现在只是研究工具，进不了门诊决策。
-- English: In a prospective cohort, 19 patients (mean age 38.8 years, SD 14.2) undergoing open rhinoplasty had the external nose photographed with the Polycam smartphone app and the exposed lower lateral cartilage scanned intraoperatively, producing paired three-dimensional point clouds. An XGBoost model predicted the cephalic orientation of the lower lateral cartilage with an accuracy of 0.895 (95% CI 0.669-0.987) and an ROC AUC of 0.911 (95% CI 0.744-1.000). The contribution is a paired external-and-intraoperative 3D dataset from living patients, captured with a consumer phone rather than a dedicated scanner, and a first machine-learning test of whether surface shape carries information about cartilage orientation. It points toward scan-based planning and objective outcome tracking, but with 19 patients and no validation cohort it remains a research tool, not a consultation aid.
-- Permalink: https://wangmd-cn.com/#2026-11-27-pmid-43085748

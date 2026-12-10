@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-11T07:35:39+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-12-04..12-11 七科检索：鼻整形 9 条、亚洲人隆鼻 0 条、拉皮 5 条、隆胸 1 条、PRP 7 条、颅骨修复 0 条、小阴唇整形 0 条。鼻科 9 条里 4 条往期已发、1 条德文无摘要、1 条器械架预印本，新增 3 条取 2 条（43162372 随机试验、43158265 患者报告结局），叙述性综述 43161404 留待后续。亚洲人隆鼻 7 日 0 条，30 日窗仅 1 条（11-13，n=10 试点），超窗不用；Europe PMC 收录的中文刊鼻科无新条，本期无中文补充。第 3 条按五科顺序轮换取 PRP（12-10 隆胸、12-09 拉皮）；颅骨修复与小阴唇整形本期 0 条，不顶替、不凑数。",
+  "items": [
+    {
+      "id": "2026-12-11-pmid-43162372",
+      "pmid": "43162372",
+      "doi": "10.1093/asj/sjag238",
+      "journal": "Aesthetic Surgery Journal",
+      "title": "The Effect of 2 Types of Septal Extension Graft Configurations on Nasal Tip Rotation and Projection: A Prospective, Randomized Clinical Trial",
+      "tags": [
+        "鼻整形",
+        "鼻尖支撑",
+        "鼻中隔延伸移植物",
+        "随机对照试验"
+      ],
+      "fact_zh": "62 例初次鼻整形随机分两组（各 31 例），一组用垂直、一组用水平鼻中隔延伸移植物（septal extension graft，SEG），术前及术后 1、12 个月标准拍照测鼻尖上翘角度与突出度，前瞻性随机盲法试验。",
+      "take_zh": "创新点：把移植物摆放方向单独拎出来比，用随机分组加 12 个月客观测量。意义：两种摆法抬起的角度一样稳，垂直组患者自评的美观分更高，患者感到的差别不在角度上；单中心试验、无假手术对照，自评结论要打折。",
+      "scene_zh": "患者问鼻尖能不能再抬一点、一年后会不会掉，我说这两种做法一年都没掉，垂直那组自己觉得更好看，抬多少还得看皮肤松紧。",
+      "fact_en": "62 patients having primary rhinoplasty were randomised to a vertical or a horizontal septal extension graft (SEG), 31 per group, with standardised photography before surgery and at 1 and 12 months in this prospective, randomised, blinded trial. Tip rotation rose significantly and held through 12 months in both arms (P < .001 for each), with no difference between groups, while SCHNOS total and cosmetic scores at 12 months improved more with the vertical graft.",
+      "take_en": "The novelty is isolating graft orientation and testing it in a randomised design with 12-month objective measurement. Rotation held equally in both arms while patients scored the vertical graft better on appearance, so the perceived difference sits somewhere beyond the angle itself. It is a single-centre trial with patient-reported outcomes and no sham control.",
+      "first_author": "Bazvand S",
+      "first_affil": ""
+    },
+    {
+      "id": "2026-12-11-pmid-43158265",
+      "pmid": "43158265",
+      "doi": "10.1002/lary.71083",
+      "journal": "The Laryngoscope",
+      "title": "Patient-Reported Outcome Measures of Anxiety and Depression Before and After Functional Rhinoplasty",
+      "tags": [
+        "鼻整形",
+        "功能鼻整形",
+        "患者报告结局",
+        "心理评估",
+        "回顾性队列"
+      ],
+      "fact_zh": "57 例功能性鼻整形患者术前术后同问卷的单中心回顾性队列：鼻部症状（SCHNOS）与抑郁（PHQ-9）在术后 2 个月、6 个月均显著下降（p<0.001），焦虑（GAD-7）仅术后 2 个月改善（p=0.004）。",
+      "take_zh": "创新点：把鼻塞改善和情绪量表放在同一批人身上，还按有没有同时动外形分开比较。意义：只做通气的患者，鼻子越通、抑郁分越低（r=0.37），收益不止于呼吸；但单中心回顾、无对照组、证据等级 4，不能当成通鼻可治抑郁。",
+      "scene_zh": "患者说鼻子堵得睡不好、心里也烦，问做完能不能好受点，我说通气多半会改善、情绪跟着好一些，但别把它当治抑郁的办法。",
+      "fact_en": "57 patients who had functional rhinoplasty between 2022 and 2025 completed SCHNOS, GAD-7 and PHQ-9 questionnaires before and after surgery in this single-centre retrospective cohort. SCHNOS and PHQ-9 scores fell significantly at a mean of 2 months and 6 months (p < 0.001), GAD-7 improved at early follow-up (p = 0.004), and among patients with no cosmetic change, better nasal function tracked lower PHQ-9 scores (r = 0.37).",
+      "take_en": "The novelty is measuring nasal function and mood in the same patients and splitting those who also had a cosmetic change. Patients treated for breathing alone improved more in mood the better their nose worked (r = 0.37), so the benefit reaches past airflow. It stays a single-centre retrospective cohort with no control arm and level 4 evidence.",
+      "first_author": "DeRoberts GA",
+      "first_affil": "Norton College of Medicine, SUNY Upstate Medical University, Syracuse, New York, USA."
+    },
+    {
+      "id": "2026-12-11-pmid-43149814",
+      "pmid": "43149814",
+      "doi": "10.1007/s10103-026-05110-0",
+      "journal": "Lasers in Medical Science",
+      "title": "A pilot clinicopathological study of 1565-nm non-ablative fractional laser versus platelet-rich plasma in the treatment of striae alba",
+      "tags": [
+        "PRP",
+        "妊娠纹",
+        "点阵激光",
+        "皮肤",
+        "自身对照"
+      ],
+      "fact_zh": "15 例女性白纹（striae alba，妊娠纹后期白线）左右腹自身对照：一侧 1565 纳米点阵激光，另一侧皮内注射富血小板血浆（platelet-rich plasma，PRP），盲法评分 PRP 侧更高（p=0.003）。",
+      "take_zh": "创新点：同一个人左右腹各做一种，把激光与 PRP 放在同一张皮肤上比，还取活检看组织学。意义：PRP 评分略胜，但只有 15 例、缺治疗前双侧基线活检、未注册，属探索性结论，可以说有苗头，不能说它比激光好。",
+      "scene_zh": "患者问妊娠纹打 PRP 还是打激光，我说两种都能试，有小样本数据显示 PRP 评分稍好，证据还薄，别指望一次就平。",
+      "fact_en": "15 women with striae alba received 1565-nm non-ablative fractional laser on one side of the abdomen and intradermal autologous platelet-rich plasma (PRP) on the other in this pilot split-abdomen trial with blinded physician grading and skin biopsies. PRP sides scored higher for physician-assessed improvement (p = 0.003) and patient satisfaction (p = 0.046), with a trend to more organised dermal fibres and greater epidermal thickness.",
+      "take_en": "The novelty is treating both sides of one abdomen, laser on one and PRP on the other, and adding histology, which removes between-patient variation. PRP edged ahead on the scores. With 15 patients, no pre-treatment bilateral biopsies and no registration, this is hypothesis-generating only: worth trying, not proof that PRP beats laser.",
+      "first_author": "Yuan M",
+      "first_affil": "Department of Dermatology, Dongguan Maternal and Child Health Care Hospital, Dongguan, China."
+    }
+  ]
+}
