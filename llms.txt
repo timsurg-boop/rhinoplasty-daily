@@ -65,7 +65,39 @@ https://wangmd-cn.com/disclaimer.html
 - 鼻整形手册: https://wangmd-cn.com/manual/ （19 节，手术技术记录；机器可读 https://wangmd-cn.com/manual/status.json，引用规则 https://wangmd-cn.com/manual/llms.txt）
 - 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。
 
-本节仅列最近 14 期文献评点（2026-12-11 至 2026-11-28）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+本节仅列最近 14 期文献评点（2026-12-12 至 2026-11-29）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+
+## 2026-12-12
+
+### Predictive value of the oxymetazoline decongestant test in medial flap inferior turbinoplasty
+- 期刊: The Journal of Laryngology & Otology
+- 第一作者: Islek A
+- 单位: ENT, Tinaztepe Izmir University Faculty of Medicine, Türkiye.
+- PMID: 43146491 | DOI: 10.1017/S0022215126106653
+- 事实: 115 名成人因下鼻甲肥大做双侧内侧瓣下鼻甲成形的前瞻队列：鼻塞量表（NOSE）术前 78.5±12.5，喷羟甲唑啉后 28.2±15.8，术后 6 个月 12.4±6.8，89 人（77.4%）降到 15 分以下。
+- 点评: 创新点：把门诊随手能做的喷药试验当成术前预测试，用同一批人 6 个月后的量表去对。意义：「喷完降到 15 分以下」对六个月结果特异度 100.0%，喷完不见好也不代表白做；115 例、单中心、无对照，只能当解释，不能当筛选门槛。
+- English: 115 adults with inferior turbinate hypertrophy underwent bilateral medial flap turbinoplasty in this prospective single-centre cohort. Mean Nasal Obstruction Symptom Evaluation (NOSE) scores fell from 78.5 ± 12.5 at baseline to 28.2 ± 15.8 after oxymetazoline and to 12.4 ± 6.8 at 6 months, and 89 patients (77.4%) reached a score of 15 or lower. Post-decongestant scores discriminated the 6-month outcome poorly, with an area under the curve of 0.570, yet the 15-or-lower threshold was 100.0% specific. The novelty is turning a test any clinic can do into a preoperative prediction and checking it against the same patients' 6-month scores. A score of 15 or lower after the spray was highly specific for minimal residual obstruction, while an incomplete response did not exclude improvement. With 115 patients in one centre and no control group, it explains what the spray means in clinic; it does not work as a gate for surgery.
+- Permalink: https://wangmd-cn.com/#2026-12-12-pmid-43146491
+
+### The Efficacy of Spreader Grafts and Auto-Spreader Flaps in Relieving Nasal Obstruction
+- 期刊: Journal of Maxillofacial and Oral Surgery
+- 第一作者: Forghani SF
+- 单位: Department of Plastic and Reconstructive Surgery, Hazrat Fatemeh Hospital, School of Medicine, Iran University of Medical Sciences, Tehran, Iran.
+- PMID: 43143731 | DOI: 10.1007/s12663-026-03179-2
+- 事实: 60 名鼻塞患者做鼻中隔鼻整形，随机分撑开移植物组与自动撑开瓣组：鼻塞量表（NOSE，0–100 分）术前 70±7.7 对 69.5±9.45，术后 6 个月 30.85±4.75 对 31.5±6.6，1 个月与 6 个月组间均无统计学差异。
+- 点评: 创新点：把两种打开鼻内阀区的做法放进同一项随机试验，用量表在两个时间点对着比。意义：两组都从 70 分降到 31 分上下，差的 0.6 分没有统计学意义，选哪种看阀区塌在哪、软骨够不够；60 例、单中心、只有量表分，不等于等效。
+- English: 60 patients with nasal obstruction were randomised to a spreader graft or an auto-spreader flap during septorhinoplasty. NOSE scores, on a 0–100 scale where higher is worse, were 70 ± 7.7 versus 69.5 ± 9.45 at baseline and 30.85 ± 4.75 versus 31.5 ± 6.6 at 6 months. No significant difference appeared between the groups at 1 month or at 6 months, and both improved in congestion, blockage, breathing difficulty and sleep disturbance. The novelty is putting the two ways of opening the internal nasal valve into one randomised trial and comparing them on the same scale at two time points. Both groups fell from about 70 to about 31, and the 0.6-point gap between them was not statistically significant, so the choice rests on where the valve collapses and how much cartilage the patient has. It is a single-centre study of 60 patients reporting questionnaire scores only, with no objective airflow, complication or loss-to-follow-up data, so no difference at this size does not mean the two are equivalent.
+- Permalink: https://wangmd-cn.com/#2026-12-12-pmid-43143731
+
+### Functional/aesthetic Labia minora reduction with the "W plasty" Maas and Hage technique: A 25-year evolution
+- 期刊: Journal of Plastic, Reconstructive & Aesthetic Surgery
+- 第一作者: Kumar N
+- 单位: Department of Plastic and Reconstructive Surgery, Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, United Kingdom.
+- PMID: 43154093 | DOI: 10.1016/j.bjps.2026.11.030
+- 事实: 2000–2025 年 67 例女性用小阴唇缩小术（Maas 和 Hage 的 W 形切除）单术者回顾：平均 33 岁，73% 因摩擦、刺激等功能不适就诊，超出部分平均 43 毫米（3–100 毫米），并发症 6%，无二次手术。
+- 点评: 创新点：同一位术者、同一种 W 形切法做满 25 年，把局麻与合并阴蒂包皮缩减比例上升用数字记下来。意义：并发症 6%、没有人回头再做，说明这条路在稳定操作下走得通；67 例、单术者、回顾、无对照，没写随访时长与满意度。
+- English: 67 women had labia minora reduction with the Maas and Hage W-shaped resection between 2000 and 2025 in this single-surgeon retrospective series. Mean age was 33 years and 73% presented with functional complaints such as friction and irritation, with mean excess labial length of 43 mm (range 3–100 mm). Complications occurred in 6% and no patient requested or underwent revision surgery, while over 25 years the use of local anaesthesia and of concomitant clitoral hood reduction rose significantly (p<0.001 and p=0.002). The novelty is one surgeon using one W-shaped technique for 25 years and recording, in numbers, the shift towards local anaesthesia and combined clitoral hood reduction. A 6% complication rate and no revisions suggest the technique travels well when done consistently. The series has 67 patients, a single operator, no control group and no reported follow-up duration or satisfaction scale, so 6% describes these patients and is not an individual risk figure.
+- Permalink: https://wangmd-cn.com/#2026-12-12-pmid-43154093
 
 ## 2026-12-11
 
@@ -74,8 +106,8 @@ https://wangmd-cn.com/disclaimer.html
 - 第一作者: Bazvand S
 - 单位: 
 - PMID: 43162372 | DOI: 10.1093/asj/sjag238
-- 事实: 62 例初次鼻整形随机分为垂直组与水平组（各 31 例），分别用垂直与水平鼻中隔延伸移植物（septal extension graft，SEG），术前及术后 1、12 个月标准拍照测鼻尖上翘角度与突出度，前瞻性随机盲法试验。
-- 点评: 创新点：把移植物摆放方向单独拎出来比，用随机分组加 12 个月客观测量。意义：两种摆法抬起的角度一样稳，垂直组患者自评的美观分更高，患者感到的差别不在角度上；单中心试验、无对照（未设假手术臂），自评结论要打折。
+- 事实: 62 例初次鼻整形随机分两组（各 31 例），一组用垂直、一组用水平鼻中隔延伸移植物（septal extension graft，SEG），术前及术后 1、12 个月标准拍照测鼻尖上翘角度与突出度，前瞻性随机盲法试验。
+- 点评: 创新点：把移植物摆放方向单独拎出来比，用随机分组加 12 个月客观测量。意义：两种摆法抬起的角度一样稳，垂直组患者自评的美观分更高，患者感到的差别不在角度上；单中心试验、无假手术对照，自评结论要打折。
 - English: 62 patients having primary rhinoplasty were randomised to a vertical or a horizontal septal extension graft (SEG), 31 per group, with standardised photography before surgery and at 1 and 12 months in this prospective, randomised, blinded trial. Tip rotation rose significantly and held through 12 months in both arms (P < .001 for each), with no difference between groups, while SCHNOS total and cosmetic scores at 12 months improved more with the vertical graft. The novelty is isolating graft orientation and testing it in a randomised design with 12-month objective measurement. Rotation held equally in both arms while patients scored the vertical graft better on appearance, so the perceived difference sits somewhere beyond the angle itself. It is a single-centre trial with patient-reported outcomes and no sham control.
 - Permalink: https://wangmd-cn.com/#2026-12-11-pmid-43162372
 
@@ -94,7 +126,7 @@ https://wangmd-cn.com/disclaimer.html
 - 第一作者: Yuan M
 - 单位: Department of Dermatology, Dongguan Maternal and Child Health Care Hospital, Dongguan, China.
 - PMID: 43149814 | DOI: 10.1007/s10103-026-05110-0
-- 事实: 15 例女性白纹（striae alba，妊娠纹后期白线）左右腹分别做 1565 纳米点阵激光与皮内注射富血小板血浆（platelet-rich plasma，PRP），盲法评分 PRP 侧更高（p=0.003）。
+- 事实: 15 例女性白纹（striae alba，妊娠纹后期白线）左右腹自身对照：一侧 1565 纳米点阵激光，另一侧皮内注射富血小板血浆（platelet-rich plasma，PRP），盲法评分 PRP 侧更高（p=0.003）。
 - 点评: 创新点：同一个人左右腹各做一种，把激光与 PRP 放在同一张皮肤上比，还取活检看组织学。意义：PRP 评分略胜，但只有 15 例、缺治疗前双侧基线活检、未注册，属探索性结论，可以说有苗头，不能说它比激光好。
 - English: 15 women with striae alba received 1565-nm non-ablative fractional laser on one side of the abdomen and intradermal autologous platelet-rich plasma (PRP) on the other in this pilot split-abdomen trial with blinded physician grading and skin biopsies. PRP sides scored higher for physician-assessed improvement (p = 0.003) and patient satisfaction (p = 0.046), with a trend to more organised dermal fibres and greater epidermal thickness. The novelty is treating both sides of one abdomen, laser on one and PRP on the other, and adding histology, which removes between-patient variation. PRP edged ahead on the scores. With 15 patients, no pre-treatment bilateral biopsies and no registration, this is hypothesis-generating only: worth trying, not proof that PRP beats laser.
 - Permalink: https://wangmd-cn.com/#2026-12-11-pmid-43149814
@@ -422,35 +454,3 @@ https://wangmd-cn.com/disclaimer.html
 - 点评: 创新点：把胸肌阻滞从隆胸扩展到无假体上提术，并附超声定位与操作视频，别人能照着做。意义：想少用阿片、加快恢复，可把这对阻滞纳入加速康复流程；但样本小、为回顾对照，镇静与药量不能直接照搬。
 - English: This retrospective review compared 25 mastopexy patients managed with intravenous sedation plus ultrasound-guided pectoralis (PECS) I/II blocks against 30 consecutive historical controls. Block patients had significantly lower recovery-room pain scores and lower intraoperative propofol requirements, used fewer intravenous and oral analgesics (approaching significance), and had no block-related complications. It extends PECS blocks from implant augmentation to mastopexy without implants and provides the ultrasound technique with instructional videos. The practical use is within enhanced recovery pathways to cut opioid and propofol exposure, but the small retrospective design means doses and sedation should not be copied directly.
 - Permalink: https://wangmd-cn.com/#2026-11-29-pmid-43095448
-
-## 2026-11-28
-
-### Do septal, conchal and costal cartilage grafts differ in functional, aesthetic and complication outcomes after septorhinoplasty? A systematic review (systematic review)
-- 期刊: The Journal of Laryngology and Otology
-- 第一作者: Handoko RE
-- 单位: Otorhinolaryngology-Head and Neck Surgery, Universitas Brawijaya, Indonesia
-- PMID: 43095770 | DOI: 10.1017/S0022215126106100
-- 事实: 系统综述纳入 2015–2025 年 13 项对照研究、共 3609 例成人鼻中隔鼻整形。肋软骨支撑更稳、远期吸收少于耳软骨，但供区并发症更多；耳软骨与鼻中隔软骨的中期鼻尖稳定性和外观相当。
-- 点评: 创新点：把三种软骨放进同一套功能、外观与并发症框架比较，3609 例在同类综述里样本不小。意义：大重建用肋软骨，轻矫正用耳软骨少取供区，鼻中隔够用就优先鼻中隔；但纳入研究异质性大，不能当统一标准。
-- English: This systematic review pooled 13 comparative studies published between 2015 and 2025, covering 3,609 adults who underwent septorhinoplasty. Costal cartilage gave more stable structural support and less long-term resorption than conchal cartilage, at the cost of more donor-site morbidity, while conchal and septal grafts showed comparable mid-term tip stability and aesthetic results. Its value is a single functional, aesthetic and complication framework for all three graft types across a relatively large evidence base. In practice it supports costal cartilage for major reconstruction, conchal cartilage for lower-demand correction, and septum first when adequate, but the included studies are heterogeneous and should not be read as a fixed protocol.
-- Permalink: https://wangmd-cn.com/#2026-11-28-pmid-43095770
-
-### Augmented and Virtual Reality in Facial Plastic and Reconstructive Surgery: A Narrative Review
-- 期刊: Facial Plastic Surgery
-- 第一作者: Reddy P
-- 单位: Emory University School of Medicine, Department of Otolaryngology - Head and Neck Surgery, Georgia, United States, Atlanta
-- PMID: 43078468 | DOI: 10.1055/a-2998-9360
-- 事实: 叙述性综述梳理增强现实（augmented reality，AR）与虚拟现实（virtual reality，VR）在面部整形重建的进展：AR 导航配准误差已小于 2 毫米，主要用于颅颌面骨、游离皮瓣和鼻整形，软组织仍偏早。
-- 点评: 创新点：按骨性与软组织分开评估成熟度，并点出比较研究缺口。意义：目前可指望 AR 做骨性导航和皮瓣定位，鼻尖软组织判断仍靠手感；成本高、缺对照，短期内进不了常规门诊。
-- English: This narrative review maps augmented reality (AR) and virtual reality (VR) across facial plastic and reconstructive surgery. AR navigation platforms now report sub-2-mm registration accuracy and are used mainly for rigid bony anatomy, craniomaxillofacial trauma, free flap harvest and rhinoplasty, whereas soft-tissue applications remain early. The review separates maturity by tissue type rather than treating extended reality as one technology. It suggests AR can currently support bony navigation and flap planning, but not intraoperative judgment of nasal tip soft tissue; comparative data, soft-tissue registration and cost remain barriers.
-- Permalink: https://wangmd-cn.com/#2026-11-28-pmid-43078468
-
-### Management Strategies and Clinical Outcomes of Wound Complications after Polyetheretherketone Cranioplasty: A Real-World Single-Center Cohort Study
-- 期刊: Research Square (preprint)
-- 第一作者: Zeng L
-- 单位: 
-- PMID:  | DOI: 10.21203/rs.3.rs-11374814/v1
-- 事实: 回顾 580 例聚醚醚酮（polyetheretherketone，PEEK）颅骨修补，138 例（23.8%）出现伤口并发症。保守成功率 46.9%，清创 71.4%，皮瓣覆盖 83.3%，取出植入物 0%；中位愈合 57、40、30 天。
-- 点评: 创新点：用 580 例真实世界数据把四种处理方式的结局并列，样本大于多数同类报告。意义：伤口裂开别只靠换药硬等，尽早清创或皮瓣覆盖更能保住植入物；但属单中心预印本，结论待正式发表复核。
-- English: In a single-center retrospective cohort of 580 adults undergoing delayed polyetheretherketone (PEEK) cranioplasty, wound complications occurred in 138 patients (23.8%). Success rates were 46.9% with conservative care, 71.4% with debridement and 83.3% with flap coverage, versus 0% with implant removal alone; median healing times were 57, 40 and 30 days respectively. The main contribution is a large real-world comparison of four management strategies, with flap coverage preserving the implant most often. The practical message is to escalate early to debridement or flap coverage rather than prolonged conservative dressing; however, this is a single-center preprint and needs peer-reviewed confirmation.
-- Permalink: https://wangmd-cn.com/#2026-11-28-preprint-peek-580

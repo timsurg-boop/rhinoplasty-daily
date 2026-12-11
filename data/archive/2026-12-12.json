@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "updated": "2026-12-12T07:36:49+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-12-05..12-12 七科检索：鼻整形 8 条、亚洲人隆鼻 0 条、拉皮 4 条、隆胸 3 条、PRP 5 条、颅骨修复 2 条、小阴唇整形 0 条；Europe PMC 收录的中文刊鼻科同期 0 条，本期无中文补充。鼻科 8 条里 2 条往期已发（43162372、43158265）、1 条德文无摘要、1 条社交媒体质性研究无数字、1 条叙述性综述无可引数字、2 条 AI 规划类按 12-06 起口径不进正文、1 条研究指南。本期三条全部取自已核储备：鼻 2（#30 PMID 43146491、#31 PMID 43143731）、第 3 科小阴唇（#33 PMID 43154093）。第 3 科轮换：12-09 拉皮、12-10 隆胸、12-11 PRP；小阴唇这一轮从未上版，按“从未上版优先”排在颅骨修复（最近 12-08）之前。颅骨修复备料 #34（43104184，5 例婴幼儿 PEEK 嵌体）留待下一轮；另 43165783（88 例 SafeScraper 颅穹窿重塑，二期修补 10%–13% 对历史 9.2%）已核，留作后用。亚洲人隆鼻 7 日 0 条，不顶替、不凑数。",
+  "items": [
+    {
+      "id": "2026-12-12-pmid-43146491",
+      "pmid": "43146491",
+      "doi": "10.1017/S0022215126106653",
+      "journal": "The Journal of Laryngology & Otology",
+      "title": "Predictive value of the oxymetazoline decongestant test in medial flap inferior turbinoplasty",
+      "tags": [
+        "鼻整形",
+        "下鼻甲成形",
+        "鼻塞量表",
+        "术前预测",
+        "前瞻队列"
+      ],
+      "fact_zh": "115 名成人因下鼻甲肥大做双侧内侧瓣下鼻甲成形的前瞻队列：鼻塞量表（NOSE）术前 78.5±12.5，喷羟甲唑啉后 28.2±15.8，术后 6 个月 12.4±6.8，89 人（77.4%）降到 15 分以下。",
+      "take_zh": "创新点：把门诊随手能做的喷药试验当成术前预测试，用同一批人 6 个月后的量表去对。意义：「喷完降到 15 分以下」对六个月结果特异度 100.0%，喷完不见好也不代表白做；115 例、单中心、无对照，只能当解释，不能当筛选门槛。",
+      "scene_zh": "患者说喷上通鼻剂一下就通了，问是不是说明手术能治好，我说喷完能降到 15 分以下的，六个月基本都达标；喷完还堵也别急着放弃。",
+      "fact_en": "115 adults with inferior turbinate hypertrophy underwent bilateral medial flap turbinoplasty in this prospective single-centre cohort. Mean Nasal Obstruction Symptom Evaluation (NOSE) scores fell from 78.5 ± 12.5 at baseline to 28.2 ± 15.8 after oxymetazoline and to 12.4 ± 6.8 at 6 months, and 89 patients (77.4%) reached a score of 15 or lower. Post-decongestant scores discriminated the 6-month outcome poorly, with an area under the curve of 0.570, yet the 15-or-lower threshold was 100.0% specific.",
+      "take_en": "The novelty is turning a test any clinic can do into a preoperative prediction and checking it against the same patients' 6-month scores. A score of 15 or lower after the spray was highly specific for minimal residual obstruction, while an incomplete response did not exclude improvement. With 115 patients in one centre and no control group, it explains what the spray means in clinic; it does not work as a gate for surgery.",
+      "first_author": "Islek A",
+      "first_affil": "ENT, Tinaztepe Izmir University Faculty of Medicine, Türkiye."
+    },
+    {
+      "id": "2026-12-12-pmid-43143731",
+      "pmid": "43143731",
+      "doi": "10.1007/s12663-026-03179-2",
+      "journal": "Journal of Maxillofacial and Oral Surgery",
+      "title": "The Efficacy of Spreader Grafts and Auto-Spreader Flaps in Relieving Nasal Obstruction",
+      "tags": [
+        "鼻整形",
+        "撑开移植物",
+        "自动撑开瓣",
+        "鼻塞",
+        "随机对照"
+      ],
+      "fact_zh": "60 名鼻塞患者做鼻中隔鼻整形，随机分撑开移植物组与自动撑开瓣组：鼻塞量表（NOSE，0–100 分）术前 70±7.7 对 69.5±9.45，术后 6 个月 30.85±4.75 对 31.5±6.6，1 个月与 6 个月组间均无统计学差异。",
+      "take_zh": "创新点：把两种打开鼻内阀区的做法放进同一项随机试验，用量表在两个时间点对着比。意义：两组都从 70 分降到 31 分上下，差的 0.6 分没有统计学意义，选哪种看阀区塌在哪、软骨够不够；60 例、单中心、只有量表分，不等于等效。",
+      "scene_zh": "患者问鼻梁填高了会不会更堵、听说要做撑开，我说这两种撑开做法都能把量表分从 70 降到 31 上下，差别测不出来，选哪种看你鼻子里塌在哪。",
+      "fact_en": "60 patients with nasal obstruction were randomised to a spreader graft or an auto-spreader flap during septorhinoplasty. NOSE scores, on a 0–100 scale where higher is worse, were 70 ± 7.7 versus 69.5 ± 9.45 at baseline and 30.85 ± 4.75 versus 31.5 ± 6.6 at 6 months. No significant difference appeared between the groups at 1 month or at 6 months, and both improved in congestion, blockage, breathing difficulty and sleep disturbance.",
+      "take_en": "The novelty is putting the two ways of opening the internal nasal valve into one randomised trial and comparing them on the same scale at two time points. Both groups fell from about 70 to about 31, and the 0.6-point gap between them was not statistically significant, so the choice rests on where the valve collapses and how much cartilage the patient has. It is a single-centre study of 60 patients reporting questionnaire scores only, with no objective airflow, complication or loss-to-follow-up data, so no difference at this size does not mean the two are equivalent.",
+      "first_author": "Forghani SF",
+      "first_affil": "Department of Plastic and Reconstructive Surgery, Hazrat Fatemeh Hospital, School of Medicine, Iran University of Medical Sciences, Tehran, Iran."
+    },
+    {
+      "id": "2026-12-12-pmid-43154093",
+      "pmid": "43154093",
+      "doi": "10.1016/j.bjps.2026.11.030",
+      "journal": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+      "title": "Functional/aesthetic Labia minora reduction with the \"W plasty\" Maas and Hage technique: A 25-year evolution",
+      "tags": [
+        "小阴唇整形",
+        "W 形切除",
+        "并发症",
+        "回顾性病例系列"
+      ],
+      "fact_zh": "2000–2025 年 67 例女性用小阴唇缩小术（Maas 和 Hage 的 W 形切除）单术者回顾：平均 33 岁，73% 因摩擦、刺激等功能不适就诊，超出部分平均 43 毫米（3–100 毫米），并发症 6%，无二次手术。",
+      "take_zh": "创新点：同一位术者、同一种 W 形切法做满 25 年，把局麻与合并阴蒂包皮缩减比例上升用数字记下来。意义：并发症 6%、没有人回头再做，说明这条路在稳定操作下走得通；67 例、单术者、回顾、无对照，没写随访时长与满意度。",
+      "scene_zh": "患者问是不是非切不可，我说这 67 例里七成多是走路、穿紧身裤磨得难受才来的，不磨不疼、不影响清洁的，不急着做。",
+      "fact_en": "67 women had labia minora reduction with the Maas and Hage W-shaped resection between 2000 and 2025 in this single-surgeon retrospective series. Mean age was 33 years and 73% presented with functional complaints such as friction and irritation, with mean excess labial length of 43 mm (range 3–100 mm). Complications occurred in 6% and no patient requested or underwent revision surgery, while over 25 years the use of local anaesthesia and of concomitant clitoral hood reduction rose significantly (p<0.001 and p=0.002).",
+      "take_en": "The novelty is one surgeon using one W-shaped technique for 25 years and recording, in numbers, the shift towards local anaesthesia and combined clitoral hood reduction. A 6% complication rate and no revisions suggest the technique travels well when done consistently. The series has 67 patients, a single operator, no control group and no reported follow-up duration or satisfaction scale, so 6% describes these patients and is not an individual risk figure.",
+      "first_author": "Kumar N",
+      "first_affil": "Department of Plastic and Reconstructive Surgery, Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, United Kingdom."
+    }
+  ]
+}
