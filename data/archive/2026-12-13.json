@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-13",
+  "updated": "2026-12-13T09:10:42+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-12-06..12-13 检索：鼻整形 6 条（两条往期已发 43162372、43158265；一条德文无摘要；一条叙述性综述无可引数字；两条 AI 规划/模拟类按 12-06 起口径不进正文）、亚洲人隆鼻 0 条、拉皮 2 条、隆胸 2 条、PRP 2 条、颅骨修复 2 条、眼整形 1 条、面部骨骼改造 1 条（影像挑战、无摘要）、小阴唇整形 0 条。本期按 12-12 口径「三条里至少两条来自重点科」：眼整形 1 条（43162251）+ 面部年轻化 1 条（43149724，归拉皮一路）+ 颅骨修复 1 条（43165783，12-12 已核留用）。鼻整形 7 日内没有可用的新稿，不顶替、不凑数；亚洲人隆鼻连续 8 日 0 条。",
+  "items": [
+    {
+      "id": "2026-12-13-pmid-43162251",
+      "pmid": "43162251",
+      "doi": "10.1097/scs.0000000000013620",
+      "journal": "The Journal of Craniofacial Surgery",
+      "title": "Aesthetic Outcomes of Transcutaneous Versus Transconjunctival Lower Blepharoplasty With Orbicularis Oculi Muscle Plication and Suspension",
+      "tags": [
+        "眼整形",
+        "下睑袋",
+        "经皮切口",
+        "经结膜切口",
+        "回顾队列"
+      ],
+      "fact_zh": "100 例下睑袋手术，52 例经皮切口、48 例经结膜切口，两组都做了眼轮匝肌折叠加悬吊。6 个月时泪沟凹陷、眶隔脂肪膨出、眼轮匝肌隆起都比术前明显改善（各 P<0.001），两组之间没有差别。皮肤松弛的改善经皮组更多（0.81±0.84 对 0.27±0.71，P<0.001），校正年龄与基线后仍然成立（β=-0.37，95% 置信区间 -0.60 至 -0.14，P=0.002）。眼袋高度下降两组相近（P=0.074），FACE-Q 下睑外观评分也相近（P=0.259）。经结膜组手术时间更短、水肿和淤青退得更快、恢复社交更早（各 P<0.05）。并发症 21.2% 对 14.6%（P=0.444），没有视力相关的严重并发症。",
+      "take_zh": "创新点：把切口选择和皮肤松弛程度放在一起看，用同一套评分对照两组。意义：皮肤松、弹性差的，经皮切口多给一点紧致；皮肤弹性好、只想快点见人的，经结膜省事。两组并发症都在两成上下，单中心回顾、术者不盲，选切口前先摸皮肤、再谈期待。",
+      "scene_zh": "患者问去眼袋要不要动刀，我说先看你下睑皮肤松不松：松的走经皮，多切一点皮，恢复慢几天；不松的从结膜进去，脸上不留切口，十天左右能见人。",
+      "fact_en": "One hundred lower blepharoplasty patients were treated with orbicularis oculi plication and suspension, 52 through a transcutaneous and 48 through a transconjunctival approach. At 6 months both groups improved significantly in tear trough depression, orbital fat prolapse and orbicularis prominence (all P<0.001) with no between-group difference. Skin laxity improved more after the transcutaneous approach (0.81 ± 0.84 versus 0.27 ± 0.71, P<0.001), and the association held after adjustment for age and baseline score (β = -0.37; 95% CI -0.60 to -0.14; P=0.002). Reduction in eye bag height (P=0.074) and FACE-Q lower eyelid scores (P=0.259) were similar. The transconjunctival group had shorter operative time, faster resolution of edema and ecchymosis, and earlier return to social activities (all P<0.05). Complication rates were 21.2% versus 14.6% (P=0.444), with no serious vision-related events.",
+      "take_en": "The novelty is judging incision choice against how lax the skin actually is, with one scoring set for both groups. Lax, thin-elasticity eyelids gain more tightening from the transcutaneous route; eyelids with good elasticity and a wish to be seen sooner do better with the transconjunctival route. Complications sat around one in five in both arms, and this is a single-centre retrospective series with unblinded surgeons, so feel the skin and set expectations before choosing.",
+      "first_author": "Li Y",
+      "first_affil": "Department of Ophthalmology, The First People's Hospital of Guangyuan, Guangyuan"
+    },
+    {
+      "id": "2026-12-13-pmid-43149724",
+      "pmid": "43149724",
+      "doi": "10.1007/s00266-026-06477-9",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "The Re-Point System: A Structured, Anatomically-guided Approach for Mid-face Rejuvenation with Purajuve",
+      "tags": [
+        "面部年轻化",
+        "聚己内酯填充",
+        "注射点位",
+        "鼻唇沟",
+        "单臂小样本"
+      ],
+      "fact_zh": "15 例中面部做聚己内酯（polycaprolactone，PCL）填充，按「四区塑形加五点韧带加强」的固定点位注射，随访 6 个月：鼻唇沟严重度评分从 2.75±0.44 降到 0.99±0.26；患者自评改善量表平均 2.87±0.35，术者与独立评估在 75 次评分里 71 次给到 3 分以上（94.7%）。10 例做了三维测量，6 个月鼻唇沟皱纹体积减少 0.17±0.07 毫升、口周减少 0.22±0.23 毫升。无严重不良事件。单臂、无对照，证据等级 IV。",
+      "take_zh": "创新点：把「打在哪几个点、稀释到什么程度」写成固定流程，再补一套流变数据，让手法可重复。意义：15 例、自己随访自己评，改善幅度只能当初步信号；PCL 靠体积加胶原刺激起效，结节、移位、不对称这些要更长随访才看得见，这份报告回答不了。",
+      "scene_zh": "患者问中面部凹进去打一针能撑几年，我说报告只跟到六个月，鼻唇沟评分确实降了一半多，但十五例、没有对照，几年这个话我不接。",
+      "fact_en": "Fifteen patients received polycaprolactone (PCL) filler in the mid-face through a fixed protocol of four-zone contouring plus five-point ligamentous reinforcement and were followed for 6 months. The nasolabial fold severity score fell from 2.75 ± 0.44 to 0.99 ± 0.26; mean patient-rated improvement was 2.87 ± 0.35, and operator and independent observers scored 3 or higher in 71 of 75 assessments (94.7%). In 10 patients with 3D imaging, wrinkle volume at 6 months fell by 0.17 ± 0.07 mL nasolabially and 0.22 ± 0.23 mL periorally. No serious adverse events occurred. Single-arm, uncontrolled, level of evidence IV.",
+      "take_en": "The novelty is fixing where the product goes and how far it is diluted, then backing that with rheology data so the technique can be repeated. With 15 patients, follow-up and rating done by the treating team, the size of the improvement is only a preliminary signal. PCL works through volume plus collagen stimulation, and nodules, migration or asymmetry need longer follow-up than this report offers.",
+      "first_author": "Wang X",
+      "first_affil": "Department of Burn and Plastic Surgery, Sichuan University West China Hospital, Wuhou District NO. 37 Guoxue Ln, Chengdu, 610065, Sichuan Province, China. 2020181620354@stu.scu.edu.cn"
+    },
+    {
+      "id": "2026-12-13-pmid-43165783",
+      "pmid": "43165783",
+      "doi": "10.1097/scs.0000000000013641",
+      "journal": "The Journal of Craniofacial Surgery",
+      "title": "Autologous Particulate Cranioplasty With SafeScraper Device in Cranial Vault Remodeling for Craniosynostosis",
+      "tags": [
+        "颅骨修复",
+        "颅缝早闭",
+        "自体骨颗粒",
+        "二次修补率",
+        "回顾队列"
+      ],
+      "fact_zh": "88 例颅缝早闭做颅穹窿重塑，用 SafeScraper（原本是牙科器械，后来借到小儿颅面手术）刮取自体骨颗粒回填骨缺损，手术时平均年龄 14.64±11.40 个月。5 岁以上 40 例里 4 例（10%）后来做了二次颅骨修补；5 岁以下 48 例里 6 例（13%）出现将来需要修补的指征。本院不用这把器械的历史二次修补率是 9.2%（十年）。用与不用，并发症率没有差别；非综合征型更容易需要二次修补（P<0.05）。",
+      "take_zh": "创新点：把牙科刮骨工具搬进小儿颅穹窿重塑，绕开自体骨取材难的问题。意义：二次修补率 10% 到 13%，和本院历史 9.2% 以及文献报告在同一量级，说明这把工具至少不添乱；88 例单中心回顾、没有同期对照组，能说明安全，说明不了更好。",
+      "scene_zh": "家长问孩子术后头上会不会留坑、要不要再开一次，我说这类手术大约一成需要再补，用颗粒骨回填的比例跟过去差不多，新器械不等于少挨一刀。",
+      "fact_en": "Eighty-eight children with craniosynostosis underwent cranial vault remodeling in which autologous bone particles were harvested with the SafeScraper, a dental instrument adapted for paediatric craniofacial surgery, and used to fill cranial defects; mean age at surgery was 14.64 ± 11.40 months. Four of 40 patients older than 5 years (10%) later required secondary cranioplasty, and 6 of 48 younger patients (13%) had an indication for future cranioplasty. The institution's historical secondary cranioplasty rate without the device was 9.2% over 10 years. Complication rates did not differ by whether secondary surgery was needed, and non-syndromic patients were more likely to need it (P<0.05).",
+      "take_en": "The novelty is bringing a dental bone-scraping tool into paediatric vault remodeling to get around the difficulty of harvesting autologous bone. A secondary surgery rate of 10% to 13% sits in the same range as the institution's historical 9.2% and published figures, so the tool at least does no harm. With 88 retrospective single-centre cases and no concurrent control group, the study supports safety rather than superiority.",
+      "first_author": "Cruess C",
+      "first_affil": "Department of Plastic and Reconstructive Surgery, Children's Hospital of Colorado"
+    }
+  ]
+}
