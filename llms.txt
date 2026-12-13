@@ -65,7 +65,39 @@ https://wangmd-cn.com/disclaimer.html
 - 鼻整形手册: https://wangmd-cn.com/manual/ （19 节，手术技术记录；机器可读 https://wangmd-cn.com/manual/status.json，引用规则 https://wangmd-cn.com/manual/llms.txt）
 - 手册引用口径：status.json 四档 confirmed / consistent / unverified / conflict；标 unverified 的段落不得引用、不得作为临床依据、不得替作者补全。
 
-本节仅列最近 14 期文献评点（2026-12-13 至 2026-11-30）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+本节仅列最近 14 期文献评点（2026-12-14 至 2026-12-01）；更早内容见归档目录。医生实体资料见上方「医生实体入口」。
+
+## 2026-12-14
+
+### Reframing Contemporary Aesthetic Rhinoplasty Outcomes: A Critical Narrative Review and Proposed Layered Evidence Framework
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Garcia-Lopez JA
+- 单位: Department of General Surgery, University Hospital "Dr. Jose Eleuterio Gonzalez", Universidad Autonoma de Nuevo Leon, Monterrey, Nuevo Leon, Mexico.
+- PMID: 43161404 | DOI: 10.1007/s00266-026-06434-6
+- 事实: 两名评审独立筛了 35 篇候选综述，每个量化问题只留一篇主综述；检索范围是 PubMed/MEDLINE、Embase、Scopus，到 2026-09-13，证据等级 V。四条结论：入路（内入路对开放式）在鼻通气上没分出优劣，也没能证明等效；保留式对切除式，背侧不平整的记录更少，残留或复发驼峰的记录反而更多，而且这些数据来自部分重叠、以同一个回顾队列为主的研究；压电骨刀只在术后第二天水肿上可能占一点便宜，器械本身没被单独拆出来看，恢复全程与长期效果都没差别；数字化工具做规划或模拟，没能证明手术结果更好。作者给的是一套分层框架：解剖与目标、改了哪几个部件、测的哪个结局、什么时候测、之后又做了什么处理。
+- 点评: 创新点：把「术式标签」和「具体结局」拆开评。它引的证据主体是一个回顾队列，还在同一个病人身上同时改了入路、背侧处理、支撑和器械，好结果很难算到哪一项头上。意义：以后看到「保留式更好」这类文章，先问它测的是哪个结局、术后多久测、同期还改了什么，再看结论。这是叙述性综述，没做新的 Meta 分析，也没做正式证据分级，能拿来读文章，不能拿来当术式选择的依据。
+- English: Two reviewers independently screened 35 candidate syntheses and kept one principal review per quantitative question in a SANRA-informed critical narrative review searching PubMed/MEDLINE, Embase and Scopus through 2026-09-13, at level of evidence V. Four findings. Access comparisons established neither superiority nor equivalence for nasal obstruction. Preservation versus reduction suggested fewer recorded dorsal irregularities but more residual-or-recurrent hump events, in separate, partly overlapping study sets dominated by one retrospective cohort. Piezoelectric instrumentation showed a possible day-2 edema advantage only, without isolating the instrument and without broader recovery or long-term benefit. Digital planning and simulation did not establish better surgical outcomes. The authors propose a layered framework linking anatomy and goals, the components changed, the outcome measured, its timing, and subsequent treatment. The novelty is scoring technique labels and measured outcomes separately. The evidence it draws on is one retrospective cohort, and access, dorsal treatment, support and instrumentation all change in the same patient, so a good result cannot be credited to one component. In practice, when a paper claims preservation beats reduction, first ask which outcome it measured, how long after surgery, and what else changed at the same time. This is a narrative review with no new meta-analysis and no formal certainty rating: useful for reading evidence, not for choosing a technique.
+- Permalink: https://wangmd-cn.com/#2026-12-14-pmid-43161404
+
+### Study on the Surgical Pathway of Double-eyelid Surgery for Different Types of Upper Eyelid Contour Characteristics
+- 期刊: Aesthetic Plastic Surgery
+- 第一作者: Ma JX
+- 单位: Department of Plastic Surgery, Peking University Third Hospital, #49, North Garden Road, Haidian District, Beijing, 100191, People's Republic of China.
+- PMID: 43155217 | DOI: 10.1007/s00266-026-06479-7
+- 事实: 321 例重睑手术患者，随访平均 9.81±5.72 个月。作者按眼球前极与眶缘的向量关系、加上上睑软组织容量，把上睑轮廓分成 7 型；基本术式之外，分别加容量减少、容量再分布或容量补充。全部病例的重睑线在随访期内都保持住了。满意 282 例（87.9%），不满意 39 例（12.1%），问题集中在上睑凹陷、上睑臃肿或皮肤松弛、双侧不对称；26 例（8.1%）又做了修整手术。证据等级 IV。
+- 点评: 创新点：这是一项单中心回顾队列，把上睑轮廓拆成两个能量出来的东西——眼球前极相对眶缘的位置、上睑软组织容量，然后按组合决定要不要动容量。意义：重睑线掉下来，常见原因是容量判断错了：该减的没减、该补的补不上。先定容量策略，再谈切口位置和固定方式。单中心回顾、无对照组，87.9% 这个满意率要跟自家基线比才有意义。
+- English: A total of 321 patients underwent double-eyelid surgery and were followed for a mean of 9.81 ± 5.72 months. Upper eyelid contours were classified into seven types from the vector relationship between the anterior pole of the eyeball and the orbital rim plus upper eyelid soft-tissue volume, and the basic technique was combined with eyelid volume reduction, redistribution or augmentation accordingly. Crease persistence was maintained in all patients over follow-up. Outcomes were satisfactory in 282 patients (87.9%) and unsatisfactory in 39 (12.1%), chiefly upper eyelid depression, upper eyelid puffiness or skin laxity, and bilateral asymmetry; 26 patients (8.1%) had additional revision surgery. Level of evidence IV. The novelty is reducing upper eyelid contour to two measurable inputs, the position of the anterior pole of the eyeball relative to the orbital rim and the soft-tissue volume of the lid, and then deciding whether volume needs to change. In practice, a crease that fades often reflects a volume error: tissue that should have been reduced was kept, or hollowing that should have been filled was not. Set the volume strategy first, then the incision and fixation. This is a single-centre retrospective series of 321 patients without controls, so the 87.9% satisfaction figure means little without the unit's own baseline.
+- Permalink: https://wangmd-cn.com/#2026-12-14-pmid-43155217
+
+### Sequential Osteotomy for Mandibular Contouring in Patients with a Low-Lying Inferior Alveolar Nerve: Neurosensory Outcome Study
+- 期刊: Plastic and Reconstructive Surgery
+- 第一作者: Kim YC
+- 单位: Department of Plastic and Reconstructive Surgery, University of Ulsan College of Medicine, Asan Medical Center, Seoul, Korea.
+- PMID: 43159230 | DOI: 10.1097/prs.0000000000013647
+- 事实: 22 例（44 侧下颌）做下颌角整形，术前锥形束 CT 显示计划截骨线与下牙槽神经管重叠或贴得很近。术式改成序贯截骨：先切计划线处的颊侧皮质骨，把神经管轮廓露出来；再截下颌下缘；需要时控制性打开骨管、把神经看清楚；最后去掉舌侧皮质骨。术后 CT 上，神经管到骨缘的距离从术前平均 8.4 mm 降到 3.6 mm，说明骨头确实去掉了。术后 1 个月，44 侧里 7 侧（15.9%）有暂时性感觉异常；6 个月时只剩 1 侧（2.3%）。没有永久性或功能性神经损伤。
+- 点评: 创新点：神经位置低的时候不硬碰，改成一层一层剥，需要时主动把骨管打开、看着神经下刀。意义：下颌角整形最怕下唇和下巴长期麻木，15.9% 掉到 2.3% 这个走向说明多数是暂时的。22 例单中心、无对照组，感觉测试由术者自己做，能说明这条路走得通，说明不了比别的做法更好。
+- English: Twenty-two patients (44 hemimandibles) scheduled for mandibular contouring had preoperative cone-beam CT showing the planned osteotomy line overlapping or closely approximating the inferior alveolar nerve canal. Osteotomy was performed sequentially: buccal cortical bone along the planned line was resected first to expose the canal outline, then the mandibular base was cut, the canal was opened under control when needed to visualise the nerve, and the lingual cortical segment was removed last. Postoperative CT showed the mean canal-to-border distance falling from 8.4 mm preoperatively to 3.6 mm, confirming adequate bone reduction. Transient neurosensory disturbance occurred in 7 of 44 hemimandibles (15.9%) at 1 month and persisted in 1 hemimandible (2.3%) at 6 months. No permanent or functionally significant nerve injury occurred. The novelty is refusing to force the cut when the nerve sits low: the bone is taken down in stages, and the canal is opened deliberately when the nerve has to be seen. In practice, the fear after mandibular angle reduction is permanent numbness of the lower lip and chin, and the fall from 15.9% to 2.3% suggests most of it is temporary. With 22 patients, no control group and sensory testing done by the operating surgeon, this shows the route can be walked, not that it beats other routes.
+- Permalink: https://wangmd-cn.com/#2026-12-14-pmid-43159230
 
 ## 2026-12-13
 
@@ -76,7 +108,7 @@ https://wangmd-cn.com/disclaimer.html
 - PMID: 43162251 | DOI: 10.1097/scs.0000000000013620
 - 事实: 100 例下睑袋手术，52 例经皮切口、48 例经结膜切口，两组都做了眼轮匝肌折叠加悬吊。6 个月时泪沟凹陷、眶隔脂肪膨出、眼轮匝肌隆起都比术前明显改善（各 P<0.001），两组之间没有差别。皮肤松弛的改善经皮组更多（0.81±0.84 对 0.27±0.71，P<0.001），校正年龄与基线后仍然成立（β=-0.37，95% 置信区间 -0.60 至 -0.14，P=0.002）。眼袋高度下降两组相近（P=0.074），FACE-Q 下睑外观评分也相近（P=0.259）。经结膜组手术时间更短、水肿和淤青退得更快、恢复社交更早（各 P<0.05）。并发症 21.2% 对 14.6%（P=0.444），没有视力相关的严重并发症。
 - 点评: 创新点：把切口选择和皮肤松弛程度放在一起看，用同一套评分对照两组。意义：皮肤松、弹性差的，经皮切口多给一点紧致；皮肤弹性好、只想快点见人的，经结膜省事。两组并发症都在两成上下，单中心回顾、术者不盲，选切口前先摸皮肤、再谈期待。
-- English: 100 lower blepharoplasty patients were treated with orbicularis oculi plication and suspension, 52 through a transcutaneous and 48 through a transconjunctival approach. At 6 months both groups improved significantly in tear trough depression, orbital fat prolapse and orbicularis prominence (all P<0.001) with no between-group difference. Skin laxity improved more after the transcutaneous approach (0.81 ± 0.84 versus 0.27 ± 0.71, P<0.001), and the association held after adjustment for age and baseline score (β = -0.37; 95% CI -0.60 to -0.14; P=0.002). Reduction in eye bag height (P=0.074) and FACE-Q lower eyelid scores (P=0.259) were similar. The transconjunctival group had shorter operative time, faster resolution of edema and ecchymosis, and earlier return to social activities (all P<0.05). Complication rates were 21.2% versus 14.6% (P=0.444), with no serious vision-related events. The novelty is judging incision choice against how lax the skin actually is, with one scoring set for both groups. Lax, thin-elasticity eyelids gain more tightening from the transcutaneous route; eyelids with good elasticity and a wish to be seen sooner do better with the transconjunctival route. Complications sat around one in five in both arms, and this is a single-centre retrospective series with unblinded surgeons, so feel the skin and set expectations before choosing.
+- English: One hundred lower blepharoplasty patients were treated with orbicularis oculi plication and suspension, 52 through a transcutaneous and 48 through a transconjunctival approach. At 6 months both groups improved significantly in tear trough depression, orbital fat prolapse and orbicularis prominence (all P<0.001) with no between-group difference. Skin laxity improved more after the transcutaneous approach (0.81 ± 0.84 versus 0.27 ± 0.71, P<0.001), and the association held after adjustment for age and baseline score (β = -0.37; 95% CI -0.60 to -0.14; P=0.002). Reduction in eye bag height (P=0.074) and FACE-Q lower eyelid scores (P=0.259) were similar. The transconjunctival group had shorter operative time, faster resolution of edema and ecchymosis, and earlier return to social activities (all P<0.05). Complication rates were 21.2% versus 14.6% (P=0.444), with no serious vision-related events. The novelty is judging incision choice against how lax the skin actually is, with one scoring set for both groups. Lax, thin-elasticity eyelids gain more tightening from the transcutaneous route; eyelids with good elasticity and a wish to be seen sooner do better with the transconjunctival route. Complications sat around one in five in both arms, and this is a single-centre retrospective series with unblinded surgeons, so feel the skin and set expectations before choosing.
 - Permalink: https://wangmd-cn.com/#2026-12-13-pmid-43162251
 
 ### The Re-Point System: A Structured, Anatomically-guided Approach for Mid-face Rejuvenation with Purajuve
@@ -85,7 +117,7 @@ https://wangmd-cn.com/disclaimer.html
 - 单位: Department of Burn and Plastic Surgery, Sichuan University West China Hospital, Wuhou District NO. 37 Guoxue Ln, Chengdu, 610065, Sichuan Province, China. 2020181620354@stu.scu.edu.cn
 - PMID: 43149724 | DOI: 10.1007/s00266-026-06477-9
 - 事实: 15 例中面部做聚己内酯（polycaprolactone，PCL）填充，按「四区塑形加五点韧带加强」的固定点位注射，随访 6 个月：鼻唇沟严重度评分从 2.75±0.44 降到 0.99±0.26；患者自评改善量表平均 2.87±0.35，术者与独立评估在 75 次评分里 71 次给到 3 分以上（94.7%）。10 例做了三维测量，6 个月鼻唇沟皱纹体积减少 0.17±0.07 毫升、口周减少 0.22±0.23 毫升。无严重不良事件。单臂、无对照，证据等级 IV。
-- 点评: 创新点：把「打在哪几个点、稀释到什么程度」写成固定流程，再补一套流变数据，让手法可重复。意义：15 例、单臂、无对照，随访和评分都由施术一方完成，改善幅度只能当初步信号；PCL 靠体积加胶原刺激起效，结节、移位、不对称这些要更长随访才看得见，这份报告回答不了。
+- 点评: 创新点：把「打在哪几个点、稀释到什么程度」写成固定流程，再补一套流变数据，让手法可重复。意义：15 例、自己随访自己评，改善幅度只能当初步信号；PCL 靠体积加胶原刺激起效，结节、移位、不对称这些要更长随访才看得见，这份报告回答不了。
 - English: Fifteen patients received polycaprolactone (PCL) filler in the mid-face through a fixed protocol of four-zone contouring plus five-point ligamentous reinforcement and were followed for 6 months. The nasolabial fold severity score fell from 2.75 ± 0.44 to 0.99 ± 0.26; mean patient-rated improvement was 2.87 ± 0.35, and operator and independent observers scored 3 or higher in 71 of 75 assessments (94.7%). In 10 patients with 3D imaging, wrinkle volume at 6 months fell by 0.17 ± 0.07 mL nasolabially and 0.22 ± 0.23 mL periorally. No serious adverse events occurred. Single-arm, uncontrolled, level of evidence IV. The novelty is fixing where the product goes and how far it is diluted, then backing that with rheology data so the technique can be repeated. With 15 patients, follow-up and rating done by the treating team, the size of the improvement is only a preliminary signal. PCL works through volume plus collagen stimulation, and nodules, migration or asymmetry need longer follow-up than this report offers.
 - Permalink: https://wangmd-cn.com/#2026-12-13-pmid-43149724
 
@@ -96,7 +128,7 @@ https://wangmd-cn.com/disclaimer.html
 - PMID: 43165783 | DOI: 10.1097/scs.0000000000013641
 - 事实: 88 例颅缝早闭做颅穹窿重塑，用 SafeScraper（原本是牙科器械，后来借到小儿颅面手术）刮取自体骨颗粒回填骨缺损，手术时平均年龄 14.64±11.40 个月。5 岁以上 40 例里 4 例（10%）后来做了二次颅骨修补；5 岁以下 48 例里 6 例（13%）出现将来需要修补的指征。本院不用这把器械的历史二次修补率是 9.2%（十年）。用与不用，并发症率没有差别；非综合征型更容易需要二次修补（P<0.05）。
 - 点评: 创新点：把牙科刮骨工具搬进小儿颅穹窿重塑，绕开自体骨取材难的问题。意义：二次修补率 10% 到 13%，和本院历史 9.2% 以及文献报告在同一量级，说明这把工具至少不添乱；88 例单中心回顾、没有同期对照组，能说明安全，说明不了更好。
-- English: Eighty-eight children with craniosynostosis underwent cranial vault remodeling in which autologous bone particles were harvested with the SafeScraper, a dental instrument adapted for paediatric craniofacial surgery, and used to fill cranial defects; mean age at surgery was 14.64 ± 11.40 months. Four of 40 patients older than 5 years (10%) later required secondary cranioplasty, and 6 of 48 younger patients (13%) had an indication for future cranioplasty. The institution's historical secondary cranioplasty rate without the device was 9.2% over 10 years. Complication rates did not differ by whether secondary surgery was needed, and non-syndromic patients were more likely to need it (P<0.05). The novelty is bringing a dental bone-scraping tool into paediatric vault remodeling to get around the difficulty of harvesting autologous bone. A secondary surgery rate of 10% to 13% sits in the same range as the institution's historical 9.2% and published figures, so the tool at least does no harm. With 88 retrospective single-centre cases and no concurrent control group, the study supports safety rather than superiority.
+- English: Eighty-eight children with craniosynostosis underwent cranial vault remodeling in which autologous bone particles were harvested with the SafeScraper, a dental instrument adapted for paediatric craniofacial surgery, and used to fill cranial defects; mean age at surgery was 14.64 ± 11.40 months. Four of 40 patients older than 5 years (10%) later required secondary cranioplasty, and 6 of 48 younger patients (13%) had an indication for future cranioplasty. The institution's historical secondary cranioplasty rate without the device was 9.2% over 10 years. Complication rates did not differ between the 10 patients who needed secondary cranioplasty or had an indication for it and the other 78; non-syndromic patients were more likely to need it (P<0.05). The novelty is bringing a dental bone-scraping tool into paediatric vault remodeling to get around the difficulty of harvesting autologous bone. A secondary surgery rate of 10% to 13% sits in the same range as the institution's historical 9.2% and published figures, so the tool at least does no harm. With 88 retrospective single-centre cases and no concurrent control group, the study supports safety rather than superiority.
 - Permalink: https://wangmd-cn.com/#2026-12-13-pmid-43165783
 
 ## 2026-12-12
@@ -432,35 +464,3 @@ https://wangmd-cn.com/disclaimer.html
 - Permalink: https://wangmd-cn.com/#2026-12-02-pmid-43113170
 
 ## 2026-12-01
-
-## 2026-11-30
-
-### Immediate post-injection ultrasound assessment of filler concordance with nasal tissue planes
-- 期刊: Journal of Plastic, Reconstructive & Aesthetic Surgery
-- 第一作者: Bayrouti A
-- 单位: Cumming School of Medicine, University of Calgary, Calgary, Alberta, Canada. Electronic address: Ali.Bayrouti@ucalgary.ca
-- PMID: 43103255 | DOI: 10.1016/j.bjps.2026.11.027
-- 事实: 回顾 64 名成人非手术鼻整形的术前与术后即时床旁超声图，比对透明质酸填充剂实际所在层次与计划层次。鼻根只有 43.5%（27/62）落在骨膜上，51.6% 为骨膜上与肌肉或表浅筋膜混层；鼻背 84.2% 在深层；鼻尖 57 处全部位于软骨膜上。
-- 点评: 创新点：把床旁超声用在注射后核对层次，64 例按鼻亚单位给出实际落点。意义：鼻根最容易打错层，术后扫一遍能当场发现；但这是描述性研究、无对照、无并发症随访，不能证明超声能减少血管并发症。
-- English: Pre- and immediate post-injection point-of-care ultrasound images from 64 adults treated with the 3-Point Rhino technique for nonsurgical rhinoplasty were reviewed against the intended tissue plane at each nasal subunit. At the radix only 27/62 deposits (43.5%) were purely supraperiosteal, 51.6% were mixed supraperiosteal and intramuscular/SMAS, and 4.8% were intramuscular/SMAS only; the dorsum was confined to the intended deep plane in 84.2%, and all 57 tip deposits were supraperichondrial. Its value is showing that routine post-injection ultrasound can verify where filler actually landed, subunit by subunit, without being used to guide the injection. The radix is where placement diverges most from plan, so a quick scan there is worth the minute; but this is descriptive, uncontrolled and does not track vascular complications, so it cannot show that imaging lowers risk.
-- Permalink: https://wangmd-cn.com/#2026-11-30-pmid-43103255
-
-### Gain Scores and Residual Postoperative Burden as Correlates of Patient Satisfaction After Primary Septorhinoplasty
-- 期刊: Medicina (Kaunas)
-- 第一作者: Alkaya M
-- 单位: Department of Otorhinolaryngology, Ankara Çubuk State Hospital, Cumhuriyet Mah., Ankara Blv. No:54, 06760 Çubuk, Ankara, Turkey
-- PMID: 43091520 | DOI: 10.3390/medicina62112123
-- 事实: 回顾 112 名初次开放式鼻中隔鼻整形成人，随访至少 12 个月，用 NOSE、SCHNOS 与 ROE 三份量表评分。鼻塞中位分从 50 降到 5，外观困扰从 28 降到 0；外观改善每多 5 分，满意度高 0.74 分，通气改善与满意度无关（p=0.649），术后残留分越低满意度越高。
-- 点评: 创新点：把「改善多少」和「还剩多少问题」放进同一个模型比，112 例、随访 1 年以上。意义：术前别只承诺能改多少，要把术后残留讲清楚；残留鼻塞和外观不满比手术增量更影响满意度，但为回顾设计、量表有天花板效应。
-- English: This retrospective study with cross-sectional long-term assessment included 112 adults at least 12 months after primary open septorhinoplasty, scored with NOSE, SCHNOS and ROE. Median NOSE fell from 50 to 5 and SCHNOS-C from 28 to 0, and median postoperative ROE was 23/24; each 5-point greater cosmetic improvement was associated with a 0.74-point higher ROE (95% CI 0.29-1.18), whereas NOSE improvement was not (p=0.649), and lower residual NOSE and SCHNOS-C scores were independently associated with higher satisfaction. Its contribution is comparing gain scores against residual burden in one adjusted model in 112 patients followed beyond a year. For consent conversations it argues for stating what will likely remain, not only the expected gain, since residual nasal and cosmetic complaints track satisfaction more closely than the size of the improvement. The design is retrospective and the instruments show ceiling effects, so the numbers describe associations, not causation.
-- Permalink: https://wangmd-cn.com/#2026-11-30-pmid-43091520
-
-### Temporal Trends and Clinical Factors Associated with Implant Selection in Pediatric Cranioplasty: A 16-Year Multicenter Cohort Study
-- 期刊: World Neurosurgery
-- 第一作者: Wu FX
-- 单位: Department of Neurosurgery, Children's Hospital of Fudan University, National Children's Medical Center, No.399 Wanyuan Road, Shanghai, China, 201200
-- PMID: 43103527 | DOI: 10.1016/j.wneu.2026.125538
-- 事实: 两家儿童医院 16 年共 97 例 18 岁以下颅骨修补，66 例用聚醚醚酮（polyetheretherketone，PEEK），31 例用钛网。缺损面积每大 10 平方厘米，选 PEEK 的校正比值比 1.35；手术年份每晚一年，比值比 1.72，选材随年代明显转向。缺损跨几个颅区与选材的独立关联不显著（P=0.058）。
-- 点评: 创新点：16 年、两中心、97 例，把儿童颅骨修补的选材趋势与影响因素摊开讲，样本在同类里算大。意义：大缺损、近年病例更常用 PEEK，可据此向家长解释为何常推 PEEK；但这只是选择模式，推不出哪种材料更好，别把趋势当疗效。
-- English: Ninety-seven patients under 18 underwent cranioplasty at two pediatric hospitals between 2008 and 2024, 66 with PEEK implants and 31 with titanium mesh. PEEK use increased over time; larger defect area (adjusted OR 1.35 per 10 cm2, 95% CI 1.07-1.70) and more recent year of surgery (adjusted OR 1.72 per year, 95% CI 1.34-2.21) were independently associated with PEEK selection, while anatomical extent was not significant after adjustment (P=0.058). Its contribution is a 16-year, two-centre description of how implant choice in paediatric cranioplasty has shifted and what drives it. It gives a factual basis for explaining to families why PEEK is offered more often for large defects and in recent years. It maps selection patterns only and explicitly does not establish that either material is superior.
-- Permalink: https://wangmd-cn.com/#2026-11-30-pmid-43103527

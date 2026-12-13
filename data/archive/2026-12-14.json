@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-14",
+  "updated": "2026-12-14T07:35:00+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-12-07..12-14 检索：鼻整形 8 条（43162372、43158265 为往期已发；43148614 德文无摘要；43165613 AI 规划、43155219 生成式模拟按 12-06 起口径不进正文；33760488 为旧版学习指南）、亚洲人隆鼻 0 条（连续 9 日 0）、眼整形 5 条、拉皮 3 条、面部骨骼改造 4 条（43170755 无摘要）、隆胸/PRP/颅骨修复/小阴唇整形 本期未取。本期三条全部来自重点科：鼻整形 1 条（43161404 综述，讲证据怎么读）+ 眼整形 1 条（43155217，亚洲人上睑轮廓 7 型）+ 面部骨骼改造 1 条（43159230，低位下牙槽神经的序贯截骨）。次要科本期不出，不凑数。",
+  "items": [
+    {
+      "id": "2026-12-14-pmid-43161404",
+      "pmid": "43161404",
+      "doi": "10.1007/s00266-026-06434-6",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Reframing Contemporary Aesthetic Rhinoplasty Outcomes: A Critical Narrative Review and Proposed Layered Evidence Framework",
+      "tags": [
+        "鼻整形",
+        "证据评价",
+        "保留式鼻背",
+        "叙述性综述",
+        "结局指标"
+      ],
+      "fact_zh": "这是一篇按 SANRA 清单写的批判性叙述综述，检索 PubMed/MEDLINE、Embase、Scopus 到 2026 年 9 月 13 日，两名评审独立筛了 35 份候选综述，每个量化问题只留一篇主综述，证据等级 V。四条结论：入路（内入路对开放式）在鼻通气上没分出优劣，也没能证明等效；保留式对切除式，背侧不平整的记录更少，残留或复发驼峰的记录反而更多，而且这些数据来自部分重叠、以同一个回顾队列为主的研究；压电骨刀只在术后第二天水肿上可能占一点便宜，器械本身没被单独拆出来看，恢复全程与长期效果都没差别；数字化工具做规划或模拟，没能证明手术结果更好。作者给的是一套分层框架：解剖与目标、改了哪几个部件、测的哪个结局、什么时候测、之后又做了什么处理。",
+      "take_zh": "创新点：把「术式标签」和「具体结局」拆开评。同一个病人身上同时改了入路、背侧处理、支撑和器械，好结果很难算到哪一项头上。意义：以后看到「保留式更好」这类文章，先问它测的是哪个结局、术后多久测、同期还改了什么，再看结论。这是叙述性综述，没做新的 Meta 分析，也没做正式证据分级，能拿来读文章，不能拿来当术式选择的依据。",
+      "scene_zh": "患者拿着网上的帖子问我保留式是不是比切除式好，我说这问题眼下没有干净的答案：文献能告诉你哪种做法在哪个结局上数字好看，整体谁更强还说不清。我给他看的是我自己病例的随访，别人的榜单不算数。",
+      "fact_en": "This SANRA-informed critical narrative review searched PubMed/MEDLINE, Embase and Scopus through 13 September 2026; two reviewers independently screened 35 candidate syntheses and kept one principal review per quantitative question, at level of evidence V. Four findings. Access comparisons established neither superiority nor equivalence for nasal obstruction. Preservation versus reduction suggested fewer recorded dorsal irregularities but more residual-or-recurrent hump events, in separate, partly overlapping study sets dominated by one retrospective cohort. Piezoelectric instrumentation showed a possible day-2 edema advantage only, without isolating the instrument and without broader recovery or long-term benefit. Digital planning and simulation did not establish better surgical outcomes. The authors propose a layered framework linking anatomy and goals, the components changed, the outcome measured, its timing, and subsequent treatment.",
+      "take_en": "The novelty is scoring technique labels and measured outcomes separately: when access, dorsal treatment, support and instrumentation all change in the same patient, a good result cannot be credited to one component. In practice, when a paper claims preservation beats reduction, first ask which outcome it measured, how long after surgery, and what else changed at the same time. This is a narrative review with no new meta-analysis and no formal certainty rating: useful for reading evidence, not for choosing a technique.",
+      "first_author": "Garcia-Lopez JA",
+      "first_affil": "Department of General Surgery, University Hospital \"Dr. Jose Eleuterio Gonzalez\", Universidad Autonoma de Nuevo Leon, Monterrey, Nuevo Leon, Mexico."
+    },
+    {
+      "id": "2026-12-14-pmid-43155217",
+      "pmid": "43155217",
+      "doi": "10.1007/s00266-026-06479-7",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Study on the Surgical Pathway of Double-eyelid Surgery for Different Types of Upper Eyelid Contour Characteristics",
+      "tags": [
+        "眼整形",
+        "重睑",
+        "上睑容量",
+        "分型",
+        "回顾队列"
+      ],
+      "fact_zh": "321 例重睑手术患者，随访平均 9.81±5.72 个月。作者按眼球前极与眶缘的向量关系、加上上睑软组织容量，把上睑轮廓分成 7 型；基本术式之外，分别加容量减少、容量再分布或容量补充。全部病例的重睑线在随访期内都保持住了。满意 282 例（87.9%），不满意 39 例（12.1%），问题集中在上睑凹陷、上睑臃肿或皮肤松弛、双侧不对称；26 例（8.1%）又做了修整手术。证据等级 IV。",
+      "take_zh": "创新点：把上睑轮廓拆成两个能量出来的东西——眼球前极相对眶缘的位置、上睑软组织容量，然后按组合决定要不要动容量。意义：重睑线掉下来，常见原因是容量判断错了：该减的没减、该补的补不上。先定容量策略，再谈切口位置和固定方式。单中心回顾、没有对照组，87.9% 这个满意率要跟自家基线比才有意义。",
+      "scene_zh": "患者问割双眼皮会不会过两年变回单眼皮，我说先看你上睑是哪种轮廓：脂肪厚、皮松的那类先减容量，上睑凹的那类先补容量。容量不对，线就容易掉。分型定下来，再谈切多宽。",
+      "fact_en": "321 patients underwent double-eyelid surgery and were followed for a mean of 9.81 ± 5.72 months. Upper eyelid contours were classified into seven types from the vector relationship between the anterior pole of the eyeball and the orbital rim plus upper eyelid soft-tissue volume, and the basic technique was combined with eyelid volume reduction, redistribution or augmentation accordingly. Crease persistence was maintained in all patients over follow-up. Outcomes were satisfactory in 282 patients (87.9%) and unsatisfactory in 39 (12.1%), chiefly upper eyelid depression, upper eyelid puffiness or skin laxity, and bilateral asymmetry; 26 patients (8.1%) had additional revision surgery. Level of evidence IV.",
+      "take_en": "The novelty is reducing upper eyelid contour to two measurable inputs, the position of the anterior pole of the eyeball relative to the orbital rim and the soft-tissue volume of the lid, and then deciding whether volume needs to change. In practice, a crease that fades often reflects a volume error: tissue that should have been reduced was kept, or hollowing that should have been filled was not. Set the volume strategy first, then the incision and fixation. This is a single-centre retrospective series without controls, so the 87.9% satisfaction figure means little without the unit's own baseline.",
+      "first_author": "Ma JX",
+      "first_affil": "Department of Plastic Surgery, Peking University Third Hospital, #49, North Garden Road, Haidian District, Beijing, 100191, People's Republic of China."
+    },
+    {
+      "id": "2026-12-14-pmid-43159230",
+      "pmid": "43159230",
+      "doi": "10.1097/prs.0000000000013647",
+      "journal": "Plastic and Reconstructive Surgery",
+      "title": "Sequential Osteotomy for Mandibular Contouring in Patients with a Low-Lying Inferior Alveolar Nerve: Neurosensory Outcome Study",
+      "tags": [
+        "面部骨骼",
+        "下颌角",
+        "下牙槽神经",
+        "感觉异常",
+        "序贯截骨"
+      ],
+      "fact_zh": "22 例（44 侧下颌）做下颌角整形，术前锥形束 CT 显示计划截骨线与下牙槽神经管重叠或贴得很近。术式改成序贯截骨：先切计划线处的颊侧皮质骨，把神经管轮廓露出来；再截下颌下缘；需要时控制性打开骨管、把神经看清楚；最后去掉舌侧皮质骨。术后 CT 上，神经管到骨缘的距离从术前平均 8.4 mm 降到 3.6 mm，说明骨头确实去掉了。术后 1 个月，44 侧里 7 侧（15.9%）有暂时性感觉异常；6 个月时只剩 1 侧（2.3%）。没有永久性或功能性神经损伤。",
+      "take_zh": "创新点：神经位置低的时候不硬碰，改成一层一层剥，需要时主动把骨管打开、看着神经下刀。意义：下颌角整形最怕下唇和下巴长期麻木，15.9% 掉到 2.3% 这个走向说明多数是暂时的。22 例单中心、无对照组，感觉测试由术者自己做，能说明这条路走得通，说明不了比别的做法更好。",
+      "scene_zh": "患者问磨下颌角会不会嘴麻，我先看 CT 上神经管离截骨线多远。贴得太近的，我会分层切、把神经露出来再下刀；多数麻木一两个月会退，长期留下来的很少，但术前要把这个可能性讲清楚。",
+      "fact_en": "Twenty-two patients (44 hemimandibles) scheduled for mandibular contouring had preoperative cone-beam CT showing the planned osteotomy line overlapping or closely approximating the inferior alveolar nerve canal. Osteotomy was performed sequentially: buccal cortical bone along the planned line was resected first to expose the canal outline, then the mandibular base was cut, the canal was opened under control when needed to visualise the nerve, and the lingual cortical segment was removed last. Postoperative CT showed the mean canal-to-border distance falling from 8.4 mm preoperatively to 3.6 mm, confirming adequate bone reduction. Transient neurosensory disturbance occurred in 7 of 44 hemimandibles (15.9%) at 1 month and persisted in 1 hemimandible (2.3%) at 6 months. No permanent or functionally significant nerve injury occurred.",
+      "take_en": "The novelty is refusing to force the cut when the nerve sits low: the bone is taken down in stages, and the canal is opened deliberately when the nerve has to be seen. In practice, the fear after mandibular angle reduction is permanent numbness of the lower lip and chin, and the fall from 15.9% to 2.3% suggests most of it is temporary. With 22 patients, no control group and sensory testing done by the operating surgeon, this shows the route can be walked, not that it beats other routes.",
+      "first_author": "Kim YC",
+      "first_affil": "Department of Plastic and Reconstructive Surgery, University of Ulsan College of Medicine, Asan Medical Center, Seoul, Korea."
+    }
+  ]
+}
