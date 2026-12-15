@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-15",
+  "updated": "2026-12-15T07:35:00+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-12-08..12-15 检索：鼻整形 6 条（43162372、43158265 为 12-11 已发，43161404 为 12-14 已发；43165613 AI 规划、43155219 生成式模拟按 12-06 起口径不进正文）、亚洲人隆鼻 0 条（连续 10 日 0）、眼整形 4 条（43162251 为 12-13 已发，43155217 为 12-14 已发，43180928 额窦骨折不属眼睑整形）、拉皮 2 条（1 篇预印本无 PMID，1 篇生物制剂综述本期未选）、面部骨骼改造 4 条（43170755 无摘要；43180933 Z 形截骨 pilot 本期备用）、隆胸/PRP/颅骨修复/小阴唇整形 本期未取。本期三条全部来自重点科：鼻整形 1 条（43180483，3D 打印软骨切碎器离体初步研究）+ 眼整形 1 条（43156118，日本眉下上睑成形临时对合缝线）+ 面部骨骼改造 1 条（43168356，双颌术后髁突三维位移）。次要科本期不出，不凑数。",
+  "items": [
+    {
+      "id": "2026-12-15-pmid-43180483",
+      "pmid": "43180483",
+      "doi": "10.1177/09544119261514268",
+      "journal": "Proceedings of the Institution of Mechanical Engineers. Part H, Journal of Engineering in Medicine",
+      "title": "On the design and development of a 3D-printed cartilage dicer for rhinoplasty: A preliminary study",
+      "tags": [
+        "鼻整形",
+        "软骨移植",
+        "器械",
+        "3D打印",
+        "离体研究"
+      ],
+      "fact_zh": "1 台 3D 打印的手动软骨切碎器在离体人鼻软骨上做了试切：一次按压能切开，但连续用到约 10 次后刀针就切不动，需要更换。刀头里嵌了一个基于微带贴片天线（microstrip patch antenna，MPA）的传感器，用来判断软骨碎块大小：约 1.5 × 1.5 mm 的碎块对应共振频率 2.78 GHz、特定吸收率（specific absorption rate，SAR）1.41 W/kg。这是器械设计与离体材料的初步研究，没有临床病例，也没有移植后的结果。",
+      "take_zh": "创新点：把手工剁软骨做成一台有刻度的器械，并用传感器判断碎块大小。意义：切碎软骨移植时，碎块大小不一会影响铺得平不平；工具若能稳定重复，台上更省时间。但这是工程团队的离体初步研究：刀针约 10 次就钝，传感器读数只来自离体软骨，没有临床结果，现阶段只能算概念验证。",
+      "scene_zh": "门诊里，患者问取肋软骨为什么要切碎再垫，我说碎块大小不一会影响铺得平不平；真要有把刀每次都切得一样大，台上确实省事，但这篇还只做到实验室。",
+      "fact_en": "A manually operated 3D-printed cartilage dicer was tested on human nasal cartilage ex vivo: a single stroke cut the tissue, but after about 10 strokes the dicer pins no longer cut and required replacement. A sensor based on a microstrip patch antenna (MPA) was built into the head to estimate diced cartilage fragment size: pieces of about 1.5 × 1.5 mm produced a resonant frequency (Rf) of 2.78 GHz with a specific absorption rate (SAR) of 1.41 W/kg. This is a device design and ex vivo tissue feasibility study, with no clinical cases and no graft outcomes.",
+      "take_en": "The novelty is turning freehand cartilage dicing into a measured device and using a sensor to judge fragment size. In practice, uneven diced cartilage affects how evenly a graft can be spread, so a reproducible tool could save operating time. But this is an engineering benchtop study: the pins dulled after about 10 strokes and sensor readings came only from ex vivo cartilage, with no clinical outcomes; it is proof of concept, not a ready instrument.",
+      "first_author": "Singh G",
+      "first_affil": "Department of Mechanical Engineering, National Institute of Technical Teachers Training and Research, Chandigarh, India."
+    },
+    {
+      "id": "2026-12-15-pmid-43156118",
+      "pmid": "43156118",
+      "doi": "10.1080/01676830.2026.2771387",
+      "journal": "Orbit (Amsterdam, Netherlands)",
+      "title": "Temporary approximation suturing for final design refinement in subbrow blepharoplasty",
+      "tags": [
+        "眼整形",
+        "眉下切口",
+        "上睑成形",
+        "睑裂高度",
+        "回顾队列"
+      ],
+      "fact_zh": "125 例（250 只眼）做双侧眉下切口上睑成形术的患者，切皮前先用临时对合缝线把皮肤拉拢，再让患者坐着看效果、调整设计。250 只眼里有 56 只眼（22.4%）因此改了设计，其中 47 只眼（83.9%）改在内侧。术后 1 个月，睑裂高度（palpebral fissure height，PFH）增加 0.77 mm（95% 置信区间 0.63–0.91），眉睑距离减少 2.38 mm（95% 置信区间 -2.64 至 -2.12）；PFH 双侧不对称中位数从 0.5 mm 降到 0.2 mm，眉睑距离不对称中位数从 1.1 mm 降到 0.3 mm。没有与临时缝线相关的并发症。这是单中心回顾性单臂研究，作者说还要前瞻对照才能判断这一步是否改善结果。",
+      "take_zh": "创新点：切皮前先用临时缝线把要切除的皮肤对合起来，坐着看一眼再定切口，等于术中多一次预览。意义：眉下切口内侧切多切少都不好收场，22.4% 的眼睛因此改了设计，说明站着画的线并不总准；这一步不增加切口，也能当场撤回。但这是单中心回顾性研究、没有对照组，改设计后患者是否更满意没有数据，随访只有 1 个月。",
+      "scene_zh": "患者问眉下切皮怎么保证两边一样，我说画完线先缝两针拉起来，让你坐起来看一眼，左右差多少当场就能调。",
+      "fact_en": "In 125 consecutive patients (250 eyes) undergoing bilateral subbrow blepharoplasty, temporary approximation sutures were placed before incision after conservative marking, and the design was reassessed with the patient seated. The design was modified in 56 of 250 eyes (22.4%), most often in the medial portion (47 of 56, 83.9%). At 1 month postoperatively, palpebral fissure height (PFH) increased by 0.77 mm (95% confidence interval, 0.63–0.91) and brow-eyelid distance decreased by 2.38 mm (95% confidence interval, -2.64 to -2.12). Median PFH asymmetry fell from 0.5 to 0.2 mm, and median brow-eyelid distance asymmetry from 1.1 to 0.3 mm. No complications attributable to the temporary sutures were documented. This is a single-centre retrospective single-arm study; the authors say prospective comparative data are needed to determine whether the step improves outcomes.",
+      "take_en": "The novelty is a pre-incision preview: temporary sutures approximate the skin to be excised, the patient sits up, and the design is checked before cutting. In practice, the medial end of a subbrow excision is unforgiving, and the design changed in 22.4% of eyes, suggesting that standing markings are not always accurate; the step adds no incision and is reversible. But this is a single-centre retrospective study without controls, no patient-reported comparison of modified versus unmodified designs, and only 1-month follow-up.",
+      "first_author": "Akiyama R",
+      "first_affil": "Department of Ophthalmology, Graduate School of Medicine, The University of Tokyo, Tokyo, Japan."
+    },
+    {
+      "id": "2026-12-15-pmid-43168356",
+      "pmid": "43168356",
+      "doi": "10.1097/scs.0000000000013659",
+      "journal": "The Journal of Craniofacial Surgery",
+      "title": "Three-Dimensional Condylar Landmark Displacement After Bimaxillary Orthognathic Surgery for Facial Asymmetry",
+      "tags": [
+        "面部骨骼",
+        "正颌",
+        "髁突",
+        "面部不对称",
+        "三维CT"
+      ],
+      "fact_zh": "20 例下颌偏斜的面部不对称骨性 III 类患者，颏点偏离中线至少 4 mm，都做了 Le Fort I 截骨加双侧下颌升支矢状劈开截骨。把术前和术后 6 个月的计算机断层扫描（computed tomography，CT）配准到同一颅骨参考系，比较 5 个标志点的三维位移。只有内侧标志点有差异：非偏斜侧中位位移 2.61 mm，偏斜侧 1.44 mm（校正后 P=0.0183）；20 例中 16 例非偏斜侧移位更大。其余标志点和单轴方向没有检出校正后差异。作者在 6 例中隔 2 周重复测量，内侧位移的均方根误差为 1.09 mm，左右差值的均方根误差为 1.99 mm，并自己说明重复性有限，临床意义未定。",
+      "take_zh": "创新点：用术前术后三维 CT 配准，逐点量下颌骨髁突在双颌手术后的移位，并把偏斜侧和非偏斜侧分开比。意义：面部不对称患者做正颌后，髁突位置变了可能影响复发和关节，这篇提示内侧标志点在非偏斜侧动得更多。但只有 20 例，重复测量误差有 1.09 mm，作者自己也说临床意义未定，不能据此改手术方案。",
+      "scene_zh": "患者问做完正颌脸会不会再歪回去，我说骨头对上了，下巴关节头的位置还可能变，术后要看咬合和关节；这篇文章量了移位，但误差不小，先别当定论。",
+      "fact_en": "In 20 patients with facial asymmetry from skeletal Class III mandibular prognathism and menton deviation of at least 4 mm, virtually planned bimaxillary surgery consisted of Le Fort I osteotomy and bilateral sagittal split ramus osteotomy. Preoperative and 6-month postoperative computed tomography (CT) volumes were registered to a common cranial reference system, and three-dimensional displacement at 5 landmarks was compared. Only the medial landmark differed: median displacement was 2.61 mm on the nondeviated side and 1.44 mm on the deviated side (adjusted P=0.0183), with greater nondeviated-side displacement in 16 of 20 patients. No adjusted differences were detected at other landmarks or along individual axes. In 6 randomly selected patients remeasured after 2 weeks, the root mean square error was 1.09 mm for medial displacement and 1.99 mm for the within-patient side difference; the authors note limited repeatability and undetermined clinical relevance.",
+      "take_en": "The novelty is measuring condylar landmark displacement after bimaxillary surgery on registered 3D CT, comparing the deviated and nondeviated sides point by point. In practice, a shift in condylar position after orthognathic surgery in asymmetric patients may affect relapse and the joint, and the medial landmark moved more on the nondeviated side here. But there were only 20 patients and repeat-measurement error reached 1.09 mm, and the authors themselves call the clinical relevance undetermined; this cannot guide a change in surgical planning.",
+      "first_author": "Aydin IC",
+      "first_affil": "Department of Oral and Maxillofacial Surgery, Faculty of Dentistry, Graduate School of Health Sciences, Istanbul Medipol University."
+    }
+  ]
+}

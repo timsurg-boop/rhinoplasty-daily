@@ -2,14 +2,26 @@
 <rss version="2.0"><channel>
 <title>鼻整形文献评点 · Rhinoplasty Daily Commentary</title><link>https://wangmd-cn.com</link>
 <description>鼻整形与面部提升新文献，一句事实一句点评</description>
-<language>zh-cn</language><item><title>Reframing Contemporary Aesthetic Rhinoplasty Outcomes: A Critical Narrative Review and Proposed Layered Evidence Framework</title>
+<language>zh-cn</language><item><title>On the design and development of a 3D-printed cartilage dicer for rhinoplasty: A preliminary study</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43180483/</link>
+<guid isPermaLink="false">2026-12-15-pmid-43180483</guid>
+<description>刀针用到约 10 次就切不动，需要更换：这台 3D 打印的手动软骨切碎器在离体人鼻软骨上做了试切，单次按压能切开。刀头里嵌了一个基于微带贴片天线（microstrip patch antenna，MPA）的传感器，用来判断软骨碎块大小：约 1.5 × 1.5 mm 的碎块对应共振频率 2.78 GHz、特定吸收率（specific absorption rate，SAR）1.41 W/kg。这是器械设计与离体材料的初步研究，没有临床病例，也没有移植后的结果。 创新点：把手工剁软骨做成一台有刻度的器械，并用传感器判断碎块大小。意义：切碎软骨移植时，碎块大小不一会影响铺得平不平；工具若能稳定重复，台上更省时间。但这是工程团队无对照的离体初步研究：刀针约 10 次就钝，传感器读数只来自离体软骨，没有临床结果，现阶段只能算概念验证。</description>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate></item><item><title>Temporary approximation suturing for final design refinement in subbrow blepharoplasty</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43156118/</link>
+<guid isPermaLink="false">2026-12-15-pmid-43156118</guid>
+<description>125 例（250 只眼）做双侧眉下切口上睑成形术的患者，切皮前先用临时对合缝线把皮肤拉拢，再让患者坐着看效果、调整设计。250 只眼里有 56 只眼（22.4%）因此改了设计，其中 47 只眼（83.9%）改在内侧。术后 1 个月，睑裂高度（palpebral fissure height，PFH）增加 0.77 mm（95% 置信区间 0.63–0.91），眉睑距离减少 2.38 mm（95% 置信区间 -2.64 至 -2.12）；PFH 双侧不对称中位数从 0.5 mm 降到 0.2 mm，眉睑距离不对称中位数从 1.1 mm 降到 0.3 mm。没有与临时缝线相关的并发症。这是单中心回顾性单臂研究，作者说还要前瞻对照才能判断这一步是否改善结果。 创新点：切皮前先用临时缝线把要切除的皮肤对合起来，坐着看一眼再定切口，等于术中多一次预览。意义：眉下切口内侧切多切少都不好收场，22.4% 的眼睛因此改了设计，说明站着画的线并不总准；这一步不增加切口，也能当场撤回。但这是单中心回顾性研究、没有对照组，改设计后患者是否更满意没有数据，随访只有 1 个月。</description>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate></item><item><title>Three-Dimensional Condylar Landmark Displacement After Bimaxillary Orthognathic Surgery for Facial Asymmetry</title>
+<link>https://pubmed.ncbi.nlm.nih.gov/43168356/</link>
+<guid isPermaLink="false">2026-12-15-pmid-43168356</guid>
+<description>20 例下颌偏斜的面部不对称骨性 III 类患者，颏点偏离中线至少 4 mm，都做了 Le Fort I 截骨加双侧下颌升支矢状劈开截骨。把术前和术后 6 个月的计算机断层扫描（computed tomography，CT）配准到同一颅骨参考系，比较 5 个标志点的三维位移。只有内侧标志点有差异：非偏斜侧中位位移 2.61 mm，偏斜侧 1.44 mm（校正后 P=0.0183）；20 例中 16 例非偏斜侧移位更大。其余标志点和单轴方向没有检出校正后差异。作者在 6 例中隔 2 周重复测量，内侧位移的均方根误差为 1.09 mm，左右差值的均方根误差为 1.99 mm，并自己说明重复性有限，临床意义未定。 创新点：用术前术后三维 CT 配准，逐点量下颌骨髁突在双颌手术后的移位，并把偏斜侧和非偏斜侧分开比。意义：面部不对称患者做正颌后，髁突位置变了可能影响复发和关节，这篇提示内侧标志点在非偏斜侧动得更多。但只有 20 例，重复测量误差有 1.09 mm，作者自己也说临床意义未定，不能据此改手术方案。</description>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate></item><item><title>Reframing Contemporary Aesthetic Rhinoplasty Outcomes: A Critical Narrative Review and Proposed Layered Evidence Framework</title>
 <link>https://pubmed.ncbi.nlm.nih.gov/43161404/</link>
 <guid isPermaLink="false">2026-12-14-pmid-43161404</guid>
-<description>两名评审独立筛了 35 篇候选综述，每个量化问题只留一篇主综述；检索范围是 PubMed/MEDLINE、Embase、Scopus，到 2026-09-13，证据等级 V。四条结论：入路（内入路对开放式）在鼻通气上没分出优劣，也没能证明等效；保留式对切除式，背侧不平整的记录更少，残留或复发驼峰的记录反而更多，而且这些数据来自部分重叠、以同一个回顾队列为主的研究；压电骨刀只在术后第二天水肿上可能占一点便宜，器械本身没被单独拆出来看，恢复全程与长期效果都没差别；数字化工具做规划或模拟，没能证明手术结果更好。作者给的是一套分层框架：解剖与目标、改了哪几个部件、测的哪个结局、什么时候测、之后又做了什么处理。 创新点：把「术式标签」和「具体结局」拆开评。它引的证据主体是一个回顾队列，还在同一个病人身上同时改了入路、背侧处理、支撑和器械，好结果很难算到哪一项头上。意义：以后看到「保留式更好」这类文章，先问它测的是哪个结局、术后多久测、同期还改了什么，再看结论。这是叙述性综述，没做新的 Meta 分析，也没做正式证据分级，能拿来读文章，不能拿来当术式选择的依据。</description>
+<description>这是一篇按 SANRA 清单写的批判性叙述综述，检索 PubMed/MEDLINE、Embase、Scopus 到 2026 年 9 月 13 日，两名评审独立筛了 35 份候选综述，每个量化问题只留一篇主综述，证据等级 V。四条结论：入路（内入路对开放式）在鼻通气上没分出优劣，也没能证明等效；保留式对切除式，背侧不平整的记录更少，残留或复发驼峰的记录反而更多，而且这些数据来自部分重叠、以同一个回顾队列为主的研究；压电骨刀只在术后第二天水肿上可能占一点便宜，器械本身没被单独拆出来看，恢复全程与长期效果都没差别；数字化工具做规划或模拟，没能证明手术结果更好。作者给的是一套分层框架：解剖与目标、改了哪几个部件、测的哪个结局、什么时候测、之后又做了什么处理。 创新点：把「术式标签」和「具体结局」拆开评。同一个病人身上同时改了入路、背侧处理、支撑和器械，好结果很难算到哪一项头上。意义：以后看到「保留式更好」这类文章，先问它测的是哪个结局、术后多久测、同期还改了什么，再看结论。这是叙述性综述，没做新的 Meta 分析，也没做正式证据分级，能拿来读文章，不能拿来当术式选择的依据。</description>
 <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate></item><item><title>Study on the Surgical Pathway of Double-eyelid Surgery for Different Types of Upper Eyelid Contour Characteristics</title>
 <link>https://pubmed.ncbi.nlm.nih.gov/43155217/</link>
 <guid isPermaLink="false">2026-12-14-pmid-43155217</guid>
-<description>321 例重睑手术患者，随访平均 9.81±5.72 个月。作者按眼球前极与眶缘的向量关系、加上上睑软组织容量，把上睑轮廓分成 7 型；基本术式之外，分别加容量减少、容量再分布或容量补充。全部病例的重睑线在随访期内都保持住了。满意 282 例（87.9%），不满意 39 例（12.1%），问题集中在上睑凹陷、上睑臃肿或皮肤松弛、双侧不对称；26 例（8.1%）又做了修整手术。证据等级 IV。 创新点：这是一项单中心回顾队列，把上睑轮廓拆成两个能量出来的东西——眼球前极相对眶缘的位置、上睑软组织容量，然后按组合决定要不要动容量。意义：重睑线掉下来，常见原因是容量判断错了：该减的没减、该补的补不上。先定容量策略，再谈切口位置和固定方式。单中心回顾、无对照组，87.9% 这个满意率要跟自家基线比才有意义。</description>
+<description>321 例重睑手术患者，随访平均 9.81±5.72 个月。作者按眼球前极与眶缘的向量关系、加上上睑软组织容量，把上睑轮廓分成 7 型；基本术式之外，分别加容量减少、容量再分布或容量补充。全部病例的重睑线在随访期内都保持住了。满意 282 例（87.9%），不满意 39 例（12.1%），问题集中在上睑凹陷、上睑臃肿或皮肤松弛、双侧不对称；26 例（8.1%）又做了修整手术。证据等级 IV。 创新点：把上睑轮廓拆成两个能量出来的东西——眼球前极相对眶缘的位置、上睑软组织容量，然后按组合决定要不要动容量。意义：重睑线掉下来，常见原因是容量判断错了：该减的没减、该补的补不上。先定容量策略，再谈切口位置和固定方式。单中心回顾、没有对照组，87.9% 这个满意率要跟自家基线比才有意义。</description>
 <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate></item><item><title>Sequential Osteotomy for Mandibular Contouring in Patients with a Low-Lying Inferior Alveolar Nerve: Neurosensory Outcome Study</title>
 <link>https://pubmed.ncbi.nlm.nih.gov/43159230/</link>
 <guid isPermaLink="false">2026-12-14-pmid-43159230</guid>
