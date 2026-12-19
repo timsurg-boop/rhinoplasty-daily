@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-19",
+  "updated": "2026-12-19T07:45:00+08:00",
+  "source": "Europe PMC（MEDLINE/PubMed + 出版商直供）",
+  "window": "2026-12-12..12-19 检索（Europe PMC 检索接口当日可用）：鼻整形 12 条（43199629 为 12-18 已发，43193169 为 12-17 已发，43188881、43182841 为 12-16 已发，43180483 为 12-15 已发；43200848 AI 读片、43192823 AI 综述、43203992 AI 知情同意（无摘要）按 12-06 起口径不进正文；43199346 为阻塞性睡眠呼吸暂停综述未选；43207572 为兔动物实验未选；本期选 43184410）、亚洲人隆鼻 0 条、眼整形 3 条（43193641 为 12-18 已发，43180928 为额窦骨折不属眼睑整形，43072744 为 AI 结局综述；本期无新稿）、拉皮 4 条（43200833 无摘要；43193640 为 16 例硅胶片止血网小样本，未选；本期选 43193639）、面部骨骼改造 12 条（43192422 为 12-18 已发，43188393 为 12-17 已发，43186478 为 12-16 已发；43207405 德尔菲共识、43205968 试验方案、43198666 个案报道、43192900、43192429、43192418、43191210、43186510、43180933 中本期选 43186510）、隆胸/PRP/颅骨修复/小阴唇整形 本期未取。本期三条全部来自重点科：鼻整形 1 条（43184410 反向外侧截骨）+ 拉皮与面部提升 1 条（43193639 缝线固定眉提升）+ 面部骨骼改造 1 条（43186510 上颌四点定位）。",
+  "items": [
+    {
+      "id": "2026-12-19-pmid-43184410",
+      "pmid": "43184410",
+      "doi": "10.1097/prs.0000000000013656",
+      "journal": "Plastic and Reconstructive Surgery",
+      "title": "A Novel Approach to Osteotomy in Rhinoplasty: Reverse Lateral Osteotomy as an Alternative to Traditional Lateral Osteotomy.",
+      "tags": [
+        "鼻整形",
+        "截骨",
+        "鼻骨偏斜",
+        "修复鼻整形",
+        "反向截骨"
+      ],
+      "fact_zh": "44 例鼻整形患者，2021 年到 2024 年做了反向外侧截骨（reverse lateral osteotomy）：偏斜侧做常规外侧截骨，对侧做反向外侧截骨。患者中 37 名女性、7 名男性，平均年龄 28.6 岁；33 例是初次鼻整形，11 例是修复鼻整形。外侧截骨（lateral osteotomy）是把鼻骨两侧的骨壁切开，让歪的骨性鼻背能向中间移动。所有手术都完成，没有术中并发症；没有出现控制不住的骨折、开放顶畸形（open roof deformity，鼻背变宽、摸起来像屋顶开着）、术后不稳，也没有因为截骨失败而再修复。术后轻度水肿和瘀青在 10–14 天内消退。术后 1 年，39 例（88.6%）自评「很好」，5 例（11.4%）自评「好」；用 5 分 Likert 量表（5 分制满意度问卷）自评，平均满意度 4.89±0.32 分，高于中性中点 3 分（p<0.001）。证据等级 IV。",
+      "take_zh": "创新点：给明显偏斜或不对称的鼻骨换了一种截骨方向，偏斜侧用常规截骨，对侧用反向截骨，术中能更好地控制骨块移动的向量。意义：44 例里 33 例初鼻、11 例修复，术后没有控制不住的骨折、开放顶畸形或术后不稳；1 年时 39 例（88.6%）自评「很好」，平均满意度 4.89 分（满分 5 分）。局限：回顾性、44 例、没有对照组，证据等级 IV，满意度是患者自评；随访 1 年，更长期稳定性和鼻通气等功能指标摘要里没有报告。",
+      "scene_zh": "门诊里，患者问鼻子歪、骨性鼻背偏一侧能不能矫正，我说要看偏斜在哪一侧；这篇在偏斜侧做常规截骨、对侧做反向截骨，44 例里 11 例是修复鼻整形，术后 1 年 39 例自评「很好」。",
+      "fact_en": "This retrospective study included 44 patients who underwent rhinoplasty using the reverse lateral osteotomy technique between 2021 and 2024. The cohort included 37 females and 7 males with a mean age of 28.6 years; 33 patients underwent primary rhinoplasty and 11 underwent revision rhinoplasty. Osteotomy planning used a conventional osteotomy on the deviated side and a reverse lateral osteotomy on the contralateral side. Lateral osteotomy is the bone cut along the side walls of the nasal bones that lets the deviated bony dorsum move toward the midline. All procedures were completed without intraoperative complications, and there were no cases of uncontrolled fracture, open roof deformity, postoperative instability, or revision related to osteotomy failure. Mild edema and ecchymosis resolved within 10–14 days. At 1 year, 39 patients (88.6%) rated the outcome as very good and 5 patients (11.4%) as good; on a 5-point Likert satisfaction scale, the mean satisfaction score was 4.89 ± 0.32, significantly higher than the neutral midpoint of 3 (p < 0.001). Level of evidence IV.",
+      "take_en": "The novelty is a different direction of bone cut for markedly deviated or asymmetric nasal bones: conventional osteotomy on the deviated side and reverse lateral osteotomy on the contralateral side, which the authors say gives better vector control of bone mobilization. In practice, among 44 patients (33 primary and 11 revision rhinoplasty), there were no cases of uncontrolled fracture, open roof deformity or postoperative instability, and at 1 year 39 patients (88.6%) rated the outcome as very good, with a mean satisfaction score of 4.89 out of 5. This is a retrospective series of 44 patients with no control group (level of evidence IV), satisfaction was self-reported, and follow-up covered 1 year; longer-term stability and functional outcomes such as nasal airflow were not reported in the abstract.",
+      "first_author": "Sahin U",
+      "first_affil": "Department of Plastic, Reconstructive and Aesthetic Surgery, Private Clinic of Ugur Sahin, Istanbul, Turkey."
+    },
+    {
+      "id": "2026-12-19-pmid-43193639",
+      "pmid": "43193639",
+      "doi": "10.1007/s00266-026-06474-y",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Durable Temporal and Brow Fixation in Subperiosteal Facelift and a Novel Instrument for Reverdin Needle Manipulation: Tezel-Oscar Handle.",
+      "tags": [
+        "面部提升",
+        "眉提升",
+        "内镜",
+        "骨膜下",
+        "缝线固定"
+      ],
+      "fact_zh": "96 例做内镜颞部、颞中面部和眉提升的患者，用一套新的缝线固定方法做眉位置固定。手术在额顶区做骨膜下广泛剥离（subperiosteal dissection，在骨膜和骨头之间的层次分开），切口小，另加一个头皮中线小切口帮助固定；固定不用螺钉、骨隧道或可吸收固定钉（endotine），靠临时装到 Reverdin 针（一种带柄的缝合针）上的持眉固定器，把缝线拉紧，术中可以调牵拉方向。效果用眉位置分级量表（Brow Position Grading Scale，BPGS，0–4 分，分数下降代表眉位置改善）评估：3 名评估者取平均，术前 1.94 分降到术后 0.99 分，中位数从 2.0 降到 1.0。作者结论：眉位置有明显改善，这套固定能长期维持。证据等级 III。",
+      "take_zh": "创新点：把眉提升的固定从螺钉、骨隧道和 endotine 改成纯缝线固定，配了一个能临时装在 Reverdin 针上的手柄，术中可以调牵拉向量。意义：96 例术后眉位置评分从 1.94 降到 0.99（中位数 2.0 降到 1.0），不用打骨隧道或植入固定物；对不想在骨头上留螺钉、又需要调整眉高度和弧度的人，这是多一个选择。局限：单组 96 例、证据等级 III，摘要里没写对照组、随访时长和并发症；「长期维持」这句目前只有作者结论支撑，摘要没有给出 1 年以上的具体数据。",
+      "scene_zh": "门诊里，患者问眉提升要不要在骨头上打螺钉，我说现在有纯缝线固定的做法；这篇 96 例用缝线固定，眉位置评分从 1.94 降到 0.99，但没有对照组，长期效果还要再看。",
+      "fact_en": "This study evaluated 96 patients who underwent endoscopic temporal, endotemporo-midface and eyebrow lifts with a new suture-based fixation technique. A wide fronto-parietal subperiosteal dissection was performed through limited incisions, with a secondary midline scalp incision for enhanced fixation. The technique stabilized brow position without screws, bone tunnels or endotines, using a brow fixation instrument attached on demand to a Reverdin needle and allowing a variable vector of pull. Outcomes were assessed with the Brow Position Grading Scale (BPGS, 0–4, where a decrease indicates improvement): the mean score averaged across three reviewers decreased from 1.94 preoperatively to 0.99 postoperatively (median 2.0 vs 1.0). The authors conclude that brow position improved significantly and that the fixation may be durable. Level of evidence III.",
+      "take_en": "The novelty is replacing screws, bone tunnels and endotines for brow fixation with suture-only fixation, using a handle that attaches on demand to a Reverdin needle and allows the vector of pull to be adjusted during surgery. In practice, the brow position score among 96 patients fell from 1.94 to 0.99 (median 2.0 to 1.0) without drilling bone tunnels or implanting fixation devices; this offers another option when a surgeon wants to adjust brow height and contour without leaving screws in bone. This is a single-arm series of 96 patients (level of evidence III); the abstract does not report a control group, follow-up duration or complications, and the claim of durable fixation is not backed by specific data beyond 1 year in the abstract.",
+      "first_author": "Tezel E",
+      "first_affil": "Department of Plastic Reconstructive and Aesthetic Surgery, Marmara University School of Medicine, Istanbul, Turkey."
+    },
+    {
+      "id": "2026-12-19-pmid-43186510",
+      "pmid": "43186510",
+      "doi": "10.1016/j.jcms.2026.109992",
+      "journal": "Journal of Cranio-Maxillofacial Surgery",
+      "title": "The maxillary positioning using computer-aided design based on the four-point positioning method in orthognathic surgery.",
+      "tags": [
+        "面部骨骼改造",
+        "正颌",
+        "上颌定位",
+        "数字化",
+        "截骨精度"
+      ],
+      "fact_zh": "34 例做双颌正颌手术的面部畸形患者，分成 2 组各 17 例：对照组用传统中间咬合板（intermediate occlusal splint，术中戴在上下牙之间、把上颌带到计划位置的板）定位上颌，试验组用上颌四点定位法（four-point positioning）。术前做虚拟手术规划（virtual surgical planning，VSP，在电脑上模拟截骨和移动），术后拍螺旋 CT，用迭代最近点（iterative closest point，ICP，把术前计划和术后 CT 叠在一起比对的配准方法）对齐，比较上颌 8 个标志点的三维误差和平均偏差。2 组总体三维误差分别为 1.23±0.26 mm 和 1.28±0.71 mm，组间没有统计学差异（p>0.05）；分区比较时，四点定位在梨状孔区（piriform region，鼻腔前方的开口周围）和切牙区（incisor region，门牙所在位置）的精度更好（p<0.05）。",
+      "take_zh": "创新点：用四点定位代替咬合板，把电脑上规划的上颌位置搬到手术台上，并用术后 CT 逐点量误差。意义：34 例里两种方法总体误差差不多（1.23 mm 对 1.28 mm，p>0.05），但四点定位在梨状孔区和切牙区更准（p<0.05）；这两个区域正好影响鼻基底和上唇外形，对在意面中下部形态的人有参考价值。局限：34 例、每组 17 例，摘要没写是否随机分组，也没交代随访和术后稳定性；四点定位的具体操作和器械依赖程度需要看全文。",
+      "scene_zh": "门诊里，患者问正颌手术上颌能放多准，我说常用咬合板定位；这篇 34 例用四点定位，总体误差和咬合板差不多，梨状孔区和切牙区更准。",
+      "fact_en": "This study included 34 patients with facial deformity who underwent bimaxillary orthognathic surgery, divided into two groups of 17 each. The control group used conventional intermediate occlusal splint positioning, while the experimental group used maxillary four-point positioning. Preoperative virtual surgical planning (VSP) and postoperative spiral CT data were registered with iterative closest point (ICP) registration, and the 3D error and mean deviation of 8 maxillary landmarks were compared with point-to-point landmark analysis. The overall 3D errors were 1.23 ± 0.26 mm and 1.28 ± 0.71 mm, with no significant between-group difference (p > 0.05). In subgroup regional analysis, four-point positioning showed significantly better accuracy in the piriform region (around the opening in front of the nasal cavity) and the incisor region (around the front teeth) (p < 0.05).",
+      "take_en": "The novelty is replacing the occlusal splint with four-point positioning to transfer the computer-planned maxillary position to the operating room, and measuring the error point by point on postoperative CT. In practice, overall error was similar between the two methods among 34 patients (1.23 mm vs 1.28 mm, p > 0.05), but four-point positioning was more accurate in the piriform and incisor regions (p < 0.05); these regions shape the nasal base and upper lip, so the difference is relevant when midfacial and lower-face contour matters. This is a series of 34 patients (17 per group); the abstract does not state whether allocation was randomized or report follow-up and postoperative stability, and the specific four-point procedure and equipment requirements need the full text.",
+      "first_author": "Li D",
+      "first_affil": "Department of Oral and Maxillofacial Surgery, School and Hospital of Stomatology, China Medical University, Liaoning Provincial Key Laboratory of Oral Diseases, Shenyang, China; Department of Stomatology, The First Hospital of Harbin, Harbin, China."
+    }
+  ]
+}

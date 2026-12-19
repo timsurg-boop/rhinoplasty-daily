@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-16",
+  "updated": "2026-12-16T07:38:00+08:00",
+  "source": "Europe PMC (MEDLINE/PubMed + publisher feeds)",
+  "window": "2026-12-09..12-16 检索：鼻整形 9 条（43162372、43161404、43158265、43180483 为往期已发；43165613 AI 规划按 12-06 起口径不进正文；1 篇预印本无 PMID；本期选 43188881、43182841，43184410 备用）、亚洲人隆鼻 0 条（连续 11 日 0）、眼整形 2 条（43162251 为 12-13 已发，43180928 额窦骨折不属眼睑整形）、拉皮 0 条、面部骨骼改造 7 条（43168356 为 12-15 已发；43170755 无摘要；本期选 43186478，43180933 备用）、隆胸/PRP/颅骨修复/小阴唇整形 本期未取。本期三条全部来自重点科：鼻整形 2 条（43188881 肋软骨骨化 CT 大样本 + 43182841 唇裂二期鼻整形鼻背垫高）+ 面部骨骼改造 1 条（43186478 汉族骨性 III 类手术判别模型）。次要科本期不出，不凑数。",
+  "items": [
+    {
+      "id": "2026-12-16-pmid-43188881",
+      "pmid": "43188881",
+      "doi": "10.1177/26893614261514921",
+      "journal": "Facial plastic surgery & aesthetic medicine",
+      "title": "Costal Cartilage Ossification Analyzed on Computed Tomography Scans: A Study of 1800 Patients to Inform Surgical Planning for Graft Harvest in Rhinoplasty.",
+      "tags": [
+        "鼻整形",
+        "肋软骨",
+        "骨化",
+        "术前CT",
+        "移植物"
+      ],
+      "fact_zh": "对 1800 名 21–65 岁患者的胸部计算机断层扫描（computed tomography，CT）做回顾性分析（900 名女性、900 名男性，平均年龄 43.0 ± 12.8 岁），按 5 岁间隔分 9 组，每组 100 名女性、100 名男性，评估右侧第四至第七肋软骨的骨化与移植适用性。骨化定义为密度超过 150 HU（Hounsfield units，亨氏单位）；共评估 7200 根肋软骨。骨化检出率女性 72.4%、男性 75.7%（P=0.11），随年龄升高（每十年校正比值比 2.7，P<0.001）。21–25 岁女性中 15% 没有影像学上合适的移植物；男性 60 岁以后不合适的比例才超过 50%。第七肋软骨适用性高于其他肋，第四肋较低。作者结论：术前胸部 CT 上是否有至少 30 mm 的未骨化软骨，比单看年龄更能判断能否取到可用的自体肋软骨。",
+      "take_zh": "创新点：用 1800 例胸部 CT 把肋软骨骨化按年龄、性别和具体肋位拆开看，并给出一个能直接执行的影像标准。意义：术前肋骨 CT 上看到至少 30 mm 未骨化段，就说明这根肋可能还能取；年龄只作参考，21–25 岁女性也有 15% 取不到合适软骨。这是回顾性影像研究，没有术中取材结果或术后随访，读片标准与实际可用性之间还差一步。",
+      "scene_zh": "门诊里，患者问取肋软骨前为什么要拍肋骨 CT，我说片子上有没有一段没骨化的软骨，比年龄更能说明能不能取；年轻也不一定够用，片子才说了算。",
+      "fact_en": "Thoracic computed tomography (CT) scans of 1800 patients aged 21-65 years (900 women, 900 men; mean age 43.0 ± 12.8 years) were retrospectively reviewed across nine 5-year cohorts, each with 100 women and 100 men, to assess ossification and graft suitability of the right fourth to seventh costal cartilages. Ossification was defined as opacity >150 Hounsfield units (HUs), and 7200 costal cartilages were assessed. Ossification prevalence was 72.4% in women and 75.7% in men (P=0.11) and increased with age (adjusted odds ratio 2.7 per decade; P<0.001). A radiographically suitable graft was absent in 15% of women aged 21-25 years; unsuitability exceeded 50% only in men beyond age 60 years. The seventh costal cartilage showed higher suitability than the other ribs and the fourth lower suitability. The authors conclude that the presence of a ≥30 mm nonossified cartilage segment on preoperative thoracic CT, rather than patient age alone, better identifies a usable autologous costal cartilage graft.",
+      "take_en": "The novelty is a large CT series that breaks costal cartilage ossification down by age, sex and specific rib level and gives an actionable imaging criterion. In practice, a ≥30 mm nonossified segment on preoperative chest CT suggests the rib may still be usable; age is only a reference, and 15% of women aged 21-25 years lacked a suitable graft. This is a retrospective imaging study without intraoperative harvest findings or postoperative follow-up, so the CT criterion and actual usability are not yet directly linked.",
+      "first_author": "Oruk V",
+      "first_affil": "Department of Otolaryngology-Head and Neck Surgery, Medicana Bursa Hospital, Bursa, Türkiye."
+    },
+    {
+      "id": "2026-12-16-pmid-43182841",
+      "pmid": "43182841",
+      "doi": "10.1177/10556656261514428",
+      "journal": "The Cleft palate-craniofacial journal : official publication of the American Cleft Palate-Craniofacial Association",
+      "title": "Face Scan Analysis of Dorsal Height Changes After Free Diced Cartilage Versus Diced Cartilage Wrapped in Deep Temporal Fascia.",
+      "tags": [
+        "鼻整形",
+        "唇裂鼻",
+        "鼻背垫高",
+        "切碎软骨",
+        "三维扫描"
+      ],
+      "fact_zh": "26 例单侧或双侧唇裂鼻畸形患者做二期鼻整形，鼻背垫高用 2 种方法：1 组 13 例用游离切碎软骨（free diced cartilage graft，FDCG），另 1 组 13 例用颞深筋膜包裹切碎软骨（diced cartilage wrapped in deep temporal fascia，DCTF）。术前（T0）、术后 3 个月（T1）和 12 个月（T2）做三维（3D）表面激光扫描，量鼻根高度、鼻骨下缘高度、鼻尖上区高度和眉间—鼻尖上角。平均年龄 21.65 ± 5.6 岁。12 个月时 2 组鼻背高度都比术前增加（P<0.05）；FDCG 组从 T1 到 T2 的高度回落幅度小于 DCTF 组，但 12 个月时 2 组鼻背绝对高度没有统计学差异。",
+      "take_zh": "创新点：用三维表面扫描追踪唇裂二期鼻整形后鼻背高度，在 3 个月和 12 个月各量 1 次，比较游离切碎软骨与筋膜包裹切碎软骨。意义：唇裂鼻的鼻背皮肤紧、瘢痕多，移植物后期回缩是常见顾虑；这篇文章提示游离切碎软骨在 3 到 12 个月间的回落更小，但 2 组 12 个月时的绝对高度差不多。样本只有 26 例（每组 13 例），是单中心回顾性比较研究，随访只到 12 个月，不能据此判定哪种方法更好。",
+      "scene_zh": "门诊里，家长问唇裂鼻子做完还会不会再塌，我说鼻背垫的软骨头几个月会吸收一点，3 个月到一年最明显；这篇量了 2 种做法，差距不大，选哪种要看鼻背皮肤和瘢痕条件。",
+      "fact_en": "In 26 patients with unilateral or bilateral cleft lip-nasal deformity undergoing secondary rhinoplasty, dorsal augmentation used 2 techniques: 1 group of 13 patients received free diced cartilage graft (FDCG) and 1 group of 13 patients received diced cartilage wrapped in deep temporal fascia (DCTF). Three-dimensional (3D) surface laser scanning was performed preoperatively (T0), at 3 months postoperatively (T1), and at 12 months postoperatively (T2), measuring radix height, rhinion height, supratip height, and the glabella-supratip angle. The mean age was 21.65 ± 5.6 years. At 12 months, absolute dorsal height increased from T0 in both groups (P<0.05); the reduction from T1 to T2 was smaller in the FDCG group than in the DCTF group, but there was no statistically significant difference in absolute dorsal height between the 2 groups at 12 months.",
+      "take_en": "The novelty is using 3D surface scanning to track dorsal height after secondary cleft rhinoplasty at 3 and 12 months and compare free diced cartilage with fascia-wrapped diced cartilage. In practice, dorsal skin in cleft noses is tight and scarred, so late graft resorption is a common concern; this study suggests smaller reduction from 3 to 12 months with free diced cartilage, while absolute height at 12 months was similar between the 2 groups. The sample is only 26 patients (13 per group) in a single-centre retrospective comparative study, and follow-up ends at 12 months, so it cannot establish which method is better.",
+      "first_author": "Khaengkun A",
+      "first_affil": "Department of Oral and Maxillofacial Surgery, Faculty of Dentistry, Mahidol University, Bangkok, Thailand."
+    },
+    {
+      "id": "2026-12-16-pmid-43186478",
+      "pmid": "43186478",
+      "doi": "10.1016/j.ortho.2026.101299",
+      "journal": "International orthodontics",
+      "title": "Development and validation of a discriminant model for surgical versus non-surgical treatment in adult Han Chinese patients with skeletal Class III malocclusion: A retrospective cohort study.",
+      "tags": [
+        "面部骨骼",
+        "正颌",
+        "骨性III类",
+        "判别模型",
+        "东亚人群"
+      ],
+      "fact_zh": "这项回顾性队列研究纳入 242 例成年汉族骨性 III 类错颌患者：182 例（新疆，89 例非手术、93 例手术）用来建模，60 例（西安，每组 30 例）做外部验证。从 56 项头影测量指标中筛出 6 项（ANB 角、U6/PP、覆盖、BsLL/FH、CondAx-MP、Si-(Li-Pg')），建立判别函数，Y>0 判为手术。建模组重代入 AUC 0.935（95% 置信区间 0.899–0.966），留一法交叉验证 AUC 0.923（0.883–0.958），外部验证 AUC 0.964（0.914–0.997）；准确率分别为 86.26%、84.62%、85.00%，外部验证敏感度 80.00%、特异度 90.00%。作者自己说外部验证只有 60 例，目前只能算研究工具，不能当作常规临床决策依据。",
+      "take_zh": "创新点：只用 6 项头影测量指标，就给成年汉族骨性 III 类患者做了一个「做手术还是不做手术」的判别式，并在另一家医院做了外部验证。意义：这类患者常在正畸和正颌之间犹豫，一个能量化的提示可以帮医生把讨论落到具体指标上；外部验证 AUC 0.964、准确率 85.00%，看起来不低。但这是回顾性研究，外部验证只有 60 例、30 例手术 30 例非手术，作者自己也说只能算研究工具，临界病例仍要全面评估，不能拿一个公式替患者做决定。",
+      "scene_zh": "门诊里，患者问骨性三类到底是箍牙还是做正颌，我说要看骨骼差多少、咬合和面型一起量；这项研究把几个头影指标合成了一个分数，能当参考，真到边界上的病人还得当面看。",
+      "fact_en": "This retrospective cohort study included 242 adult Han Chinese patients with skeletal Class III malocclusion: 182 patients (Xinjiang; 89 non-surgical, 93 surgical) were used for model training and 60 patients (Xi'an; 30 per group) for independent external validation. From 56 cephalometric variables, 6 variables were selected (ANB angle, U6/PP, overjet, BsLL/FH, CondAx-MP, and Si-(Li-Pg')) to build a discriminant function, with Y>0 indicating surgery. The AUC was 0.935 (95% confidence interval 0.899-0.966) for resubstitution, 0.923 (0.883-0.958) for leave-one-out cross-validation, and 0.964 (0.914-0.997) for external validation; accuracies were 86.26%, 84.62%, and 85.00%, respectively, and external sensitivity and specificity were 80.00% and 90.00%. The authors note that external validation included only 60 patients and that the model should currently be regarded as a research tool rather than a routine clinical decision aid.",
+      "take_en": "The novelty is a discriminant formula using only 6 cephalometric variables to distinguish surgical from non-surgical candidates among adult Han Chinese patients with skeletal Class III malocclusion, with external validation at another hospital. In practice, these patients often face a choice between orthodontics and orthognathic surgery, and a quantitative prompt could help ground the discussion in specific measurements; external validation AUC was 0.964 with 85.00% accuracy, which looks reasonable. But this is a retrospective study, external validation included only 60 patients (30 surgical and 30 non-surgical), and the authors themselves call it a research tool; borderline cases still need full clinical evaluation, and a formula cannot make the decision for the patient.",
+      "first_author": "Song J",
+      "first_affil": "Department of Stomatology, Shihezi University, Xinjiang Uygur Autonomous Region, PR, China."
+    }
+  ]
+}

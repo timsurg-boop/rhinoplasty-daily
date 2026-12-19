@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-17",
+  "updated": "2026-12-17T07:35:00+08:00",
+  "source": "PubMed E-utilities（Europe PMC 检索接口 503，本期改由 PubMed 取数）",
+  "window": "2026-12-10..12-17 检索（Europe PMC 检索接口返回 503，改用 PubMed E-utilities 同一套关键词）：鼻整形 10 条（43162372、43161404、43158265、43180483、43188881、43182841 为往期已发；43165613 AI 规划、43192823 AI 综述按 12-06 起口径不进正文；43196209 唇裂前颌骨后退不属鼻整形；本期选 43193169，43184410、43187767 备用）、亚洲人隆鼻 0 条、眼整形 4 条（43162251 往期已发；43180928 额窦骨折不属眼睑整形；本期选 43187777，43193641 备用）、拉皮 2 条（均为小样本技术报告，未选）、面部骨骼改造 13 条（43168356 12-15 已发、43186478 12-16 已发；本期选 43188393，43192422、43192429 备用）、隆胸/PRP/颅骨修复/小阴唇整形 本期未取。本期三条全部来自重点科：鼻整形 1 条 + 眼整形 1 条 + 面部骨骼改造 1 条。",
+  "items": [
+    {
+      "id": "2026-12-17-pmid-43193169",
+      "pmid": "43193169",
+      "doi": "10.1093/asj/sjag278",
+      "journal": "Aesthetic surgery journal",
+      "title": "Ultrasonic Rhinosculpture: Clinical Experience and Cone-beam CT Assessment of One-year Nasal Bone Thickness Changes.",
+      "tags": [
+        "鼻整形",
+        "鼻骨",
+        "超声骨塑形",
+        "锥形束CT",
+        "截骨"
+      ],
+      "fact_zh": "2017 年到 2024 年，用压电超声做鼻骨塑形（ultrasonic rhinosculpture，URS）的鼻整形共 676 例，其中初次 462 例、二次 214 例。完全截骨只用在 59 例初次（12.8%）和 4 例二次（1.9%）上；98.1% 的二次鼻整形没有做完全截骨。另有一组 40 例初次鼻整形患者，术前和术后 1 年各做一次锥形束 CT（cone-beam computed tomography，CBCT），在双侧 6 个解剖点量鼻骨厚度。1 年后所有点的骨厚度都明显下降（P<0.001），降得最多的是前外侧 keystone 区，双侧约 46%；上外侧壁降得中等，中外侧壁降得较少。",
+      "take_zh": "创新点：把压电超声的鼻骨塑形放在 676 例里做，并用锥形束 CT 量了 1 年后的骨厚度变化。意义：多数二次鼻整形可以不做完全截骨，靠渐进磨薄把鼻骨轮廓调顺；1 年后骨变薄最多的是前外侧 keystone 区，双侧约 46%。这是单中心回顾性系列，影像那一组只有 40 例，磨薄后骨头够不够结实、会不会反弹，摘要里没有回答。",
+      "scene_zh": "门诊里，患者问鼻骨宽是不是一定要敲断，我说现在有一种超声磨骨的做法，不敲断也能把骨面磨薄一点；这篇量了一年，骨头确实会变薄，但结不结实还要再看看。",
+      "fact_en": "This retrospective series analyzed 676 rhinoplasty procedures with ultrasonic rhinosculpture (URS) from 2017 to 2024: 462 primary and 214 secondary cases. Complete osteotomies were performed in 59 primary cases (12.8%) and 4 secondary cases (1.9%); 98.1% of secondary rhinoplasties were managed without complete osteotomies. A separate group of 40 primary rhinoplasty patients underwent cone-beam computed tomography (CBCT) before surgery and 1 year after surgery, with nasal bone thickness measured bilaterally at 6 anatomical points. At 1 year, bone thickness decreased significantly at all points (P<0.001). The greatest reduction was in the anterior lateral keystone area, about 46% bilaterally; the upper lateral wall showed moderate reduction, and the mid-lateral wall less.",
+      "take_en": "The novelty is a series of 676 rhinoplasty cases using piezoelectric ultrasonic bone reshaping, with cone-beam CT measurement of bone thickness change at 1 year. In practice, most secondary rhinoplasties could be managed without complete osteotomies, using progressive thinning to reshape the nasal bone contour; at 1 year the greatest thinning was in the anterior lateral keystone area, about 46% bilaterally. This is a single-centre retrospective series, and the imaging group included only 40 patients; whether thinning weakens the bone or relapses later is not answered in the abstract.",
+      "first_author": "Zholtikov V",
+      "first_affil": "Private practice in Saint Petersburg, Russia."
+    },
+    {
+      "id": "2026-12-17-pmid-43187777",
+      "pmid": "43187777",
+      "doi": "10.1007/s00266-026-06495-7",
+      "journal": "Aesthetic plastic surgery",
+      "title": "Structural Narrowing Revision for Overly Wide Upper Eyelid Creases with Pretarsal Fullness: Morphologic Outcomes in East Asian Patients.",
+      "tags": [
+        "眼整形",
+        "双眼皮修复",
+        "重睑过宽",
+        "东亚人群",
+        "眼睑形态"
+      ],
+      "fact_zh": "这项回顾性病例系列纳入 1 名医生在 2023 年至 2025 年治疗的 60 例东亚患者（116 只眼），都是双眼皮过宽、睑板前臃肿（pretarsal fullness）来做修复。平均随访 15.7 ± 4.0 个月，用标准化照片量解剖重睑高度（sACH）、外观重睑高度（sApCH）、睑板前暴露面积指数（PEAI）和睑缘反射距离 1（MRD1）。术后 sACH 平均减少 0.239，sApCH 减少 0.160，PEAI 减少 0.175；MRD1 增加 0.766 mm（均 P<0.001）。sApCH 和 PEAI 的下降高度相关（Spearman ρ=0.885）。随访中没有血肿、感染、持续性睑闭合不全或多重睑。",
+      "take_zh": "创新点：用 4 个可量化的照相指标，专门看东亚人过宽双眼皮伴睑板前臃肿的修复效果。意义：修复要同时收小重睑高度和睑板前暴露面积，两者在这组里同步下降（ρ=0.885），睑缘位置（MRD1）还抬高 0.766 mm。这是单术者、回顾性、证据等级 IV 的病例系列，平均随访 15.7 个月，没有对照组，不能据此说这种修法比其他方法好。",
+      "scene_zh": "门诊里，姑娘拿着外院做的宽双眼皮来问能不能改窄，我说能改，但切口位置、睫毛根露多少、上眼皮的软组织要一起算；这篇用照片量了 60 例，宽出来的那一条确实能收窄，睫毛根也露得多一点。",
+      "fact_en": "This retrospective case series included 60 East Asian patients (116 eyelids) treated by 1 surgeon from 2023 to 2025 for overly wide upper eyelid creases with pretarsal fullness. Mean follow-up was 15.7 ± 4.0 months. Standardized photographs were used to measure anatomic crease height (sACH), apparent crease height (sApCH), pretarsal exposure area index (PEAI) and margin reflex distance 1 (MRD1). Mean reductions were 0.239 for sACH, 0.160 for sApCH and 0.175 for PEAI; MRD1 increased by 0.766 mm (all P<0.001). Reductions in sApCH and PEAI were strongly correlated (Spearman ρ=0.885). No hematoma, infection, persistent lagophthalmos or multiple creases were observed.",
+      "take_en": "The novelty is using 4 measurable photographic indices to evaluate revision of overly wide upper eyelid creases with pretarsal fullness in East Asian patients. In practice, revision needs to reduce both crease height and pretarsal exposure area; in this series the two fell together (ρ=0.885), while eyelid margin position (MRD1) rose by 0.766 mm. This is a single-surgeon retrospective case series (level of evidence IV) with mean follow-up of 15.7 months and no control group, so it cannot show this method is better than others.",
+      "first_author": "Lv Y",
+      "first_affil": "Department of Aesthetic Surgery, Mianyang Hospital of Traditional Chinese Medicine, Affiliated to Chengdu University of Traditional Chinese Medicine, Mianyang, Sichuan, China."
+    },
+    {
+      "id": "2026-12-17-pmid-43188393",
+      "pmid": "43188393",
+      "doi": "10.1111/joor.70405",
+      "journal": "Journal of oral rehabilitation",
+      "title": "Factors Associated With Obstructive Sleep Apnea in Patients With Maxillo-Mandibular Deformities.",
+      "tags": [
+        "面部骨骼改造",
+        "正颌",
+        "睡眠呼吸暂停",
+        "术前筛查",
+        "多导睡眠监测"
+      ],
+      "fact_zh": "这项研究连续纳入 100 例准备做正颌手术的成人颌面畸形（maxillo-mandibular deformities，MMD）患者，术前做临床检查、夜间多导睡眠监测、头影测量和上气道 CT，并与 64 例按年龄、性别、体重指数匹配的健康人对照。MMD 组呼吸暂停低通气指数（apnea-hypopnea index，AHI）≥5 次/小时的比例为 20%，与对照组相近；AHI 中位数 1.6（0.3–3.9），只有 4% 的人 AHI ≥15。年龄，以及响亮鼾声合并至少一项其他症状（如夜尿或嗜睡），是 AHI ≥5 的独立预测因素（乐观校正后 AUC 0.756）；加上头影测量或咽腔径线，预测效果没有稳定提高。作者结论：正颌人群的阻塞性睡眠呼吸暂停（obstructive sleep apnea，OSA）比例不比一般人群高，术前筛查应针对 50 岁以上、打鼾响并伴有其他症状的患者。",
+      "take_zh": "创新点：用整夜睡眠监测给 100 例连续纳入的正颌候选患者查了 OSA，并和 64 例匹配对照比较。意义：颌面畸形的人不一定更容易有睡眠呼吸暂停，这里比例是 20%，和一般人群差不多；真正该警惕的是 50 岁以上、鼾声响还合并夜尿或嗜睡的人。头影测量和咽腔 CT 径线帮不上忙，问年龄、问打鼾和症状就够了。这是单中心连续病例，作者也说预测模型还要在更大样本里验证。",
+      "scene_zh": "门诊里，患者问下巴后缩是不是睡觉一定打呼、会不会缺氧，我说颌骨和睡眠呼吸暂停不是一回事；这篇查了 100 例，比例和普通人差不多，但过了 50 岁、鼾声响又夜尿多的，该去做个睡眠监测。",
+      "fact_en": "This study consecutively included 100 adults with maxillo-mandibular deformities (MMD) scheduled for orthognathic surgery. Before surgery all had a clinical examination, nocturnal polysomnography, cephalometric analysis and upper airway CT, and they were compared with 64 healthy controls matched for age, sex and body mass index. In the MMD group, 20% had an apnea-hypopnea index (AHI) ≥ 5 per hour, similar to the control group; the median AHI was 1.6 (0.3-3.9), and only 4% had AHI ≥ 15. Age, and loud snoring combined with at least one other symptom such as nocturia or sleepiness, were independent predictors of AHI ≥ 5 (optimism-corrected AUC 0.756); adding cephalometric measurements or pharyngeal dimensions did not consistently improve prediction. The authors conclude that the prevalence of obstructive sleep apnea (OSA) in this orthognathic population is not higher than in the general population, and that preoperative screening should target patients over 50 years of age with loud snoring plus other symptoms.",
+      "take_en": "The novelty is a full-night sleep study in 100 orthognathic candidates compared with 64 matched controls. In practice, people with maxillomandibular deformities are not necessarily more likely to have sleep apnea: the prevalence here was 20%, similar to the general population; the patients to watch are those over 50 with loud snoring plus nocturia or sleepiness. Cephalometric measurements and pharyngeal CT dimensions did not help; asking about age, snoring and symptoms is enough. The sample is 100 patients, and the authors say the prediction model still needs confirmation in a larger sample.",
+      "first_author": "Kerbrat A",
+      "first_affil": "AP-HP, Groupe Hospitalier Universitaire APHP-Sorbonne Université, site Pitié-Salpêtrière, Service de chirurgie maxillo-faciale, Paris, France."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-18",
+  "updated": "2026-12-18T07:35:00+08:00",
+  "source": "Europe PMC（MEDLINE/PubMed + 出版商直供）",
+  "window": "2026-12-11..12-18 检索（Europe PMC 检索接口当日可用）：鼻整形 10 条（43193169 为 12-17 已发；43200848 AI 读片、43192823 AI 综述按 12-06 起口径不进正文；43199346 为阻塞性睡眠呼吸暂停综述未选；43188881、43182841、43180483 为往期已发；本期选 43199629，43184410 备用）、亚洲人隆鼻 0 条、眼整形 2 条（43180928 额窦骨折不属眼睑整形；本期选 43193641）、拉皮 3 条（43200833 无摘要；43193639、43193640 均为小样本技术报告，未选）、面部骨骼改造 12 条（43188393 为 12-17 已发、43186478 为 12-16 已发、43168356 为 12-15 已发；43192429、43192900、43191210 备用；本期选 43192422）、隆胸/PRP/颅骨修复/小阴唇整形 本期未取。本期三条全部来自重点科：鼻整形 1 条（43199629 鼻小柱切口瘢痕与缝线、皮肤厚度）+ 眼整形 1 条（43193641 球状眶脂肪瓣折叠）+ 面部骨骼改造 1 条（43192422 微创 Le Fort I 随机对照）。",
+  "items": [
+    {
+      "id": "2026-12-18-pmid-43199629",
+      "pmid": "43199629",
+      "doi": "10.1007/s00266-026-06500-z",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Long-Term Transcolumellar Scar Outcomes After Open Rhinoplasty: Suture Material and Photograph-Based Nasal Skin Thickness Classification.",
+      "tags": [
+        "鼻整形",
+        "鼻小柱切口",
+        "瘢痕",
+        "缝合线",
+        "鼻皮肤厚度"
+      ],
+      "fact_zh": "71 例开放式鼻整形患者术后至少随访 12 个月，在术后第 12 个月用标准基底位和侧位照片评估鼻小柱横切口（transcolumellar incision）的瘢痕。评估用 Erol 等提出的四部分鼻小柱瘢痕量表（色素沉着、切迹、高低不平、整体外观，总分 0–6 分，分数越高越好），另加整体瘢痕显眼度评分（1 分=很差，5 分=看不出来）。由 1 名不知缝合线材的观察者相隔 1 个月评 2 次。比较不可吸收聚丙烯线和快吸收聚乳酸羟基乙酸（polyglactin 910）线：12 个月时两种线的总瘢痕评分（p=0.323）和显眼度（p=0.215）没有显著差异，多因素分析里缝合线材与两项结局都没有独立关联。按照片划分的鼻皮肤厚度类别里，薄皮组得到「不显眼」评分的几率低于厚皮组，比值比（odds ratio，OR）为 0.11（p=0.013）。观察者内一致性用组内相关系数（intraclass correlation coefficient，ICC）衡量：总评分中等（ICC(3,1)=0.504，ICC(3,2)=0.670），显眼度良好（ICC(3,1)=0.783，ICC(3,2)=0.879）。",
+      "take_zh": "创新点：把鼻小柱横切口的长期瘢痕和缝合线材、鼻部皮肤厚薄放在一起看，用盲法照片评分比较了不可吸收线和快吸收线。意义：选哪种线对 1 年后的瘢痕影响不大，术前看鼻尖皮肤厚薄更能预判瘢痕显不显眼：薄皮组照片评分「不显眼」的几率是厚皮组的 0.11 倍（OR=0.11）。局限：回顾性研究、71 例，评分靠照片，总评分的评分者内一致性只到中等（ICC(3,1)=0.504），作者也说需要前瞻性、直接测量皮肤厚度的研究来验证。",
+      "scene_zh": "门诊里，患者问鼻小柱那道切口以后会不会留一道白印，我说缝线选哪种影响不大，鼻子皮肤薄的人那道印子更容易看出来，术前先看看鼻尖皮肤。",
+      "fact_en": "This retrospective study included 71 patients who underwent open rhinoplasty with a transcolumellar incision and completed at least 12 months of follow-up. Scar assessment used standardized basal and lateral photographs taken at the 12th postoperative month, with the four-component Erol columellar scar rating scale (pigmentation, notching, level difference, overall appearance; total 0–6, higher scores indicating better quality) and a global scar noticeability score (1 = very poor, 5 = not noticeable). A single observer blinded to suture material rated the photographs on 2 occasions 1 month apart. Comparing nonabsorbable polypropylene with rapidly absorbable polyglactin 910, no significant differences were found at 12 months in the mean total scar score (p = 0.323) or scar noticeability (p = 0.215); suture material was not independently associated with either outcome in multivariable analysis. In the photograph-based nasal skin thickness classification, the thin-skin group had lower odds of favorable scar noticeability than the thick-skin group, with an odds ratio (OR) of 0.11 (p = 0.013). Intra-rater reliability was assessed with the intraclass correlation coefficient (ICC): moderate for the total scar score (ICC(3,1) = 0.504; ICC(3,2) = 0.670) and good for scar noticeability (ICC(3,1) = 0.783; ICC(3,2) = 0.879).",
+      "take_en": "The novelty is examining long-term transcolumellar scar outcomes together with suture material and nasal skin thickness, using blinded photographic ratings to compare nonabsorbable and rapidly absorbable sutures. In practice, the choice of suture material had little effect on the scar at 12 months, while nasal skin thickness judged from photographs was linked to how noticeable the scar looked: the thin-skin group had 0.11 times the odds of a favorable noticeability rating compared with the thick-skin group (OR = 0.11). This is a retrospective study of 71 patients; the ratings came from photographs and intra-rater reliability for the total score was only moderate (ICC(3,1) = 0.504), and the authors say prospective studies with direct skin thickness measurement are needed.",
+      "first_author": "Karataş HA",
+      "first_affil": "Department of Otorhinolaryngology - Head and Neck Surgery, Konya Numune Hospital, Konya, Turkey."
+    },
+    {
+      "id": "2026-12-18-pmid-43193641",
+      "pmid": "43193641",
+      "doi": "10.1007/s00266-026-06533-4",
+      "journal": "Aesthetic Plastic Surgery",
+      "title": "Upper Blepharoplasty with Spherical Orbital Fat Flap Folding technique for Correcting Multiple Eyelid Folds and Superior Fossa Depression.",
+      "tags": [
+        "眼整形",
+        "上睑成形",
+        "多重睑",
+        "上眶区凹陷",
+        "眶脂肪"
+      ],
+      "fact_zh": "48 例中国女性患者，2020 年到 2025 年做上睑成形术（upper blepharoplasty），用球状眶脂肪瓣折叠技术（spherical orbital fat flap folding）同时矫正多重睑（multiple eyelid folds，上眼皮多出一道或几道褶）和上眶区凹陷（superior orbital fossa depression，眉毛下方、上眼皮上方的凹陷）。术前和术后量上眶区凹陷深度，从 6.3±1.6 mm 降到 2.4±1.3 mm（P<0.001），患者满意率 95.8%，随访期间没有严重并发症。作者结论：这项技术短期到中期效果可以，长期能不能维持还要更久随访；证据等级 IV。",
+      "take_zh": "创新点：用球状眶脂肪瓣折叠，处理东亚人常见的多重睑加上眶区凹陷。意义：上眶区凹陷深度从 6.3±1.6 mm 降到 2.4±1.3 mm（P<0.001），48 例患者满意率 95.8%，随访没有严重并发症；对眶脂肪量有限、单纯把脂肪瓣平铺撑不起来的人，这是可选的细节做法。局限：回顾性 48 例，没有对照组，证据等级 IV，随访只到中短期，长期会不会回落还没答案。",
+      "scene_zh": "门诊里，姑娘问双眼皮上面又凹进去一块、还多出一道褶怎么办，我说先看眶脂肪够不够；这篇把脂肪做成球状瓣折叠铺上去，48 例凹陷深度平均从 6.3 mm 降到 2.4 mm，长期会不会再凹下去还得再看。",
+      "fact_en": "This retrospective study included 48 Chinese female patients treated between 2020 and 2025 with upper blepharoplasty using the spherical orbital fat flap folding technique to correct multiple upper eyelid folds and concurrent superior orbital fossa depression (a hollowing above the upper eyelid, below the brow). Preoperative and postoperative orbital depression depth was measured: the depth decreased from 6.3 ± 1.6 mm to 2.4 ± 1.3 mm (P < 0.001), patient satisfaction was 95.8%, and no severe complications occurred during follow-up. The authors conclude that the technique gives favorable short- to medium-term outcomes and that long-term durability requires validation with extended follow-up (level of evidence IV).",
+      "take_en": "The novelty is using a spherical orbital fat flap folding technique to treat multiple eyelid folds together with superior orbital fossa depression in East Asian patients. In practice, superior orbital fossa depression depth fell from 6.3 ± 1.6 mm to 2.4 ± 1.3 mm (P < 0.001), satisfaction was 95.8% among the 48 patients, and no severe complications were seen; for patients with limited orbital fat volume, this offers a possible refinement over simply spreading a flat fat flap. This is a retrospective series of 48 patients (level of evidence IV) with no control group and only short- to medium-term follow-up, so whether the filling lasts is not yet answered.",
+      "first_author": "Li Z",
+      "first_affil": "Department of Plastic and Cosmetic Surgery, Xiangya Hospital, Central South University, Changsha, China."
+    },
+    {
+      "id": "2026-12-18-pmid-43192422",
+      "pmid": "43192422",
+      "doi": "10.1016/j.jcms.2026.109988",
+      "journal": "Journal of Cranio-Maxillofacial Surgery",
+      "title": "Exploring the potential of minimally invasive Le Fort I approach to enhance patient outcomes.",
+      "tags": [
+        "面部骨骼改造",
+        "正颌",
+        "Le Fort I 截骨",
+        "微创",
+        "随机对照试验"
+      ],
+      "fact_zh": "50 例 18–40 岁、身体状况 ASA I 级（美国麻醉医师协会分级 I 级）的正颌手术患者随机分组，比较微创 Le Fort I 截骨（minimally invasive Le Fort I osteotomy，MI-Le Fort I）和传统 Le Fort I 截骨；3 例因随访不全被剔除，最后微创组 25 例、传统组 22 例。这是一项单中心、前瞻性、随机对照、受试者和评估者盲法的研究。微创组术中出血更少（p=0.003）、手术时间更短（p<0.001），术后水肿和住院时间也更少（p<0.05），上唇感觉恢复更早；两组的疼痛视觉模拟评分（visual analog scale，VAS）和止痛药用量没有显著差异（p>0.05）。两组的翼上颌分离方式相似。",
+      "take_zh": "创新点：用随机对照、受试者和评估者盲法，把微创 Le Fort I 截骨和传统术式做了比较。意义：微创组术中出血更少、手术时间更短、术后水肿更轻、住院时间更短，上唇感觉恢复更早；疼痛评分和止痛药用量两组差不多。局限：单中心、50 例（剔除 3 例后 25 例对 22 例），只纳入 18–40 岁 ASA I 级患者，结论不能直接外推到翻修、复杂畸形或基础病多的人；摘要里没写随访多久。",
+      "scene_zh": "门诊里，患者问正颌手术能不能少出点血、恢复快一点，我说现在有更小的切口路径；这篇把 50 例随机分了两组，微创组出血少、手术时间短、肿得轻，疼和止痛药用量没差别。",
+      "fact_en": "This single-centre, prospective, randomized, controlled, participant- and assessor-blinded study included patients aged 18–40 years with ASA I status undergoing orthognathic surgery, comparing minimally invasive Le Fort I osteotomy (MI-Le Fort I) with conventional Le Fort I osteotomy. A total of 50 patients were enrolled; 3 were excluded because of incomplete follow-up, leaving 25 MI-Le Fort I and 22 conventional Le Fort I patients. Intraoperative blood loss (p = 0.003) and operative time (p < 0.001) were significantly lower in the MI-Le Fort I group. Postoperative edema and hospital stay were also reduced (p < 0.05), and early recovery of upper lip sensation was better. Visual analog scale (VAS) pain scores and analgesic consumption did not differ significantly (p > 0.05), and pterygomaxillary separation patterns were similar in both groups.",
+      "take_en": "The novelty is a randomized, participant- and assessor-blinded comparison of minimally invasive Le Fort I osteotomy with the conventional approach. In practice, the minimally invasive group had less intraoperative bleeding, shorter operative time, less postoperative edema and a shorter hospital stay, with earlier recovery of upper lip sensation, while pain scores and analgesic use were similar. This is a single-centre trial of 50 patients (25 versus 22 after 3 exclusions), limited to patients aged 18–40 years with ASA I status, so the findings cannot be directly extended to revision surgery, complex deformities or patients with significant medical comorbidity; follow-up duration is not stated in the abstract.",
+      "first_author": "Erkan İM",
+      "first_affil": "Department of Oral and Maxillofacial Surgery, Faculty of Dentistry, Erciyes University, Kayseri, Türkiye."
+    }
+  ]
+}
